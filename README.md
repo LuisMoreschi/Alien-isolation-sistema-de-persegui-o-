@@ -1,1 +1,0 @@
-# Alien-isolation-sistema-de-persegui-o-
