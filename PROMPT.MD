@@ -6,11 +6,13 @@ Copy the prompt below into a capable coding agent when you are ready to build an
 
 ## Prompt
 
-You are building a production-quality, deterministic, engine-independent two-layer monster AI library based on the research repository:
+You are building a production-quality two-layer monster AI system based on the research repository:
 
 `https://github.com/LuisMoreschi/Alien-isolation-sistema-de-persegui-o-`
 
-Work only from this local folder. Do not clone, download, or browse any remote repository (GitHub or otherwise); every file path below is relative to this folder's root. If you cannot access this folder, stop and ask for access instead of looking for the files online.
+Clone this repository (or use a local clone if one already exists) and treat it as read-only reference material. Every file path below is relative to the repository root. Do not use any other source for the research.
+
+For the Unreal Engine 5 implementation, also read `Sistema_Perseguicao_UE5/README.md` and `Sistema_Perseguicao_UE5/CAMINHOS_BLUEPRINTS.md`; they define the target asset layout, Blueprint names, Blackboard keys and Behavior Tree structure. Target: Unreal Engine 5 (Blueprints, with C++ only where Blueprints cannot do the job).
 
 Read the repository before designing or implementing anything. At minimum, study `README.MD`, `docs/ARCHITECTURE.MD`, `docs/BINARY_REVERSAL.MD`, `docs/MICRO_BRAIN.MD`, `docs/CONFIG_REFERENCE.MD`, `docs/CATHODE_INTEGRATION.MD`, `docs/RUNTIME_VALIDATION.MD`, and `research/EVIDENCE_MAP.MD`. Use machine-readable files under `research/generated` when details need verification.
 
@@ -106,5 +108,5 @@ Monster archetypes: ...
 Serialization preference: ...
 Threading constraints: ...
 Minimum platforms: ...
-Repository/output directory: [local output folder, e.g. D:\Games\Projetos\<your project>\MonsterAI — keep it separate from the research folder]
+Repository/output directory: your Unreal project folder, e.g. D:\Games\Projetos\<seu projeto> (do not write into the research repository)
 ```
