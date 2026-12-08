@@ -1,0 +1,2729 @@
+{
+  "format_notes": {
+    "magic": "xml\\0",
+    "record_size": 16,
+    "attribute_layout": [
+      "name_string_offset",
+      "control",
+      "value_string_offset",
+      "owner_or_context"
+    ]
+  },
+  "files": {
+    "ALIENCONFIGS.BML": {
+      "file": "ALIENCONFIGS.BML",
+      "size": 1510,
+      "header": {
+        "pool_hint": 889,
+        "aux_hint": 982,
+        "file_size_hint": 1509
+      },
+      "records": [
+        {
+          "record_offset": 312,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 997,
+          "name": "ID",
+          "value": "0"
+        },
+        {
+          "record_offset": 328,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1460,
+          "name": "Name",
+          "value": "DEFAULT"
+        },
+        {
+          "record_offset": 344,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1230,
+          "name": "Filename",
+          "value": "AlienConfigs\\DEFAULT"
+        },
+        {
+          "record_offset": 360,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 999,
+          "name": "ID",
+          "value": "1"
+        },
+        {
+          "record_offset": 376,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1476,
+          "name": "Name",
+          "value": "MILD"
+        },
+        {
+          "record_offset": 392,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1272,
+          "name": "Filename",
+          "value": "AlienConfigs\\MILD"
+        },
+        {
+          "record_offset": 408,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1007,
+          "name": "ID",
+          "value": "2"
+        },
+        {
+          "record_offset": 424,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1481,
+          "name": "Name",
+          "value": "MODERATE"
+        },
+        {
+          "record_offset": 440,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1290,
+          "name": "Filename",
+          "value": "AlienConfigs\\MODERATE"
+        },
+        {
+          "record_offset": 456,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1009,
+          "name": "ID",
+          "value": "3"
+        },
+        {
+          "record_offset": 472,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1468,
+          "name": "Name",
+          "value": "INTENSE"
+        },
+        {
+          "record_offset": 488,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1251,
+          "name": "Filename",
+          "value": "AlienConfigs\\INTENSE"
+        },
+        {
+          "record_offset": 504,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1011,
+          "name": "ID",
+          "value": "4"
+        },
+        {
+          "record_offset": 520,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1359,
+          "name": "Name",
+          "value": "BACKSTAGEHOLD"
+        },
+        {
+          "record_offset": 536,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1051,
+          "name": "Filename",
+          "value": "AlienConfigs\\BACKSTAGEHOLD"
+        },
+        {
+          "record_offset": 552,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1013,
+          "name": "ID",
+          "value": "5"
+        },
+        {
+          "record_offset": 568,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1490,
+          "name": "Name",
+          "value": "MODERATELY_INTENSE"
+        },
+        {
+          "record_offset": 584,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1312,
+          "name": "Filename",
+          "value": "AlienConfigs\\MODERATELY_INTENSE"
+        },
+        {
+          "record_offset": 600,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1015,
+          "name": "ID",
+          "value": "6"
+        },
+        {
+          "record_offset": 616,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1344,
+          "name": "Name",
+          "value": "BACKSTAGEALERT"
+        },
+        {
+          "record_offset": 632,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1023,
+          "name": "Filename",
+          "value": "AlienConfigs\\BACKSTAGEALERT"
+        },
+        {
+          "record_offset": 648,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1017,
+          "name": "ID",
+          "value": "7"
+        },
+        {
+          "record_offset": 664,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1413,
+          "name": "Name",
+          "value": "BACSTAGEHOLD_CLOSE"
+        },
+        {
+          "record_offset": 680,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1144,
+          "name": "Filename",
+          "value": "AlienConfigs\\BACSTAGEHOLD_CLOSE"
+        },
+        {
+          "record_offset": 696,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1019,
+          "name": "ID",
+          "value": "8"
+        },
+        {
+          "record_offset": 712,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1392,
+          "name": "Name",
+          "value": "BACKSTAGEHOLD_VCLOSE"
+        },
+        {
+          "record_offset": 728,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1110,
+          "name": "Filename",
+          "value": "AlienConfigs\\BACKSTAGEHOLD_VCLOSE"
+        },
+        {
+          "record_offset": 744,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1021,
+          "name": "ID",
+          "value": "9"
+        },
+        {
+          "record_offset": 760,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1373,
+          "name": "Name",
+          "value": "BACKSTAGEHOLD_MILD"
+        },
+        {
+          "record_offset": 776,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1078,
+          "name": "Filename",
+          "value": "AlienConfigs\\BACKSTAGEHOLD_MILD"
+        },
+        {
+          "record_offset": 792,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1001,
+          "name": "ID",
+          "value": "10"
+        },
+        {
+          "record_offset": 808,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1432,
+          "name": "Name",
+          "value": "CANTEEN"
+        },
+        {
+          "record_offset": 824,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1176,
+          "name": "Filename",
+          "value": "AlienConfigs\\CANTEEN"
+        },
+        {
+          "record_offset": 840,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 933,
+          "value_ref": 1004,
+          "name": "ID",
+          "value": "11"
+        },
+        {
+          "record_offset": 856,
+          "control": "0x700",
+          "owner_ref": "0x3de",
+          "name_ref": 936,
+          "value_ref": 1440,
+          "name": "Name",
+          "value": "CREWEXPENDABLE_VENT"
+        },
+        {
+          "record_offset": 872,
+          "control": "0x300",
+          "owner_ref": "0x3d9",
+          "name_ref": 924,
+          "value_ref": 1197,
+          "name": "Filename",
+          "value": "AlienConfigs\\CREWEXPENDABLE_VENT"
+        }
+      ],
+      "attributes": {
+        "ID": "11",
+        "Name": "CREWEXPENDABLE_VENT",
+        "Filename": "AlienConfigs\\CREWEXPENDABLE_VENT"
+      },
+      "template": null
+    },
+    "BACKSTAGEALERT.BML": {
+      "file": "BACKSTAGEALERT.BML",
+      "size": 861,
+      "header": {
+        "pool_hint": 321,
+        "aux_hint": 810,
+        "file_size_hint": 860
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x32d",
+          "name_ref": 372,
+          "value_ref": 851,
+          "name": "Template_Name",
+          "value": "MODERATE"
+        },
+        {
+          "record_offset": 128,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 649,
+          "value_ref": 834,
+          "name": "near_target_exclusion_radius_first_stalk_max",
+          "value": "21"
+        },
+        {
+          "record_offset": 144,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 694,
+          "value_ref": 827,
+          "name": "near_target_exclusion_radius_subsequent_stalk_max",
+          "value": "16"
+        },
+        {
+          "record_offset": 160,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 495,
+          "value_ref": 849,
+          "name": "near_objective_exclusion_radius_first_stalk_min",
+          "value": "8"
+        },
+        {
+          "record_offset": 176,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 447,
+          "value_ref": 834,
+          "name": "near_objective_exclusion_radius_first_stalk_max",
+          "value": "21"
+        },
+        {
+          "record_offset": 192,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 596,
+          "value_ref": 849,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_min",
+          "value": "8"
+        },
+        {
+          "record_offset": 208,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 543,
+          "value_ref": 827,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_max",
+          "value": "16"
+        },
+        {
+          "record_offset": 224,
+          "control": "0x300",
+          "owner_ref": "0x32d",
+          "name_ref": 422,
+          "value_ref": 825,
+          "name": "max_menaces",
+          "value": "1"
+        },
+        {
+          "record_offset": 240,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 761,
+          "value_ref": 830,
+          "name": "role_timeout_min",
+          "value": "200"
+        },
+        {
+          "record_offset": 256,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 744,
+          "value_ref": 843,
+          "name": "role_timeout_max",
+          "value": "400"
+        },
+        {
+          "record_offset": 272,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 434,
+          "value_ref": 847,
+          "name": "min_distance",
+          "value": "5"
+        },
+        {
+          "record_offset": 288,
+          "control": "0x700",
+          "owner_ref": "0x332",
+          "name_ref": 409,
+          "value_ref": 840,
+          "name": "max_distance",
+          "value": "35"
+        },
+        {
+          "record_offset": 304,
+          "control": "0x300",
+          "owner_ref": "0x32d",
+          "name_ref": 395,
+          "value_ref": 837,
+          "name": "killtrap_time",
+          "value": "25"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "MODERATE",
+        "near_target_exclusion_radius_first_stalk_max": "21",
+        "near_target_exclusion_radius_subsequent_stalk_max": "16",
+        "near_objective_exclusion_radius_first_stalk_min": "8",
+        "near_objective_exclusion_radius_first_stalk_max": "21",
+        "near_objective_exclusion_radius_subsequent_stalk_min": "8",
+        "near_objective_exclusion_radius_subsequent_stalk_max": "16",
+        "max_menaces": "1",
+        "role_timeout_min": "200",
+        "role_timeout_max": "400",
+        "min_distance": "5",
+        "max_distance": "35",
+        "killtrap_time": "25"
+      },
+      "template": "MODERATE"
+    },
+    "BACKSTAGEHOLD.BML": {
+      "file": "BACKSTAGEHOLD.BML",
+      "size": 549,
+      "header": {
+        "pool_hint": 273,
+        "aux_hint": 508,
+        "file_size_hint": 548
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x1ff",
+          "name_ref": 324,
+          "value_ref": 539,
+          "name": "Template_Name",
+          "value": "MODERATE"
+        },
+        {
+          "record_offset": 128,
+          "control": "0x300",
+          "owner_ref": "0x1ff",
+          "name_ref": 403,
+          "value_ref": 526,
+          "name": "max_menaces",
+          "value": "1"
+        },
+        {
+          "record_offset": 144,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 459,
+          "value_ref": 523,
+          "name": "role_timeout_min",
+          "value": "-1"
+        },
+        {
+          "record_offset": 160,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 442,
+          "value_ref": 523,
+          "name": "role_timeout_max",
+          "value": "-1"
+        },
+        {
+          "record_offset": 176,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 415,
+          "value_ref": 534,
+          "name": "min_distance",
+          "value": "5"
+        },
+        {
+          "record_offset": 192,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 376,
+          "value_ref": 528,
+          "name": "max_distance",
+          "value": "35"
+        },
+        {
+          "record_offset": 208,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 428,
+          "value_ref": 526,
+          "name": "min_idle_time",
+          "value": "1"
+        },
+        {
+          "record_offset": 224,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 389,
+          "value_ref": 534,
+          "name": "max_idle_time",
+          "value": "5"
+        },
+        {
+          "record_offset": 240,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 362,
+          "value_ref": 536,
+          "name": "killtrap_time",
+          "value": "90"
+        },
+        {
+          "record_offset": 256,
+          "control": "0x300",
+          "owner_ref": "0x1ff",
+          "name_ref": 338,
+          "value_ref": 531,
+          "name": "ambush_timeout",
+          "value": "45"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "MODERATE",
+        "max_menaces": "1",
+        "role_timeout_min": "-1",
+        "role_timeout_max": "-1",
+        "min_distance": "5",
+        "max_distance": "35",
+        "min_idle_time": "1",
+        "max_idle_time": "5",
+        "killtrap_time": "90",
+        "ambush_timeout": "45"
+      },
+      "template": "MODERATE"
+    },
+    "BACKSTAGEHOLD_MILD.BML": {
+      "file": "BACKSTAGEHOLD_MILD.BML",
+      "size": 545,
+      "header": {
+        "pool_hint": 273,
+        "aux_hint": 508,
+        "file_size_hint": 544
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x1ff",
+          "name_ref": 324,
+          "value_ref": 539,
+          "name": "Template_Name",
+          "value": "MILD"
+        },
+        {
+          "record_offset": 128,
+          "control": "0x300",
+          "owner_ref": "0x1ff",
+          "name_ref": 403,
+          "value_ref": 526,
+          "name": "max_menaces",
+          "value": "1"
+        },
+        {
+          "record_offset": 144,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 459,
+          "value_ref": 523,
+          "name": "role_timeout_min",
+          "value": "-1"
+        },
+        {
+          "record_offset": 160,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 442,
+          "value_ref": 523,
+          "name": "role_timeout_max",
+          "value": "-1"
+        },
+        {
+          "record_offset": 176,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 415,
+          "value_ref": 534,
+          "name": "min_distance",
+          "value": "5"
+        },
+        {
+          "record_offset": 192,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 376,
+          "value_ref": 531,
+          "name": "max_distance",
+          "value": "35"
+        },
+        {
+          "record_offset": 208,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 428,
+          "value_ref": 526,
+          "name": "min_idle_time",
+          "value": "1"
+        },
+        {
+          "record_offset": 224,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 389,
+          "value_ref": 534,
+          "name": "max_idle_time",
+          "value": "5"
+        },
+        {
+          "record_offset": 240,
+          "control": "0x700",
+          "owner_ref": "0x204",
+          "name_ref": 362,
+          "value_ref": 536,
+          "name": "killtrap_time",
+          "value": "90"
+        },
+        {
+          "record_offset": 256,
+          "control": "0x300",
+          "owner_ref": "0x1ff",
+          "name_ref": 338,
+          "value_ref": 528,
+          "name": "ambush_timeout",
+          "value": "30"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "MILD",
+        "max_menaces": "1",
+        "role_timeout_min": "-1",
+        "role_timeout_max": "-1",
+        "min_distance": "5",
+        "max_distance": "35",
+        "min_idle_time": "1",
+        "max_idle_time": "5",
+        "killtrap_time": "90",
+        "ambush_timeout": "30"
+      },
+      "template": "MILD"
+    },
+    "BACKSTAGEHOLD_VCLOSE.BML": {
+      "file": "BACKSTAGEHOLD_VCLOSE.BML",
+      "size": 446,
+      "header": {
+        "pool_hint": 217,
+        "aux_hint": 406,
+        "file_size_hint": 445
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x199",
+          "name_ref": 268,
+          "value_ref": 431,
+          "name": "Template_Name",
+          "value": "BACKSTAGEHOLD"
+        },
+        {
+          "record_offset": 120,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 347,
+          "value_ref": 424,
+          "name": "min_distance",
+          "value": "1"
+        },
+        {
+          "record_offset": 136,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 320,
+          "value_ref": 429,
+          "name": "max_distance",
+          "value": "5"
+        },
+        {
+          "record_offset": 152,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 360,
+          "value_ref": 424,
+          "name": "min_idle_time",
+          "value": "1"
+        },
+        {
+          "record_offset": 168,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 333,
+          "value_ref": 429,
+          "name": "max_idle_time",
+          "value": "5"
+        },
+        {
+          "record_offset": 184,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 306,
+          "value_ref": 421,
+          "name": "killtrap_time",
+          "value": "-1"
+        },
+        {
+          "record_offset": 200,
+          "control": "0x300",
+          "owner_ref": "0x199",
+          "name_ref": 282,
+          "value_ref": 426,
+          "name": "ambush_timeout",
+          "value": "45"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "BACKSTAGEHOLD",
+        "min_distance": "1",
+        "max_distance": "5",
+        "min_idle_time": "1",
+        "max_idle_time": "5",
+        "killtrap_time": "-1",
+        "ambush_timeout": "45"
+      },
+      "template": "BACKSTAGEHOLD"
+    },
+    "BACSTAGEHOLD_CLOSE.BML": {
+      "file": "BACSTAGEHOLD_CLOSE.BML",
+      "size": 449,
+      "header": {
+        "pool_hint": 217,
+        "aux_hint": 406,
+        "file_size_hint": 448
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x199",
+          "name_ref": 268,
+          "value_ref": 434,
+          "name": "Template_Name",
+          "value": "BACKSTAGEHOLD"
+        },
+        {
+          "record_offset": 120,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 347,
+          "value_ref": 432,
+          "name": "min_distance",
+          "value": "5"
+        },
+        {
+          "record_offset": 136,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 320,
+          "value_ref": 426,
+          "name": "max_distance",
+          "value": "30"
+        },
+        {
+          "record_offset": 152,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 360,
+          "value_ref": 424,
+          "name": "min_idle_time",
+          "value": "1"
+        },
+        {
+          "record_offset": 168,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 333,
+          "value_ref": 432,
+          "name": "max_idle_time",
+          "value": "5"
+        },
+        {
+          "record_offset": 184,
+          "control": "0x700",
+          "owner_ref": "0x19e",
+          "name_ref": 306,
+          "value_ref": 421,
+          "name": "killtrap_time",
+          "value": "-1"
+        },
+        {
+          "record_offset": 200,
+          "control": "0x300",
+          "owner_ref": "0x199",
+          "name_ref": 282,
+          "value_ref": 429,
+          "name": "ambush_timeout",
+          "value": "45"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "BACKSTAGEHOLD",
+        "min_distance": "5",
+        "max_distance": "30",
+        "min_idle_time": "1",
+        "max_idle_time": "5",
+        "killtrap_time": "-1",
+        "ambush_timeout": "45"
+      },
+      "template": "BACKSTAGEHOLD"
+    },
+    "CANTEEN.BML": {
+      "file": "CANTEEN.BML",
+      "size": 1272,
+      "header": {
+        "pool_hint": 449,
+        "aux_hint": 1205,
+        "file_size_hint": 1271
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x4b8",
+          "name_ref": 500,
+          "value_ref": 1266,
+          "name": "Template_Name",
+          "value": "MILD"
+        },
+        {
+          "record_offset": 128,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 567,
+          "value_ref": 1261,
+          "name": "increase_sweep_duration",
+          "value": "70"
+        },
+        {
+          "record_offset": 144,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 947,
+          "value_ref": 1264,
+          "name": "near_target_exclusion_radius_first_stalk_min",
+          "value": "8"
+        },
+        {
+          "record_offset": 160,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 902,
+          "value_ref": 1247,
+          "name": "near_target_exclusion_radius_first_stalk_max",
+          "value": "29"
+        },
+        {
+          "record_offset": 176,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 1042,
+          "value_ref": 1256,
+          "name": "near_target_exclusion_radius_subsequent_stalk_min",
+          "value": "6"
+        },
+        {
+          "record_offset": 192,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 992,
+          "value_ref": 1244,
+          "name": "near_target_exclusion_radius_subsequent_stalk_max",
+          "value": "24"
+        },
+        {
+          "record_offset": 208,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 748,
+          "value_ref": 1229,
+          "name": "near_objective_exclusion_radius_first_stalk_min",
+          "value": "12"
+        },
+        {
+          "record_offset": 224,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 700,
+          "value_ref": 1247,
+          "name": "near_objective_exclusion_radius_first_stalk_max",
+          "value": "29"
+        },
+        {
+          "record_offset": 240,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 849,
+          "value_ref": 1222,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_min",
+          "value": "10"
+        },
+        {
+          "record_offset": 256,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 796,
+          "value_ref": 1244,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_max",
+          "value": "24"
+        },
+        {
+          "record_offset": 272,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 644,
+          "value_ref": 1250,
+          "name": "menace_gauge_decrease_time",
+          "value": "30"
+        },
+        {
+          "record_offset": 288,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 622,
+          "value_ref": 1250,
+          "name": "menace_cool_down_time",
+          "value": "30"
+        },
+        {
+          "record_offset": 304,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 603,
+          "value_ref": 1241,
+          "name": "meance_deemed_time",
+          "value": "20"
+        },
+        {
+          "record_offset": 320,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 591,
+          "value_ref": 1220,
+          "name": "max_menaces",
+          "value": "1"
+        },
+        {
+          "record_offset": 336,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 671,
+          "value_ref": 1239,
+          "name": "menace_gauge_seconds_to_fill",
+          "value": "2"
+        },
+        {
+          "record_offset": 352,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 1137,
+          "value_ref": 1232,
+          "name": "sweep_box_half_width",
+          "value": "18"
+        },
+        {
+          "record_offset": 368,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 1158,
+          "value_ref": 1232,
+          "name": "sweep_box_min_half_length",
+          "value": "18"
+        },
+        {
+          "record_offset": 384,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 536,
+          "value_ref": 1253,
+          "name": "Vent_Attract_Time_Min",
+          "value": "40"
+        },
+        {
+          "record_offset": 400,
+          "control": "0x300",
+          "owner_ref": "0x4b8",
+          "name_ref": 514,
+          "value_ref": 1235,
+          "name": "Vent_Attract_Time_Max",
+          "value": "180"
+        },
+        {
+          "record_offset": 416,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 1109,
+          "value_ref": 1258,
+          "name": "role_timeout_min",
+          "value": "60"
+        },
+        {
+          "record_offset": 432,
+          "control": "0x300",
+          "owner_ref": "0x4b8",
+          "name_ref": 1092,
+          "value_ref": 1225,
+          "name": "role_timeout_max",
+          "value": "100"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "MILD",
+        "increase_sweep_duration": "70",
+        "near_target_exclusion_radius_first_stalk_min": "8",
+        "near_target_exclusion_radius_first_stalk_max": "29",
+        "near_target_exclusion_radius_subsequent_stalk_min": "6",
+        "near_target_exclusion_radius_subsequent_stalk_max": "24",
+        "near_objective_exclusion_radius_first_stalk_min": "12",
+        "near_objective_exclusion_radius_first_stalk_max": "29",
+        "near_objective_exclusion_radius_subsequent_stalk_min": "10",
+        "near_objective_exclusion_radius_subsequent_stalk_max": "24",
+        "menace_gauge_decrease_time": "30",
+        "menace_cool_down_time": "30",
+        "meance_deemed_time": "20",
+        "max_menaces": "1",
+        "menace_gauge_seconds_to_fill": "2",
+        "sweep_box_half_width": "18",
+        "sweep_box_min_half_length": "18",
+        "Vent_Attract_Time_Min": "40",
+        "Vent_Attract_Time_Max": "180",
+        "role_timeout_min": "60",
+        "role_timeout_max": "100"
+      },
+      "template": "MILD"
+    },
+    "CREWEXPENDABLE_VENT.BML": {
+      "file": "CREWEXPENDABLE_VENT.BML",
+      "size": 1264,
+      "header": {
+        "pool_hint": 481,
+        "aux_hint": 1207,
+        "file_size_hint": 1263
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x4ba",
+          "name_ref": 532,
+          "value_ref": 1255,
+          "name": "Template_Name",
+          "value": "INTENSE"
+        },
+        {
+          "record_offset": 128,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 590,
+          "value_ref": 1245,
+          "name": "decrease_sweep_duration",
+          "value": "5"
+        },
+        {
+          "record_offset": 144,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 623,
+          "value_ref": 1245,
+          "name": "increase_sweep_duration",
+          "value": "5"
+        },
+        {
+          "record_offset": 160,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 999,
+          "value_ref": 1228,
+          "name": "near_target_exclusion_radius_first_stalk_max",
+          "value": "13"
+        },
+        {
+          "record_offset": 176,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 1044,
+          "value_ref": 1253,
+          "name": "near_target_exclusion_radius_subsequent_stalk_max",
+          "value": "8"
+        },
+        {
+          "record_offset": 192,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 845,
+          "value_ref": 1240,
+          "name": "near_objective_exclusion_radius_first_stalk_min",
+          "value": "4"
+        },
+        {
+          "record_offset": 208,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 797,
+          "value_ref": 1228,
+          "name": "near_objective_exclusion_radius_first_stalk_max",
+          "value": "13"
+        },
+        {
+          "record_offset": 224,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 946,
+          "value_ref": 1240,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_min",
+          "value": "4"
+        },
+        {
+          "record_offset": 240,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 893,
+          "value_ref": 1253,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_max",
+          "value": "8"
+        },
+        {
+          "record_offset": 256,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 727,
+          "value_ref": 1222,
+          "name": "menace_gauge_decrease_time",
+          "value": "10"
+        },
+        {
+          "record_offset": 272,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 705,
+          "value_ref": 1231,
+          "name": "menace_cool_down_time",
+          "value": "15"
+        },
+        {
+          "record_offset": 288,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 686,
+          "value_ref": 1247,
+          "name": "meance_deemed_time",
+          "value": "50"
+        },
+        {
+          "record_offset": 304,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 674,
+          "value_ref": 1245,
+          "name": "max_menaces",
+          "value": "5"
+        },
+        {
+          "record_offset": 320,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 754,
+          "value_ref": 1240,
+          "name": "menace_gauge_seconds_to_fill",
+          "value": "4"
+        },
+        {
+          "record_offset": 336,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 1139,
+          "value_ref": 1225,
+          "name": "sweep_box_half_width",
+          "value": "12"
+        },
+        {
+          "record_offset": 352,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 1160,
+          "value_ref": 1222,
+          "name": "sweep_box_min_half_length",
+          "value": "10"
+        },
+        {
+          "record_offset": 368,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 568,
+          "value_ref": 1234,
+          "name": "Vent_Attract_Time_Min",
+          "value": "20"
+        },
+        {
+          "record_offset": 384,
+          "control": "0x300",
+          "owner_ref": "0x4ba",
+          "name_ref": 546,
+          "value_ref": 1237,
+          "name": "Vent_Attract_Time_Max",
+          "value": "30"
+        },
+        {
+          "record_offset": 400,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 1111,
+          "value_ref": 1242,
+          "name": "role_timeout_min",
+          "value": "40"
+        },
+        {
+          "record_offset": 416,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 1094,
+          "value_ref": 1250,
+          "name": "role_timeout_max",
+          "value": "60"
+        },
+        {
+          "record_offset": 432,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 647,
+          "value_ref": 1234,
+          "name": "max_distance",
+          "value": "20"
+        },
+        {
+          "record_offset": 448,
+          "control": "0x700",
+          "owner_ref": "0x4bf",
+          "name_ref": 783,
+          "value_ref": 1237,
+          "name": "min_idle_time",
+          "value": "30"
+        },
+        {
+          "record_offset": 464,
+          "control": "0x300",
+          "owner_ref": "0x4ba",
+          "name_ref": 660,
+          "value_ref": 1242,
+          "name": "max_idle_time",
+          "value": "40"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "INTENSE",
+        "decrease_sweep_duration": "5",
+        "increase_sweep_duration": "5",
+        "near_target_exclusion_radius_first_stalk_max": "13",
+        "near_target_exclusion_radius_subsequent_stalk_max": "8",
+        "near_objective_exclusion_radius_first_stalk_min": "4",
+        "near_objective_exclusion_radius_first_stalk_max": "13",
+        "near_objective_exclusion_radius_subsequent_stalk_min": "4",
+        "near_objective_exclusion_radius_subsequent_stalk_max": "8",
+        "menace_gauge_decrease_time": "10",
+        "menace_cool_down_time": "15",
+        "meance_deemed_time": "50",
+        "max_menaces": "5",
+        "menace_gauge_seconds_to_fill": "4",
+        "sweep_box_half_width": "12",
+        "sweep_box_min_half_length": "10",
+        "Vent_Attract_Time_Min": "20",
+        "Vent_Attract_Time_Max": "30",
+        "role_timeout_min": "40",
+        "role_timeout_max": "60",
+        "max_distance": "20",
+        "min_idle_time": "30",
+        "max_idle_time": "40"
+      },
+      "template": "INTENSE"
+    },
+    "DEFAULT.BML": {
+      "file": "DEFAULT.BML",
+      "size": 1478,
+      "header": {
+        "pool_hint": 557,
+        "aux_hint": 1420,
+        "file_size_hint": 1477
+      },
+      "records": [
+        {
+          "record_offset": 124,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 681,
+          "value_ref": 1458,
+          "name": "decrease_sweep_duration",
+          "value": "30"
+        },
+        {
+          "record_offset": 140,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 714,
+          "value_ref": 1471,
+          "name": "increase_sweep_duration",
+          "value": "50"
+        },
+        {
+          "record_offset": 156,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1162,
+          "value_ref": 1435,
+          "name": "near_target_exclusion_radius_first_stalk_min",
+          "value": "0"
+        },
+        {
+          "record_offset": 172,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1117,
+          "value_ref": 1444,
+          "name": "near_target_exclusion_radius_first_stalk_max",
+          "value": "15"
+        },
+        {
+          "record_offset": 188,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1257,
+          "value_ref": 1435,
+          "name": "near_target_exclusion_radius_subsequent_stalk_min",
+          "value": "0"
+        },
+        {
+          "record_offset": 204,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1207,
+          "value_ref": 1437,
+          "name": "near_target_exclusion_radius_subsequent_stalk_max",
+          "value": "10"
+        },
+        {
+          "record_offset": 220,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 963,
+          "value_ref": 1469,
+          "name": "near_objective_exclusion_radius_first_stalk_min",
+          "value": "5"
+        },
+        {
+          "record_offset": 236,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 915,
+          "value_ref": 1444,
+          "name": "near_objective_exclusion_radius_first_stalk_max",
+          "value": "15"
+        },
+        {
+          "record_offset": 252,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1064,
+          "value_ref": 1469,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_min",
+          "value": "5"
+        },
+        {
+          "record_offset": 268,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1011,
+          "value_ref": 1437,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_max",
+          "value": "10"
+        },
+        {
+          "record_offset": 284,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 832,
+          "value_ref": 1450,
+          "name": "menace_gauge_decrease_time",
+          "value": "20"
+        },
+        {
+          "record_offset": 300,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 810,
+          "value_ref": 1453,
+          "name": "menace_cool_down_time",
+          "value": "25"
+        },
+        {
+          "record_offset": 316,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 791,
+          "value_ref": 1463,
+          "name": "meance_deemed_time",
+          "value": "40"
+        },
+        {
+          "record_offset": 332,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 779,
+          "value_ref": 1461,
+          "name": "max_menaces",
+          "value": "4"
+        },
+        {
+          "record_offset": 348,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 859,
+          "value_ref": 1456,
+          "name": "menace_gauge_seconds_to_fill",
+          "value": "3"
+        },
+        {
+          "record_offset": 364,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1352,
+          "value_ref": 1447,
+          "name": "sweep_box_half_width",
+          "value": "16"
+        },
+        {
+          "record_offset": 380,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1373,
+          "value_ref": 1444,
+          "name": "sweep_box_min_half_length",
+          "value": "15"
+        },
+        {
+          "record_offset": 396,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 644,
+          "value_ref": 1450,
+          "name": "Vent_Attract_Time_Min",
+          "value": "20"
+        },
+        {
+          "record_offset": 412,
+          "control": "0x300",
+          "owner_ref": "0x58f",
+          "name_ref": 622,
+          "value_ref": 1440,
+          "name": "Vent_Attract_Time_Max",
+          "value": "120"
+        },
+        {
+          "record_offset": 428,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1324,
+          "value_ref": 1466,
+          "name": "role_timeout_min",
+          "value": "45"
+        },
+        {
+          "record_offset": 444,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 1307,
+          "value_ref": 1474,
+          "name": "role_timeout_max",
+          "value": "60"
+        },
+        {
+          "record_offset": 460,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 888,
+          "value_ref": 1437,
+          "name": "min_distance",
+          "value": "10"
+        },
+        {
+          "record_offset": 476,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 752,
+          "value_ref": 1463,
+          "name": "max_distance",
+          "value": "40"
+        },
+        {
+          "record_offset": 492,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 901,
+          "value_ref": 1469,
+          "name": "min_idle_time",
+          "value": "5"
+        },
+        {
+          "record_offset": 508,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 765,
+          "value_ref": 1437,
+          "name": "max_idle_time",
+          "value": "10"
+        },
+        {
+          "record_offset": 524,
+          "control": "0x700",
+          "owner_ref": "0x594",
+          "name_ref": 738,
+          "value_ref": 1463,
+          "name": "killtrap_time",
+          "value": "40"
+        },
+        {
+          "record_offset": 540,
+          "control": "0x300",
+          "owner_ref": "0x58f",
+          "name_ref": 666,
+          "value_ref": 1458,
+          "name": "ambush_timeout",
+          "value": "30"
+        }
+      ],
+      "attributes": {
+        "decrease_sweep_duration": "30",
+        "increase_sweep_duration": "50",
+        "near_target_exclusion_radius_first_stalk_min": "0",
+        "near_target_exclusion_radius_first_stalk_max": "15",
+        "near_target_exclusion_radius_subsequent_stalk_min": "0",
+        "near_target_exclusion_radius_subsequent_stalk_max": "10",
+        "near_objective_exclusion_radius_first_stalk_min": "5",
+        "near_objective_exclusion_radius_first_stalk_max": "15",
+        "near_objective_exclusion_radius_subsequent_stalk_min": "5",
+        "near_objective_exclusion_radius_subsequent_stalk_max": "10",
+        "menace_gauge_decrease_time": "20",
+        "menace_cool_down_time": "25",
+        "meance_deemed_time": "40",
+        "max_menaces": "4",
+        "menace_gauge_seconds_to_fill": "3",
+        "sweep_box_half_width": "16",
+        "sweep_box_min_half_length": "15",
+        "Vent_Attract_Time_Min": "20",
+        "Vent_Attract_Time_Max": "120",
+        "role_timeout_min": "45",
+        "role_timeout_max": "60",
+        "min_distance": "10",
+        "max_distance": "40",
+        "min_idle_time": "5",
+        "max_idle_time": "10",
+        "killtrap_time": "40",
+        "ambush_timeout": "30"
+      },
+      "template": null
+    },
+    "INTENSE.BML": {
+      "file": "INTENSE.BML",
+      "size": 1135,
+      "header": {
+        "pool_hint": 417,
+        "aux_hint": 1078,
+        "file_size_hint": 1134
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x439",
+          "name_ref": 468,
+          "value_ref": 1126,
+          "name": "Template_Name",
+          "value": "DEFAULT"
+        },
+        {
+          "record_offset": 128,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 535,
+          "value_ref": 1113,
+          "name": "increase_sweep_duration",
+          "value": "40"
+        },
+        {
+          "record_offset": 144,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 870,
+          "value_ref": 1099,
+          "name": "near_target_exclusion_radius_first_stalk_max",
+          "value": "13"
+        },
+        {
+          "record_offset": 160,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 915,
+          "value_ref": 1124,
+          "name": "near_target_exclusion_radius_subsequent_stalk_max",
+          "value": "8"
+        },
+        {
+          "record_offset": 176,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 716,
+          "value_ref": 1111,
+          "name": "near_objective_exclusion_radius_first_stalk_min",
+          "value": "4"
+        },
+        {
+          "record_offset": 192,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 668,
+          "value_ref": 1099,
+          "name": "near_objective_exclusion_radius_first_stalk_max",
+          "value": "13"
+        },
+        {
+          "record_offset": 208,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 817,
+          "value_ref": 1111,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_min",
+          "value": "4"
+        },
+        {
+          "record_offset": 224,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 764,
+          "value_ref": 1124,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_max",
+          "value": "8"
+        },
+        {
+          "record_offset": 240,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 612,
+          "value_ref": 1093,
+          "name": "menace_gauge_decrease_time",
+          "value": "10"
+        },
+        {
+          "record_offset": 256,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 590,
+          "value_ref": 1102,
+          "name": "menace_cool_down_time",
+          "value": "15"
+        },
+        {
+          "record_offset": 272,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 571,
+          "value_ref": 1118,
+          "name": "meance_deemed_time",
+          "value": "50"
+        },
+        {
+          "record_offset": 288,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 559,
+          "value_ref": 1116,
+          "name": "max_menaces",
+          "value": "5"
+        },
+        {
+          "record_offset": 304,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 639,
+          "value_ref": 1111,
+          "name": "menace_gauge_seconds_to_fill",
+          "value": "4"
+        },
+        {
+          "record_offset": 320,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 1010,
+          "value_ref": 1096,
+          "name": "sweep_box_half_width",
+          "value": "12"
+        },
+        {
+          "record_offset": 336,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 1031,
+          "value_ref": 1093,
+          "name": "sweep_box_min_half_length",
+          "value": "10"
+        },
+        {
+          "record_offset": 352,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 504,
+          "value_ref": 1105,
+          "name": "Vent_Attract_Time_Min",
+          "value": "20"
+        },
+        {
+          "record_offset": 368,
+          "control": "0x300",
+          "owner_ref": "0x439",
+          "name_ref": 482,
+          "value_ref": 1121,
+          "name": "Vent_Attract_Time_Max",
+          "value": "60"
+        },
+        {
+          "record_offset": 384,
+          "control": "0x700",
+          "owner_ref": "0x43e",
+          "name_ref": 982,
+          "value_ref": 1108,
+          "name": "role_timeout_min",
+          "value": "25"
+        },
+        {
+          "record_offset": 400,
+          "control": "0x300",
+          "owner_ref": "0x439",
+          "name_ref": 965,
+          "value_ref": 1113,
+          "name": "role_timeout_max",
+          "value": "40"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "DEFAULT",
+        "increase_sweep_duration": "40",
+        "near_target_exclusion_radius_first_stalk_max": "13",
+        "near_target_exclusion_radius_subsequent_stalk_max": "8",
+        "near_objective_exclusion_radius_first_stalk_min": "4",
+        "near_objective_exclusion_radius_first_stalk_max": "13",
+        "near_objective_exclusion_radius_subsequent_stalk_min": "4",
+        "near_objective_exclusion_radius_subsequent_stalk_max": "8",
+        "menace_gauge_decrease_time": "10",
+        "menace_cool_down_time": "15",
+        "meance_deemed_time": "50",
+        "max_menaces": "5",
+        "menace_gauge_seconds_to_fill": "4",
+        "sweep_box_half_width": "12",
+        "sweep_box_min_half_length": "10",
+        "Vent_Attract_Time_Min": "20",
+        "Vent_Attract_Time_Max": "60",
+        "role_timeout_min": "25",
+        "role_timeout_max": "40"
+      },
+      "template": "DEFAULT"
+    },
+    "MILD.BML": {
+      "file": "MILD.BML",
+      "size": 1275,
+      "header": {
+        "pool_hint": 449,
+        "aux_hint": 1205,
+        "file_size_hint": 1274
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x4b8",
+          "name_ref": 500,
+          "value_ref": 1266,
+          "name": "Template_Name",
+          "value": "DEFAULT"
+        },
+        {
+          "record_offset": 128,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 567,
+          "value_ref": 1261,
+          "name": "increase_sweep_duration",
+          "value": "70"
+        },
+        {
+          "record_offset": 144,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 947,
+          "value_ref": 1264,
+          "name": "near_target_exclusion_radius_first_stalk_min",
+          "value": "8"
+        },
+        {
+          "record_offset": 160,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 902,
+          "value_ref": 1245,
+          "name": "near_target_exclusion_radius_first_stalk_max",
+          "value": "29"
+        },
+        {
+          "record_offset": 176,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 1042,
+          "value_ref": 1256,
+          "name": "near_target_exclusion_radius_subsequent_stalk_min",
+          "value": "6"
+        },
+        {
+          "record_offset": 192,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 992,
+          "value_ref": 1242,
+          "name": "near_target_exclusion_radius_subsequent_stalk_max",
+          "value": "24"
+        },
+        {
+          "record_offset": 208,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 748,
+          "value_ref": 1227,
+          "name": "near_objective_exclusion_radius_first_stalk_min",
+          "value": "12"
+        },
+        {
+          "record_offset": 224,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 700,
+          "value_ref": 1245,
+          "name": "near_objective_exclusion_radius_first_stalk_max",
+          "value": "29"
+        },
+        {
+          "record_offset": 240,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 849,
+          "value_ref": 1220,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_min",
+          "value": "10"
+        },
+        {
+          "record_offset": 256,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 796,
+          "value_ref": 1242,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_max",
+          "value": "24"
+        },
+        {
+          "record_offset": 272,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 644,
+          "value_ref": 1250,
+          "name": "menace_gauge_decrease_time",
+          "value": "30"
+        },
+        {
+          "record_offset": 288,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 622,
+          "value_ref": 1250,
+          "name": "menace_cool_down_time",
+          "value": "30"
+        },
+        {
+          "record_offset": 304,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 603,
+          "value_ref": 1239,
+          "name": "meance_deemed_time",
+          "value": "20"
+        },
+        {
+          "record_offset": 320,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 591,
+          "value_ref": 1248,
+          "name": "max_menaces",
+          "value": "3"
+        },
+        {
+          "record_offset": 336,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 671,
+          "value_ref": 1237,
+          "name": "menace_gauge_seconds_to_fill",
+          "value": "2"
+        },
+        {
+          "record_offset": 352,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 1137,
+          "value_ref": 1230,
+          "name": "sweep_box_half_width",
+          "value": "18"
+        },
+        {
+          "record_offset": 368,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 1158,
+          "value_ref": 1230,
+          "name": "sweep_box_min_half_length",
+          "value": "18"
+        },
+        {
+          "record_offset": 384,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 536,
+          "value_ref": 1253,
+          "name": "Vent_Attract_Time_Min",
+          "value": "40"
+        },
+        {
+          "record_offset": 400,
+          "control": "0x300",
+          "owner_ref": "0x4b8",
+          "name_ref": 514,
+          "value_ref": 1233,
+          "name": "Vent_Attract_Time_Max",
+          "value": "180"
+        },
+        {
+          "record_offset": 416,
+          "control": "0x700",
+          "owner_ref": "0x4bd",
+          "name_ref": 1109,
+          "value_ref": 1258,
+          "name": "role_timeout_min",
+          "value": "60"
+        },
+        {
+          "record_offset": 432,
+          "control": "0x300",
+          "owner_ref": "0x4b8",
+          "name_ref": 1092,
+          "value_ref": 1223,
+          "name": "role_timeout_max",
+          "value": "100"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "DEFAULT",
+        "increase_sweep_duration": "70",
+        "near_target_exclusion_radius_first_stalk_min": "8",
+        "near_target_exclusion_radius_first_stalk_max": "29",
+        "near_target_exclusion_radius_subsequent_stalk_min": "6",
+        "near_target_exclusion_radius_subsequent_stalk_max": "24",
+        "near_objective_exclusion_radius_first_stalk_min": "12",
+        "near_objective_exclusion_radius_first_stalk_max": "29",
+        "near_objective_exclusion_radius_subsequent_stalk_min": "10",
+        "near_objective_exclusion_radius_subsequent_stalk_max": "24",
+        "menace_gauge_decrease_time": "30",
+        "menace_cool_down_time": "30",
+        "meance_deemed_time": "20",
+        "max_menaces": "3",
+        "menace_gauge_seconds_to_fill": "2",
+        "sweep_box_half_width": "18",
+        "sweep_box_min_half_length": "18",
+        "Vent_Attract_Time_Min": "40",
+        "Vent_Attract_Time_Max": "180",
+        "role_timeout_min": "60",
+        "role_timeout_max": "100"
+      },
+      "template": "DEFAULT"
+    },
+    "MODERATE.BML": {
+      "file": "MODERATE.BML",
+      "size": 707,
+      "header": {
+        "pool_hint": 237,
+        "aux_hint": 669,
+        "file_size_hint": 706
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x2a0",
+          "name_ref": 269,
+          "value_ref": 698,
+          "name": "Template_Name",
+          "value": "DEFAULT"
+        },
+        {
+          "record_offset": 108,
+          "control": "0x700",
+          "owner_ref": "0x2a5",
+          "name_ref": 516,
+          "value_ref": 690,
+          "name": "near_target_exclusion_radius_first_stalk_max",
+          "value": "21"
+        },
+        {
+          "record_offset": 124,
+          "control": "0x700",
+          "owner_ref": "0x2a5",
+          "name_ref": 561,
+          "value_ref": 687,
+          "name": "near_target_exclusion_radius_subsequent_stalk_max",
+          "value": "16"
+        },
+        {
+          "record_offset": 140,
+          "control": "0x700",
+          "owner_ref": "0x2a5",
+          "name_ref": 362,
+          "value_ref": 696,
+          "name": "near_objective_exclusion_radius_first_stalk_min",
+          "value": "8"
+        },
+        {
+          "record_offset": 156,
+          "control": "0x700",
+          "owner_ref": "0x2a5",
+          "name_ref": 314,
+          "value_ref": 690,
+          "name": "near_objective_exclusion_radius_first_stalk_max",
+          "value": "21"
+        },
+        {
+          "record_offset": 172,
+          "control": "0x700",
+          "owner_ref": "0x2a5",
+          "name_ref": 463,
+          "value_ref": 696,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_min",
+          "value": "8"
+        },
+        {
+          "record_offset": 188,
+          "control": "0x700",
+          "owner_ref": "0x2a5",
+          "name_ref": 410,
+          "value_ref": 687,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_max",
+          "value": "16"
+        },
+        {
+          "record_offset": 204,
+          "control": "0x700",
+          "owner_ref": "0x2a5",
+          "name_ref": 622,
+          "value_ref": 684,
+          "name": "sweep_box_min_half_length",
+          "value": "14"
+        },
+        {
+          "record_offset": 220,
+          "control": "0x300",
+          "owner_ref": "0x2a0",
+          "name_ref": 283,
+          "value_ref": 693,
+          "name": "Vent_Attract_Time_Min",
+          "value": "35"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "DEFAULT",
+        "near_target_exclusion_radius_first_stalk_max": "21",
+        "near_target_exclusion_radius_subsequent_stalk_max": "16",
+        "near_objective_exclusion_radius_first_stalk_min": "8",
+        "near_objective_exclusion_radius_first_stalk_max": "21",
+        "near_objective_exclusion_radius_subsequent_stalk_min": "8",
+        "near_objective_exclusion_radius_subsequent_stalk_max": "16",
+        "sweep_box_min_half_length": "14",
+        "Vent_Attract_Time_Min": "35"
+      },
+      "template": "DEFAULT"
+    },
+    "MODERATELY_INTENSE.BML": {
+      "file": "MODERATELY_INTENSE.BML",
+      "size": 1050,
+      "header": {
+        "pool_hint": 385,
+        "aux_hint": 995,
+        "file_size_hint": 1049
+      },
+      "records": [
+        {
+          "record_offset": 72,
+          "control": "0x700",
+          "owner_ref": "0x3e6",
+          "name_ref": 436,
+          "value_ref": 1041,
+          "name": "Template_Name",
+          "value": "DEFAULT"
+        },
+        {
+          "record_offset": 128,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 481,
+          "value_ref": 1028,
+          "name": "increase_sweep_duration",
+          "value": "45"
+        },
+        {
+          "record_offset": 144,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 787,
+          "value_ref": 1019,
+          "name": "near_target_exclusion_radius_first_stalk_max",
+          "value": "17"
+        },
+        {
+          "record_offset": 160,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 832,
+          "value_ref": 1010,
+          "name": "near_target_exclusion_radius_subsequent_stalk_max",
+          "value": "12"
+        },
+        {
+          "record_offset": 176,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 633,
+          "value_ref": 1036,
+          "name": "near_objective_exclusion_radius_first_stalk_min",
+          "value": "6"
+        },
+        {
+          "record_offset": 192,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 585,
+          "value_ref": 1019,
+          "name": "near_objective_exclusion_radius_first_stalk_max",
+          "value": "17"
+        },
+        {
+          "record_offset": 208,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 734,
+          "value_ref": 1036,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_min",
+          "value": "6"
+        },
+        {
+          "record_offset": 224,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 681,
+          "value_ref": 1010,
+          "name": "near_objective_exclusion_radius_subsequent_stalk_max",
+          "value": "12"
+        },
+        {
+          "record_offset": 240,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 558,
+          "value_ref": 1016,
+          "name": "menace_gauge_decrease_time",
+          "value": "15"
+        },
+        {
+          "record_offset": 256,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 536,
+          "value_ref": 1022,
+          "name": "menace_cool_down_time",
+          "value": "20"
+        },
+        {
+          "record_offset": 272,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 517,
+          "value_ref": 1028,
+          "name": "meance_deemed_time",
+          "value": "45"
+        },
+        {
+          "record_offset": 288,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 505,
+          "value_ref": 1031,
+          "name": "max_menaces",
+          "value": "5"
+        },
+        {
+          "record_offset": 304,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 927,
+          "value_ref": 1013,
+          "name": "sweep_box_half_width",
+          "value": "14"
+        },
+        {
+          "record_offset": 320,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 948,
+          "value_ref": 1010,
+          "name": "sweep_box_min_half_length",
+          "value": "12"
+        },
+        {
+          "record_offset": 336,
+          "control": "0x300",
+          "owner_ref": "0x3e6",
+          "name_ref": 450,
+          "value_ref": 1025,
+          "name": "Vent_Attract_Time_Min",
+          "value": "25"
+        },
+        {
+          "record_offset": 352,
+          "control": "0x700",
+          "owner_ref": "0x3eb",
+          "name_ref": 899,
+          "value_ref": 1033,
+          "name": "role_timeout_min",
+          "value": "50"
+        },
+        {
+          "record_offset": 368,
+          "control": "0x300",
+          "owner_ref": "0x3e6",
+          "name_ref": 882,
+          "value_ref": 1038,
+          "name": "role_timeout_max",
+          "value": "80"
+        }
+      ],
+      "attributes": {
+        "Template_Name": "DEFAULT",
+        "increase_sweep_duration": "45",
+        "near_target_exclusion_radius_first_stalk_max": "17",
+        "near_target_exclusion_radius_subsequent_stalk_max": "12",
+        "near_objective_exclusion_radius_first_stalk_min": "6",
+        "near_objective_exclusion_radius_first_stalk_max": "17",
+        "near_objective_exclusion_radius_subsequent_stalk_min": "6",
+        "near_objective_exclusion_radius_subsequent_stalk_max": "12",
+        "menace_gauge_decrease_time": "15",
+        "menace_cool_down_time": "20",
+        "meance_deemed_time": "45",
+        "max_menaces": "5",
+        "sweep_box_half_width": "14",
+        "sweep_box_min_half_length": "12",
+        "Vent_Attract_Time_Min": "25",
+        "role_timeout_min": "50",
+        "role_timeout_max": "80"
+      },
+      "template": "DEFAULT"
+    }
+  },
+  "resolved_templates": {
+    "ALIENCONFIGS.BML": {
+      "ID": "11",
+      "Name": "CREWEXPENDABLE_VENT",
+      "Filename": "AlienConfigs\\CREWEXPENDABLE_VENT"
+    },
+    "BACKSTAGEALERT.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "50",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "21",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "16",
+      "near_objective_exclusion_radius_first_stalk_min": "8",
+      "near_objective_exclusion_radius_first_stalk_max": "21",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "8",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "16",
+      "menace_gauge_decrease_time": "20",
+      "menace_cool_down_time": "25",
+      "meance_deemed_time": "40",
+      "max_menaces": "1",
+      "menace_gauge_seconds_to_fill": "3",
+      "sweep_box_half_width": "16",
+      "sweep_box_min_half_length": "14",
+      "Vent_Attract_Time_Min": "35",
+      "Vent_Attract_Time_Max": "120",
+      "role_timeout_min": "200",
+      "role_timeout_max": "400",
+      "min_distance": "5",
+      "max_distance": "35",
+      "min_idle_time": "5",
+      "max_idle_time": "10",
+      "killtrap_time": "25",
+      "ambush_timeout": "30",
+      "Template_Name": "MODERATE"
+    },
+    "BACKSTAGEHOLD.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "50",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "21",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "16",
+      "near_objective_exclusion_radius_first_stalk_min": "8",
+      "near_objective_exclusion_radius_first_stalk_max": "21",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "8",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "16",
+      "menace_gauge_decrease_time": "20",
+      "menace_cool_down_time": "25",
+      "meance_deemed_time": "40",
+      "max_menaces": "1",
+      "menace_gauge_seconds_to_fill": "3",
+      "sweep_box_half_width": "16",
+      "sweep_box_min_half_length": "14",
+      "Vent_Attract_Time_Min": "35",
+      "Vent_Attract_Time_Max": "120",
+      "role_timeout_min": "-1",
+      "role_timeout_max": "-1",
+      "min_distance": "5",
+      "max_distance": "35",
+      "min_idle_time": "1",
+      "max_idle_time": "5",
+      "killtrap_time": "90",
+      "ambush_timeout": "45",
+      "Template_Name": "MODERATE"
+    },
+    "BACKSTAGEHOLD_MILD.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "70",
+      "near_target_exclusion_radius_first_stalk_min": "8",
+      "near_target_exclusion_radius_first_stalk_max": "29",
+      "near_target_exclusion_radius_subsequent_stalk_min": "6",
+      "near_target_exclusion_radius_subsequent_stalk_max": "24",
+      "near_objective_exclusion_radius_first_stalk_min": "12",
+      "near_objective_exclusion_radius_first_stalk_max": "29",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "10",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "24",
+      "menace_gauge_decrease_time": "30",
+      "menace_cool_down_time": "30",
+      "meance_deemed_time": "20",
+      "max_menaces": "1",
+      "menace_gauge_seconds_to_fill": "2",
+      "sweep_box_half_width": "18",
+      "sweep_box_min_half_length": "18",
+      "Vent_Attract_Time_Min": "40",
+      "Vent_Attract_Time_Max": "180",
+      "role_timeout_min": "-1",
+      "role_timeout_max": "-1",
+      "min_distance": "5",
+      "max_distance": "35",
+      "min_idle_time": "1",
+      "max_idle_time": "5",
+      "killtrap_time": "90",
+      "ambush_timeout": "30",
+      "Template_Name": "MILD"
+    },
+    "BACKSTAGEHOLD_VCLOSE.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "50",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "21",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "16",
+      "near_objective_exclusion_radius_first_stalk_min": "8",
+      "near_objective_exclusion_radius_first_stalk_max": "21",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "8",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "16",
+      "menace_gauge_decrease_time": "20",
+      "menace_cool_down_time": "25",
+      "meance_deemed_time": "40",
+      "max_menaces": "1",
+      "menace_gauge_seconds_to_fill": "3",
+      "sweep_box_half_width": "16",
+      "sweep_box_min_half_length": "14",
+      "Vent_Attract_Time_Min": "35",
+      "Vent_Attract_Time_Max": "120",
+      "role_timeout_min": "-1",
+      "role_timeout_max": "-1",
+      "min_distance": "1",
+      "max_distance": "5",
+      "min_idle_time": "1",
+      "max_idle_time": "5",
+      "killtrap_time": "-1",
+      "ambush_timeout": "45",
+      "Template_Name": "BACKSTAGEHOLD"
+    },
+    "BACSTAGEHOLD_CLOSE.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "50",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "21",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "16",
+      "near_objective_exclusion_radius_first_stalk_min": "8",
+      "near_objective_exclusion_radius_first_stalk_max": "21",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "8",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "16",
+      "menace_gauge_decrease_time": "20",
+      "menace_cool_down_time": "25",
+      "meance_deemed_time": "40",
+      "max_menaces": "1",
+      "menace_gauge_seconds_to_fill": "3",
+      "sweep_box_half_width": "16",
+      "sweep_box_min_half_length": "14",
+      "Vent_Attract_Time_Min": "35",
+      "Vent_Attract_Time_Max": "120",
+      "role_timeout_min": "-1",
+      "role_timeout_max": "-1",
+      "min_distance": "5",
+      "max_distance": "30",
+      "min_idle_time": "1",
+      "max_idle_time": "5",
+      "killtrap_time": "-1",
+      "ambush_timeout": "45",
+      "Template_Name": "BACKSTAGEHOLD"
+    },
+    "CANTEEN.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "70",
+      "near_target_exclusion_radius_first_stalk_min": "8",
+      "near_target_exclusion_radius_first_stalk_max": "29",
+      "near_target_exclusion_radius_subsequent_stalk_min": "6",
+      "near_target_exclusion_radius_subsequent_stalk_max": "24",
+      "near_objective_exclusion_radius_first_stalk_min": "12",
+      "near_objective_exclusion_radius_first_stalk_max": "29",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "10",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "24",
+      "menace_gauge_decrease_time": "30",
+      "menace_cool_down_time": "30",
+      "meance_deemed_time": "20",
+      "max_menaces": "1",
+      "menace_gauge_seconds_to_fill": "2",
+      "sweep_box_half_width": "18",
+      "sweep_box_min_half_length": "18",
+      "Vent_Attract_Time_Min": "40",
+      "Vent_Attract_Time_Max": "180",
+      "role_timeout_min": "60",
+      "role_timeout_max": "100",
+      "min_distance": "10",
+      "max_distance": "40",
+      "min_idle_time": "5",
+      "max_idle_time": "10",
+      "killtrap_time": "40",
+      "ambush_timeout": "30",
+      "Template_Name": "MILD"
+    },
+    "CREWEXPENDABLE_VENT.BML": {
+      "decrease_sweep_duration": "5",
+      "increase_sweep_duration": "5",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "13",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "8",
+      "near_objective_exclusion_radius_first_stalk_min": "4",
+      "near_objective_exclusion_radius_first_stalk_max": "13",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "4",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "8",
+      "menace_gauge_decrease_time": "10",
+      "menace_cool_down_time": "15",
+      "meance_deemed_time": "50",
+      "max_menaces": "5",
+      "menace_gauge_seconds_to_fill": "4",
+      "sweep_box_half_width": "12",
+      "sweep_box_min_half_length": "10",
+      "Vent_Attract_Time_Min": "20",
+      "Vent_Attract_Time_Max": "30",
+      "role_timeout_min": "40",
+      "role_timeout_max": "60",
+      "min_distance": "10",
+      "max_distance": "20",
+      "min_idle_time": "30",
+      "max_idle_time": "40",
+      "killtrap_time": "40",
+      "ambush_timeout": "30",
+      "Template_Name": "INTENSE"
+    },
+    "DEFAULT.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "50",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "15",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "10",
+      "near_objective_exclusion_radius_first_stalk_min": "5",
+      "near_objective_exclusion_radius_first_stalk_max": "15",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "5",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "10",
+      "menace_gauge_decrease_time": "20",
+      "menace_cool_down_time": "25",
+      "meance_deemed_time": "40",
+      "max_menaces": "4",
+      "menace_gauge_seconds_to_fill": "3",
+      "sweep_box_half_width": "16",
+      "sweep_box_min_half_length": "15",
+      "Vent_Attract_Time_Min": "20",
+      "Vent_Attract_Time_Max": "120",
+      "role_timeout_min": "45",
+      "role_timeout_max": "60",
+      "min_distance": "10",
+      "max_distance": "40",
+      "min_idle_time": "5",
+      "max_idle_time": "10",
+      "killtrap_time": "40",
+      "ambush_timeout": "30"
+    },
+    "INTENSE.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "40",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "13",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "8",
+      "near_objective_exclusion_radius_first_stalk_min": "4",
+      "near_objective_exclusion_radius_first_stalk_max": "13",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "4",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "8",
+      "menace_gauge_decrease_time": "10",
+      "menace_cool_down_time": "15",
+      "meance_deemed_time": "50",
+      "max_menaces": "5",
+      "menace_gauge_seconds_to_fill": "4",
+      "sweep_box_half_width": "12",
+      "sweep_box_min_half_length": "10",
+      "Vent_Attract_Time_Min": "20",
+      "Vent_Attract_Time_Max": "60",
+      "role_timeout_min": "25",
+      "role_timeout_max": "40",
+      "min_distance": "10",
+      "max_distance": "40",
+      "min_idle_time": "5",
+      "max_idle_time": "10",
+      "killtrap_time": "40",
+      "ambush_timeout": "30",
+      "Template_Name": "DEFAULT"
+    },
+    "MILD.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "70",
+      "near_target_exclusion_radius_first_stalk_min": "8",
+      "near_target_exclusion_radius_first_stalk_max": "29",
+      "near_target_exclusion_radius_subsequent_stalk_min": "6",
+      "near_target_exclusion_radius_subsequent_stalk_max": "24",
+      "near_objective_exclusion_radius_first_stalk_min": "12",
+      "near_objective_exclusion_radius_first_stalk_max": "29",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "10",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "24",
+      "menace_gauge_decrease_time": "30",
+      "menace_cool_down_time": "30",
+      "meance_deemed_time": "20",
+      "max_menaces": "3",
+      "menace_gauge_seconds_to_fill": "2",
+      "sweep_box_half_width": "18",
+      "sweep_box_min_half_length": "18",
+      "Vent_Attract_Time_Min": "40",
+      "Vent_Attract_Time_Max": "180",
+      "role_timeout_min": "60",
+      "role_timeout_max": "100",
+      "min_distance": "10",
+      "max_distance": "40",
+      "min_idle_time": "5",
+      "max_idle_time": "10",
+      "killtrap_time": "40",
+      "ambush_timeout": "30",
+      "Template_Name": "DEFAULT"
+    },
+    "MODERATE.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "50",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "21",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "16",
+      "near_objective_exclusion_radius_first_stalk_min": "8",
+      "near_objective_exclusion_radius_first_stalk_max": "21",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "8",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "16",
+      "menace_gauge_decrease_time": "20",
+      "menace_cool_down_time": "25",
+      "meance_deemed_time": "40",
+      "max_menaces": "4",
+      "menace_gauge_seconds_to_fill": "3",
+      "sweep_box_half_width": "16",
+      "sweep_box_min_half_length": "14",
+      "Vent_Attract_Time_Min": "35",
+      "Vent_Attract_Time_Max": "120",
+      "role_timeout_min": "45",
+      "role_timeout_max": "60",
+      "min_distance": "10",
+      "max_distance": "40",
+      "min_idle_time": "5",
+      "max_idle_time": "10",
+      "killtrap_time": "40",
+      "ambush_timeout": "30",
+      "Template_Name": "DEFAULT"
+    },
+    "MODERATELY_INTENSE.BML": {
+      "decrease_sweep_duration": "30",
+      "increase_sweep_duration": "45",
+      "near_target_exclusion_radius_first_stalk_min": "0",
+      "near_target_exclusion_radius_first_stalk_max": "17",
+      "near_target_exclusion_radius_subsequent_stalk_min": "0",
+      "near_target_exclusion_radius_subsequent_stalk_max": "12",
+      "near_objective_exclusion_radius_first_stalk_min": "6",
+      "near_objective_exclusion_radius_first_stalk_max": "17",
+      "near_objective_exclusion_radius_subsequent_stalk_min": "6",
+      "near_objective_exclusion_radius_subsequent_stalk_max": "12",
+      "menace_gauge_decrease_time": "15",
+      "menace_cool_down_time": "20",
+      "meance_deemed_time": "45",
+      "max_menaces": "5",
+      "menace_gauge_seconds_to_fill": "3",
+      "sweep_box_half_width": "14",
+      "sweep_box_min_half_length": "12",
+      "Vent_Attract_Time_Min": "25",
+      "Vent_Attract_Time_Max": "120",
+      "role_timeout_min": "50",
+      "role_timeout_max": "80",
+      "min_distance": "10",
+      "max_distance": "40",
+      "min_idle_time": "5",
+      "max_idle_time": "10",
+      "killtrap_time": "40",
+      "ambush_timeout": "30",
+      "Template_Name": "DEFAULT"
+    }
+  }
+}

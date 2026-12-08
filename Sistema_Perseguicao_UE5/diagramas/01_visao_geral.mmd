@@ -1,0 +1,20 @@
+flowchart TB
+    subgraph ENT["Entradas"]
+        J[Jogador e mundo]
+        P[Perfil de dificuldade]
+    end
+    subgraph MACRO["Cérebro macro"]
+        D["<b>Diretor de Tensão</b><br/>medidor de ameaça, modo,<br/>tempo de alívio, dica"]
+    end
+    subgraph MICRO["Cérebro micro"]
+        S[Sentidos: visão, som, dano, toque]
+        N[Navegação, dutos, nós de bastidor]
+        C["<b>Behavior Tree da Criatura</b>"]
+    end
+    A["<b>Ações no jogo</b><br/>Investigar / Procurar / Perseguir / Atacar / Recuar<br/>(o resultado volta para o jogador e o mundo)"]
+    J --> D
+    P --> D
+    D -->|"modo, região aproximada,<br/>ordem de recuo"| C
+    S --> C
+    N --> C
+    C --> A

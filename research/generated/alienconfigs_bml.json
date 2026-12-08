@@ -1,0 +1,1861 @@
+{
+  "ALIENCONFIGS.BML": {
+    "bytes": 1510,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        889,
+        982,
+        1509
+      ]
+    },
+    "strings": [
+      {
+        "offset": 894,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 899,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 911,
+        "encoding": "ascii",
+        "text": "AlienConfigs"
+      },
+      {
+        "offset": 924,
+        "encoding": "ascii",
+        "text": "Filename"
+      },
+      {
+        "offset": 936,
+        "encoding": "ascii",
+        "text": "Name"
+      },
+      {
+        "offset": 941,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 950,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 961,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 970,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 992,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 1005,
+        "encoding": "utf16le",
+        "text": "123456789"
+      },
+      {
+        "offset": 1023,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\BACKSTAGEALERT"
+      },
+      {
+        "offset": 1051,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\BACKSTAGEHOLD"
+      },
+      {
+        "offset": 1078,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\BACKSTAGEHOLD_MILD"
+      },
+      {
+        "offset": 1110,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\BACKSTAGEHOLD_VCLOSE"
+      },
+      {
+        "offset": 1144,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\BACSTAGEHOLD_CLOSE"
+      },
+      {
+        "offset": 1176,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\CANTEEN"
+      },
+      {
+        "offset": 1197,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\CREWEXPENDABLE_VENT"
+      },
+      {
+        "offset": 1230,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\DEFAULT"
+      },
+      {
+        "offset": 1251,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\INTENSE"
+      },
+      {
+        "offset": 1272,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\MILD"
+      },
+      {
+        "offset": 1290,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\MODERATE"
+      },
+      {
+        "offset": 1312,
+        "encoding": "ascii",
+        "text": "AlienConfigs\\MODERATELY_INTENSE"
+      },
+      {
+        "offset": 1344,
+        "encoding": "ascii",
+        "text": "BACKSTAGEALERT"
+      },
+      {
+        "offset": 1359,
+        "encoding": "ascii",
+        "text": "BACKSTAGEHOLD"
+      },
+      {
+        "offset": 1373,
+        "encoding": "ascii",
+        "text": "BACKSTAGEHOLD_MILD"
+      },
+      {
+        "offset": 1392,
+        "encoding": "ascii",
+        "text": "BACKSTAGEHOLD_VCLOSE"
+      },
+      {
+        "offset": 1413,
+        "encoding": "ascii",
+        "text": "BACSTAGEHOLD_CLOSE"
+      },
+      {
+        "offset": 1432,
+        "encoding": "ascii",
+        "text": "CANTEEN"
+      },
+      {
+        "offset": 1440,
+        "encoding": "ascii",
+        "text": "CREWEXPENDABLE_VENT"
+      },
+      {
+        "offset": 1460,
+        "encoding": "ascii",
+        "text": "DEFAULT"
+      },
+      {
+        "offset": 1468,
+        "encoding": "ascii",
+        "text": "INTENSE"
+      },
+      {
+        "offset": 1476,
+        "encoding": "ascii",
+        "text": "MILD"
+      },
+      {
+        "offset": 1481,
+        "encoding": "ascii",
+        "text": "MODERATE"
+      },
+      {
+        "offset": 1490,
+        "encoding": "ascii",
+        "text": "MODERATELY_INTENSE"
+      }
+    ]
+  },
+  "BACKSTAGEALERT.BML": {
+    "bytes": 861,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        321,
+        810,
+        860
+      ]
+    },
+    "strings": [
+      {
+        "offset": 326,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 331,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 343,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 353,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 372,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 386,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 395,
+        "encoding": "ascii",
+        "text": "killtrap_time"
+      },
+      {
+        "offset": 409,
+        "encoding": "ascii",
+        "text": "max_distance"
+      },
+      {
+        "offset": 422,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 434,
+        "encoding": "ascii",
+        "text": "min_distance"
+      },
+      {
+        "offset": 447,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 495,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 543,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 596,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 649,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 694,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 744,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 761,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 778,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 789,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 798,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 820,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 851,
+        "encoding": "ascii",
+        "text": "MODERATE"
+      }
+    ]
+  },
+  "BACKSTAGEHOLD.BML": {
+    "bytes": 549,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        273,
+        508,
+        548
+      ]
+    },
+    "strings": [
+      {
+        "offset": 278,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 283,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 295,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 305,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 324,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 338,
+        "encoding": "ascii",
+        "text": "ambush_timeout"
+      },
+      {
+        "offset": 353,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 362,
+        "encoding": "ascii",
+        "text": "killtrap_time"
+      },
+      {
+        "offset": 376,
+        "encoding": "ascii",
+        "text": "max_distance"
+      },
+      {
+        "offset": 389,
+        "encoding": "ascii",
+        "text": "max_idle_time"
+      },
+      {
+        "offset": 403,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 415,
+        "encoding": "ascii",
+        "text": "min_distance"
+      },
+      {
+        "offset": 428,
+        "encoding": "ascii",
+        "text": "min_idle_time"
+      },
+      {
+        "offset": 442,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 459,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 476,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 487,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 496,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 518,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 539,
+        "encoding": "ascii",
+        "text": "MODERATE"
+      }
+    ]
+  },
+  "BACKSTAGEHOLD_MILD.BML": {
+    "bytes": 545,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        273,
+        508,
+        544
+      ]
+    },
+    "strings": [
+      {
+        "offset": 278,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 283,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 295,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 305,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 324,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 338,
+        "encoding": "ascii",
+        "text": "ambush_timeout"
+      },
+      {
+        "offset": 353,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 362,
+        "encoding": "ascii",
+        "text": "killtrap_time"
+      },
+      {
+        "offset": 376,
+        "encoding": "ascii",
+        "text": "max_distance"
+      },
+      {
+        "offset": 389,
+        "encoding": "ascii",
+        "text": "max_idle_time"
+      },
+      {
+        "offset": 403,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 415,
+        "encoding": "ascii",
+        "text": "min_distance"
+      },
+      {
+        "offset": 428,
+        "encoding": "ascii",
+        "text": "min_idle_time"
+      },
+      {
+        "offset": 442,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 459,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 476,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 487,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 496,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 518,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 539,
+        "encoding": "ascii",
+        "text": "MILD"
+      }
+    ]
+  },
+  "BACKSTAGEHOLD_VCLOSE.BML": {
+    "bytes": 446,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        217,
+        406,
+        445
+      ]
+    },
+    "strings": [
+      {
+        "offset": 222,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 227,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 239,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 249,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 268,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 282,
+        "encoding": "ascii",
+        "text": "ambush_timeout"
+      },
+      {
+        "offset": 297,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 306,
+        "encoding": "ascii",
+        "text": "killtrap_time"
+      },
+      {
+        "offset": 320,
+        "encoding": "ascii",
+        "text": "max_distance"
+      },
+      {
+        "offset": 333,
+        "encoding": "ascii",
+        "text": "max_idle_time"
+      },
+      {
+        "offset": 347,
+        "encoding": "ascii",
+        "text": "min_distance"
+      },
+      {
+        "offset": 360,
+        "encoding": "ascii",
+        "text": "min_idle_time"
+      },
+      {
+        "offset": 374,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 385,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 394,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 416,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 431,
+        "encoding": "ascii",
+        "text": "BACKSTAGEHOLD"
+      }
+    ]
+  },
+  "BACSTAGEHOLD_CLOSE.BML": {
+    "bytes": 449,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        217,
+        406,
+        448
+      ]
+    },
+    "strings": [
+      {
+        "offset": 222,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 227,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 239,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 249,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 268,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 282,
+        "encoding": "ascii",
+        "text": "ambush_timeout"
+      },
+      {
+        "offset": 297,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 306,
+        "encoding": "ascii",
+        "text": "killtrap_time"
+      },
+      {
+        "offset": 320,
+        "encoding": "ascii",
+        "text": "max_distance"
+      },
+      {
+        "offset": 333,
+        "encoding": "ascii",
+        "text": "max_idle_time"
+      },
+      {
+        "offset": 347,
+        "encoding": "ascii",
+        "text": "min_distance"
+      },
+      {
+        "offset": 360,
+        "encoding": "ascii",
+        "text": "min_idle_time"
+      },
+      {
+        "offset": 374,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 385,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 394,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 416,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 434,
+        "encoding": "ascii",
+        "text": "BACKSTAGEHOLD"
+      }
+    ]
+  },
+  "CANTEEN.BML": {
+    "bytes": 1272,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        449,
+        1205,
+        1271
+      ]
+    },
+    "strings": [
+      {
+        "offset": 454,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 459,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 471,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 481,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 500,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 514,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Max"
+      },
+      {
+        "offset": 536,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Min"
+      },
+      {
+        "offset": 558,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 567,
+        "encoding": "ascii",
+        "text": "increase_sweep_duration"
+      },
+      {
+        "offset": 591,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 603,
+        "encoding": "ascii",
+        "text": "meance_deemed_time"
+      },
+      {
+        "offset": 622,
+        "encoding": "ascii",
+        "text": "menace_cool_down_time"
+      },
+      {
+        "offset": 644,
+        "encoding": "ascii",
+        "text": "menace_gauge_decrease_time"
+      },
+      {
+        "offset": 671,
+        "encoding": "ascii",
+        "text": "menace_gauge_seconds_to_fill"
+      },
+      {
+        "offset": 700,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 748,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 796,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 849,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 902,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 947,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 992,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 1042,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 1092,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 1109,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 1126,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 1137,
+        "encoding": "ascii",
+        "text": "sweep_box_half_width"
+      },
+      {
+        "offset": 1158,
+        "encoding": "ascii",
+        "text": "sweep_box_min_half_length"
+      },
+      {
+        "offset": 1184,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 1193,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 1215,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 1266,
+        "encoding": "ascii",
+        "text": "MILD"
+      }
+    ]
+  },
+  "CREWEXPENDABLE_VENT.BML": {
+    "bytes": 1264,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        481,
+        1207,
+        1263
+      ]
+    },
+    "strings": [
+      {
+        "offset": 486,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 491,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 503,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 513,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 532,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 546,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Max"
+      },
+      {
+        "offset": 568,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Min"
+      },
+      {
+        "offset": 590,
+        "encoding": "ascii",
+        "text": "decrease_sweep_duration"
+      },
+      {
+        "offset": 614,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 623,
+        "encoding": "ascii",
+        "text": "increase_sweep_duration"
+      },
+      {
+        "offset": 647,
+        "encoding": "ascii",
+        "text": "max_distance"
+      },
+      {
+        "offset": 660,
+        "encoding": "ascii",
+        "text": "max_idle_time"
+      },
+      {
+        "offset": 674,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 686,
+        "encoding": "ascii",
+        "text": "meance_deemed_time"
+      },
+      {
+        "offset": 705,
+        "encoding": "ascii",
+        "text": "menace_cool_down_time"
+      },
+      {
+        "offset": 727,
+        "encoding": "ascii",
+        "text": "menace_gauge_decrease_time"
+      },
+      {
+        "offset": 754,
+        "encoding": "ascii",
+        "text": "menace_gauge_seconds_to_fill"
+      },
+      {
+        "offset": 783,
+        "encoding": "ascii",
+        "text": "min_idle_time"
+      },
+      {
+        "offset": 797,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 845,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 893,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 946,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 999,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 1044,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 1094,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 1111,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 1128,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 1139,
+        "encoding": "ascii",
+        "text": "sweep_box_half_width"
+      },
+      {
+        "offset": 1160,
+        "encoding": "ascii",
+        "text": "sweep_box_min_half_length"
+      },
+      {
+        "offset": 1186,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 1195,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 1217,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 1255,
+        "encoding": "ascii",
+        "text": "INTENSE"
+      }
+    ]
+  },
+  "DEFAULT.BML": {
+    "bytes": 1478,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        557,
+        1420,
+        1477
+      ]
+    },
+    "strings": [
+      {
+        "offset": 562,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 567,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 579,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 589,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 608,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 622,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Max"
+      },
+      {
+        "offset": 644,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Min"
+      },
+      {
+        "offset": 666,
+        "encoding": "ascii",
+        "text": "ambush_timeout"
+      },
+      {
+        "offset": 681,
+        "encoding": "ascii",
+        "text": "decrease_sweep_duration"
+      },
+      {
+        "offset": 705,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 714,
+        "encoding": "ascii",
+        "text": "increase_sweep_duration"
+      },
+      {
+        "offset": 738,
+        "encoding": "ascii",
+        "text": "killtrap_time"
+      },
+      {
+        "offset": 752,
+        "encoding": "ascii",
+        "text": "max_distance"
+      },
+      {
+        "offset": 765,
+        "encoding": "ascii",
+        "text": "max_idle_time"
+      },
+      {
+        "offset": 779,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 791,
+        "encoding": "ascii",
+        "text": "meance_deemed_time"
+      },
+      {
+        "offset": 810,
+        "encoding": "ascii",
+        "text": "menace_cool_down_time"
+      },
+      {
+        "offset": 832,
+        "encoding": "ascii",
+        "text": "menace_gauge_decrease_time"
+      },
+      {
+        "offset": 859,
+        "encoding": "ascii",
+        "text": "menace_gauge_seconds_to_fill"
+      },
+      {
+        "offset": 888,
+        "encoding": "ascii",
+        "text": "min_distance"
+      },
+      {
+        "offset": 901,
+        "encoding": "ascii",
+        "text": "min_idle_time"
+      },
+      {
+        "offset": 915,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 963,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 1011,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 1064,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 1117,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 1162,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 1207,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 1257,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 1307,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 1324,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 1341,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 1352,
+        "encoding": "ascii",
+        "text": "sweep_box_half_width"
+      },
+      {
+        "offset": 1373,
+        "encoding": "ascii",
+        "text": "sweep_box_min_half_length"
+      },
+      {
+        "offset": 1399,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 1408,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 1430,
+        "encoding": "ascii",
+        "text": "    "
+      }
+    ]
+  },
+  "INTENSE.BML": {
+    "bytes": 1135,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        417,
+        1078,
+        1134
+      ]
+    },
+    "strings": [
+      {
+        "offset": 422,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 427,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 439,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 449,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 468,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 482,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Max"
+      },
+      {
+        "offset": 504,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Min"
+      },
+      {
+        "offset": 526,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 535,
+        "encoding": "ascii",
+        "text": "increase_sweep_duration"
+      },
+      {
+        "offset": 559,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 571,
+        "encoding": "ascii",
+        "text": "meance_deemed_time"
+      },
+      {
+        "offset": 590,
+        "encoding": "ascii",
+        "text": "menace_cool_down_time"
+      },
+      {
+        "offset": 612,
+        "encoding": "ascii",
+        "text": "menace_gauge_decrease_time"
+      },
+      {
+        "offset": 639,
+        "encoding": "ascii",
+        "text": "menace_gauge_seconds_to_fill"
+      },
+      {
+        "offset": 668,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 716,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 764,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 817,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 870,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 915,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 965,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 982,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 999,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 1010,
+        "encoding": "ascii",
+        "text": "sweep_box_half_width"
+      },
+      {
+        "offset": 1031,
+        "encoding": "ascii",
+        "text": "sweep_box_min_half_length"
+      },
+      {
+        "offset": 1057,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 1066,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 1088,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 1126,
+        "encoding": "ascii",
+        "text": "DEFAULT"
+      }
+    ]
+  },
+  "MILD.BML": {
+    "bytes": 1275,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        449,
+        1205,
+        1274
+      ]
+    },
+    "strings": [
+      {
+        "offset": 454,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 459,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 471,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 481,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 500,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 514,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Max"
+      },
+      {
+        "offset": 536,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Min"
+      },
+      {
+        "offset": 558,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 567,
+        "encoding": "ascii",
+        "text": "increase_sweep_duration"
+      },
+      {
+        "offset": 591,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 603,
+        "encoding": "ascii",
+        "text": "meance_deemed_time"
+      },
+      {
+        "offset": 622,
+        "encoding": "ascii",
+        "text": "menace_cool_down_time"
+      },
+      {
+        "offset": 644,
+        "encoding": "ascii",
+        "text": "menace_gauge_decrease_time"
+      },
+      {
+        "offset": 671,
+        "encoding": "ascii",
+        "text": "menace_gauge_seconds_to_fill"
+      },
+      {
+        "offset": 700,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 748,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 796,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 849,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 902,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 947,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 992,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 1042,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 1092,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 1109,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 1126,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 1137,
+        "encoding": "ascii",
+        "text": "sweep_box_half_width"
+      },
+      {
+        "offset": 1158,
+        "encoding": "ascii",
+        "text": "sweep_box_min_half_length"
+      },
+      {
+        "offset": 1184,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 1193,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 1215,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 1266,
+        "encoding": "ascii",
+        "text": "DEFAULT"
+      }
+    ]
+  },
+  "MODERATE.BML": {
+    "bytes": 707,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        237,
+        669,
+        706
+      ]
+    },
+    "strings": [
+      {
+        "offset": 242,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 247,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 259,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 269,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 283,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Min"
+      },
+      {
+        "offset": 305,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 314,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 362,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 410,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 463,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 516,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 561,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 611,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 622,
+        "encoding": "ascii",
+        "text": "sweep_box_min_half_length"
+      },
+      {
+        "offset": 648,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 657,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 679,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 698,
+        "encoding": "ascii",
+        "text": "DEFAULT"
+      }
+    ]
+  },
+  "MODERATELY_INTENSE.BML": {
+    "bytes": 1050,
+    "header": {
+      "magic": "xml\u0000",
+      "u32_after_magic": [
+        385,
+        995,
+        1049
+      ]
+    },
+    "strings": [
+      {
+        "offset": 390,
+        "encoding": "ascii",
+        "text": "?xml"
+      },
+      {
+        "offset": 395,
+        "encoding": "ascii",
+        "text": "AlienConfig"
+      },
+      {
+        "offset": 407,
+        "encoding": "ascii",
+        "text": "AreaSweep"
+      },
+      {
+        "offset": 417,
+        "encoding": "ascii",
+        "text": "BackstageAreaSweep"
+      },
+      {
+        "offset": 436,
+        "encoding": "ascii",
+        "text": "Template_Name"
+      },
+      {
+        "offset": 450,
+        "encoding": "ascii",
+        "text": "Vent_Attract_Time_Min"
+      },
+      {
+        "offset": 472,
+        "encoding": "ascii",
+        "text": "encoding"
+      },
+      {
+        "offset": 481,
+        "encoding": "ascii",
+        "text": "increase_sweep_duration"
+      },
+      {
+        "offset": 505,
+        "encoding": "ascii",
+        "text": "max_menaces"
+      },
+      {
+        "offset": 517,
+        "encoding": "ascii",
+        "text": "meance_deemed_time"
+      },
+      {
+        "offset": 536,
+        "encoding": "ascii",
+        "text": "menace_cool_down_time"
+      },
+      {
+        "offset": 558,
+        "encoding": "ascii",
+        "text": "menace_gauge_decrease_time"
+      },
+      {
+        "offset": 585,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 633,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_first_stalk_min"
+      },
+      {
+        "offset": 681,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 734,
+        "encoding": "ascii",
+        "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+      },
+      {
+        "offset": 787,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_first_stalk_max"
+      },
+      {
+        "offset": 832,
+        "encoding": "ascii",
+        "text": "near_target_exclusion_radius_subsequent_stalk_max"
+      },
+      {
+        "offset": 882,
+        "encoding": "ascii",
+        "text": "role_timeout_max"
+      },
+      {
+        "offset": 899,
+        "encoding": "ascii",
+        "text": "role_timeout_min"
+      },
+      {
+        "offset": 916,
+        "encoding": "ascii",
+        "text": "standalone"
+      },
+      {
+        "offset": 927,
+        "encoding": "ascii",
+        "text": "sweep_box_half_width"
+      },
+      {
+        "offset": 948,
+        "encoding": "ascii",
+        "text": "sweep_box_min_half_length"
+      },
+      {
+        "offset": 974,
+        "encoding": "ascii",
+        "text": "us-ascii"
+      },
+      {
+        "offset": 983,
+        "encoding": "ascii",
+        "text": "version"
+      },
+      {
+        "offset": 1005,
+        "encoding": "ascii",
+        "text": "    "
+      },
+      {
+        "offset": 1041,
+        "encoding": "ascii",
+        "text": "DEFAULT"
+      }
+    ]
+  }
+}

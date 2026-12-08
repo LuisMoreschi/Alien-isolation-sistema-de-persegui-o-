@@ -1,0 +1,7 @@
+flowchart TB
+    I((Início)) --> C
+    C["<b>CAÇA</b><br/>Ameaça sobe com<br/>proximidade e visão"]
+    A["<b>ALÍVIO</b><br/>Criatura no bastidor,<br/>ameaça desce"]
+    C -->|"Ameaça chega a 1<br/>(encontros + 1)"| A
+    C -.->|"Script força recuo"| A
+    A -->|"Tempo de alívio acabou<br/>→ diretor gera nova dica"| C

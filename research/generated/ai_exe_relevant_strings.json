@@ -1,0 +1,5542 @@
+[
+  {
+    "offset": 14392684,
+    "encoding": "ascii",
+    "text": "anim_callback_sys_search_deep_crouch_finished"
+  },
+  {
+    "offset": 14392732,
+    "encoding": "ascii",
+    "text": "ACT_SYS_SEARCH_DEEP_CROUCH"
+  },
+  {
+    "offset": 14396040,
+    "encoding": "ascii",
+    "text": "VentLockReason"
+  },
+  {
+    "offset": 14397100,
+    "encoding": "ascii",
+    "text": "ATOMIC_MOVE_TO_BACKSTAGE_VIA_VENT_CLOSEST_TO_ALIEN"
+  },
+  {
+    "offset": 14398196,
+    "encoding": "ascii",
+    "text": "ATOMIC_MOVE_TO_FRONTSTAGE_VIA_FLANKED_VENT_CLOSEST_TO_PLAYER"
+  },
+  {
+    "offset": 14398504,
+    "encoding": "ascii",
+    "text": "ResetMenaceGauge"
+  },
+  {
+    "offset": 14398532,
+    "encoding": "ascii",
+    "text": "AggressiveMenace"
+  },
+  {
+    "offset": 14399816,
+    "encoding": "ascii",
+    "text": "AlienAction"
+  },
+  {
+    "offset": 14399940,
+    "encoding": "ascii",
+    "text": "EventB"
+  },
+  {
+    "offset": 14399948,
+    "encoding": "ascii",
+    "text": "EventA"
+  },
+  {
+    "offset": 14401972,
+    "encoding": "ascii",
+    "text": "CONDITION_EVENT_A_OCCURED_AFTER_B"
+  },
+  {
+    "offset": 14402124,
+    "encoding": "ascii",
+    "text": "ALIEN"
+  },
+  {
+    "offset": 14438820,
+    "encoding": "ascii",
+    "text": "PRESENCE_KILLED_BY_ALIEN"
+  },
+  {
+    "offset": 14438848,
+    "encoding": "ascii",
+    "text": "CA_ALIENDEATHCOUNT_STAT"
+  },
+  {
+    "offset": 14439316,
+    "encoding": "ascii",
+    "text": "Backstage"
+  },
+  {
+    "offset": 14453544,
+    "encoding": "ascii",
+    "text": "CA_M09_NOT_KILLED_BY_ALIEN"
+  },
+  {
+    "offset": 14531076,
+    "encoding": "ascii",
+    "text": "Unseen_In_Vent"
+  },
+  {
+    "offset": 14531092,
+    "encoding": "ascii",
+    "text": "Seen_In_Vent"
+  },
+  {
+    "offset": 14569624,
+    "encoding": "ascii",
+    "text": "Invalid AlienConfig GOE table name %s in NPC_ALIEN_CONFIG, must match GOE list view with correct capitals!"
+  },
+  {
+    "offset": 14636775,
+    "encoding": "ascii",
+    "text": "=You can only use one sensed object attached to this pin"
+  },
+  {
+    "offset": 14640216,
+    "encoding": "ascii",
+    "text": "SET_ALIEN_DEVELOPMENT_STAGE"
+  },
+  {
+    "offset": 14640536,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_WORKER_LOOK_AT"
+  },
+  {
+    "offset": 14641056,
+    "encoding": "ascii",
+    "text": "SET_HIDING_SEARCH_RADIUS"
+  },
+  {
+    "offset": 14641112,
+    "encoding": "ascii",
+    "text": "WITHDRAW_ALIEN"
+  },
+  {
+    "offset": 14641664,
+    "encoding": "ascii",
+    "text": "SCREEN_EFFECT_EVENT_MONITOR"
+  },
+  {
+    "offset": 14641968,
+    "encoding": "ascii",
+    "text": "CHR_VENT_MONITOR"
+  },
+  {
+    "offset": 14642692,
+    "encoding": "ascii",
+    "text": "NPC_SENSE_LIMITER"
+  },
+  {
+    "offset": 14642712,
+    "encoding": "ascii",
+    "text": "NPC_ALL_SENSE_LIMITER"
+  },
+  {
+    "offset": 14642736,
+    "encoding": "ascii",
+    "text": "NPC_RESET_SENSES_AND_MEMORY"
+  },
+  {
+    "offset": 14642792,
+    "encoding": "ascii",
+    "text": "NPC_ALIEN_CONFIG"
+  },
+  {
+    "offset": 14642812,
+    "encoding": "ascii",
+    "text": "NPC_SET_SENSE_SET"
+  },
+  {
+    "offset": 14642832,
+    "encoding": "ascii",
+    "text": "NPC_FAKE_SENSE"
+  },
+  {
+    "offset": 14642868,
+    "encoding": "ascii",
+    "text": "DEBUG_SENSE_LEVELS"
+  },
+  {
+    "offset": 14643404,
+    "encoding": "ascii",
+    "text": "NPC_NOTIFY_DYNAMIC_DIALOGUE_EVENT"
+  },
+  {
+    "offset": 14643572,
+    "encoding": "ascii",
+    "text": "TRAV_1SHOT_VENT_ENTRANCE"
+  },
+  {
+    "offset": 14643600,
+    "encoding": "ascii",
+    "text": "TRAV_1SHOT_VENT_EXIT"
+  },
+  {
+    "offset": 14643624,
+    "encoding": "ascii",
+    "text": "TRAV_1SHOT_FLOOR_VENT_ENTRANCE"
+  },
+  {
+    "offset": 14643656,
+    "encoding": "ascii",
+    "text": "TRAV_1SHOT_FLOOR_VENT_EXIT"
+  },
+  {
+    "offset": 14815536,
+    "encoding": "ascii",
+    "text": "Error - Vent Entrance does not have a vent system associated with it - please check your level - Andy"
+  },
+  {
+    "offset": 14867164,
+    "encoding": "ascii",
+    "text": "PickupSpawner does not reference a valid inventory item"
+  },
+  {
+    "offset": 14894616,
+    "encoding": "ascii",
+    "text": "Error - event value %d is out of range in GLOBAL EVENT %s- Andy"
+  },
+  {
+    "offset": 14923612,
+    "encoding": "ascii",
+    "text": "SEARCH ("
+  },
+  {
+    "offset": 14923624,
+    "encoding": "ascii",
+    "text": "SEARCH"
+  },
+  {
+    "offset": 14927944,
+    "encoding": "ascii",
+    "text": "You have probably attached an InventoryItem with an invalid name."
+  },
+  {
+    "offset": 14928016,
+    "encoding": "ascii",
+    "text": "You have probably attached something to the items pin which is not an InventoryItem."
+  },
+  {
+    "offset": 14931392,
+    "encoding": "ascii",
+    "text": "FILTER_IS_WITHDRAWN_ALIEN"
+  },
+  {
+    "offset": 14931540,
+    "encoding": "ascii",
+    "text": "FILTER_IS_IN_INVENTORY"
+  },
+  {
+    "offset": 14931872,
+    "encoding": "ascii",
+    "text": "FILTER_IS_VALID_INVENTORY_ITEM"
+  },
+  {
+    "offset": 14932108,
+    "encoding": "ascii",
+    "text": "LOGIC_VENT_ENTRANCE"
+  },
+  {
+    "offset": 14932128,
+    "encoding": "ascii",
+    "text": "LOGIC_VENT_SYSTEM"
+  },
+  {
+    "offset": 14932948,
+    "encoding": "ascii",
+    "text": "ADD_TO_INVENTORY"
+  },
+  {
+    "offset": 14932968,
+    "encoding": "ascii",
+    "text": "REMOVE_FROM_INVENTORY"
+  },
+  {
+    "offset": 14933140,
+    "encoding": "ascii",
+    "text": "INVENTORY_ITEM_LINK"
+  },
+  {
+    "offset": 14933160,
+    "encoding": "ascii",
+    "text": "GET_INVENTORY_ITEM_NAME"
+  },
+  {
+    "offset": 14933908,
+    "encoding": "ascii",
+    "text": "GLOBAL_EVENT"
+  },
+  {
+    "offset": 14933924,
+    "encoding": "ascii",
+    "text": "GLOBAL_EVENT_MONITOR"
+  },
+  {
+    "offset": 15019512,
+    "encoding": "ascii",
+    "text": "inventory_database"
+  },
+  {
+    "offset": 15019532,
+    "encoding": "ascii",
+    "text": "inventory"
+  },
+  {
+    "offset": 15367976,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_JOB_ENTITY"
+  },
+  {
+    "offset": 15368008,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_FLARE_JOB_ENTITY"
+  },
+  {
+    "offset": 15368092,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_TARGET_JOB_ENTITY"
+  },
+  {
+    "offset": 15368328,
+    "encoding": "ascii",
+    "text": "PATHFINDING_ALIEN_BACKSTAGE_NODE"
+  },
+  {
+    "offset": 15368860,
+    "encoding": "ascii",
+    "text": "NPC_DEFINE_BACKSTAGE_AVOIDANCE_AREA"
+  },
+  {
+    "offset": 15369620,
+    "encoding": "ascii",
+    "text": "NPC_GET_LAST_SENSED_POSITION"
+  },
+  {
+    "offset": 15371600,
+    "encoding": "ascii",
+    "text": "AT_ALIEN_THREAT_AWARE"
+  },
+  {
+    "offset": 15371704,
+    "encoding": "ascii",
+    "text": "AT_SYS_SEARCH_DEEP_CROUCH"
+  },
+  {
+    "offset": 15371812,
+    "encoding": "ascii",
+    "text": "AT_ALIEN_MELEE_GRAPPLE_VICTIM"
+  },
+  {
+    "offset": 15371844,
+    "encoding": "ascii",
+    "text": "AT_ALIEN_MELEE_GRAPPLE"
+  },
+  {
+    "offset": 15371868,
+    "encoding": "ascii",
+    "text": "AT_BACKSTAGE_IDLE"
+  },
+  {
+    "offset": 15371888,
+    "encoding": "ascii",
+    "text": "AT_BACKSTAGE_MOVE_NO_PATH"
+  },
+  {
+    "offset": 15371916,
+    "encoding": "ascii",
+    "text": "AT_BACKSTAGE_MOVE"
+  },
+  {
+    "offset": 15372272,
+    "encoding": "ascii",
+    "text": "AT_FACEHUGGER_VENT_ATTACK"
+  },
+  {
+    "offset": 15372300,
+    "encoding": "ascii",
+    "text": "AT_ALIEN_HIT_AND_RUN_ATTACK_VICTIM"
+  },
+  {
+    "offset": 15372336,
+    "encoding": "ascii",
+    "text": "AT_ALIEN_HIT_AND_RUN_ATTACK"
+  },
+  {
+    "offset": 15372388,
+    "encoding": "ascii",
+    "text": "AT_NPCAlienVentLocomotion"
+  },
+  {
+    "offset": 15372936,
+    "encoding": "ascii",
+    "text": "AT_ENTER_EXIT_VENT"
+  },
+  {
+    "offset": 15372956,
+    "encoding": "ascii",
+    "text": "AT_TRAVERSE_VENT"
+  },
+  {
+    "offset": 15373884,
+    "encoding": "ascii",
+    "text": "AT_SECONDARY_SEARCH_NOISE"
+  },
+  {
+    "offset": 15374028,
+    "encoding": "ascii",
+    "text": "AT_ALIEN_FLAMETHROWER_RECOIL"
+  },
+  {
+    "offset": 15388228,
+    "encoding": "ascii",
+    "text": "Alien_Stance"
+  },
+  {
+    "offset": 15390280,
+    "encoding": "ascii",
+    "text": "impact_start_event"
+  },
+  {
+    "offset": 15390300,
+    "encoding": "ascii",
+    "text": "impact_end_event"
+  },
+  {
+    "offset": 15393516,
+    "encoding": "ascii",
+    "text": "SECONDARY_ACT_SEARCH_NOISE"
+  },
+  {
+    "offset": 15393880,
+    "encoding": "ascii",
+    "text": "Transition_Event_Listener"
+  },
+  {
+    "offset": 15394088,
+    "encoding": "ascii",
+    "text": "ACT_FACEHUGGER_VENT_ATTACK"
+  },
+  {
+    "offset": 15394432,
+    "encoding": "ascii",
+    "text": "facing_event"
+  },
+  {
+    "offset": 15394448,
+    "encoding": "ascii",
+    "text": "uncrouch_event"
+  },
+  {
+    "offset": 15397168,
+    "encoding": "ascii",
+    "text": "ACT_MELEE_GRAB_MATCHED_PAIR_WITH_ALIEN"
+  },
+  {
+    "offset": 15397328,
+    "encoding": "ascii",
+    "text": "ACT_MELEE_GRAB_MATCHED_PAIR_WITH_ALIEN_IN_VENT"
+  },
+  {
+    "offset": 15397376,
+    "encoding": "ascii",
+    "text": "ACT_MELEE_GRAB_MATCHED_PAIR_WITH_ALIEN_VS_NPC"
+  },
+  {
+    "offset": 15404243,
+    "encoding": "ascii",
+    "text": "?stop_alien_tail_scrape"
+  },
+  {
+    "offset": 15404268,
+    "encoding": "ascii",
+    "text": "play_alien_tail_scrape"
+  },
+  {
+    "offset": 15404292,
+    "encoding": "ascii",
+    "text": "play_alien_tail_landimpact"
+  },
+  {
+    "offset": 15408300,
+    "encoding": "ascii",
+    "text": "ALIEN_RUN_ON_HANDS"
+  },
+  {
+    "offset": 15408320,
+    "encoding": "ascii",
+    "text": "ALIEN_STEALTH_ON_HANDS"
+  },
+  {
+    "offset": 15408344,
+    "encoding": "ascii",
+    "text": "ALIEN_WALK_ON_HANDS"
+  },
+  {
+    "offset": 15408464,
+    "encoding": "ascii",
+    "text": "STARTS_SEARCHING"
+  },
+  {
+    "offset": 15408484,
+    "encoding": "ascii",
+    "text": "STALKING"
+  },
+  {
+    "offset": 15408496,
+    "encoding": "ascii",
+    "text": "SEARCHING_FAIL"
+  },
+  {
+    "offset": 15408512,
+    "encoding": "ascii",
+    "text": "SEARCHING"
+  },
+  {
+    "offset": 15408972,
+    "encoding": "ascii",
+    "text": "FOOTSTEPS_ALIEN"
+  },
+  {
+    "offset": 15408988,
+    "encoding": "ascii",
+    "text": "PLAY_ALIEN_FOOTSTEP"
+  },
+  {
+    "offset": 15409008,
+    "encoding": "ascii",
+    "text": "STOP_ALIEN_BACKSTAGE_3D"
+  },
+  {
+    "offset": 15409032,
+    "encoding": "ascii",
+    "text": "PLAY_ALIEN_BACKSTAGE_3D"
+  },
+  {
+    "offset": 15409056,
+    "encoding": "ascii",
+    "text": "PLAY_ALIEN_EXITS_LEVEL"
+  },
+  {
+    "offset": 15409080,
+    "encoding": "ascii",
+    "text": "PLAY_ALIEN_ENTERS_LEVEL"
+  },
+  {
+    "offset": 15409104,
+    "encoding": "ascii",
+    "text": "PLAY_ALIEN_EXITS_BACKSTAGE"
+  },
+  {
+    "offset": 15409132,
+    "encoding": "ascii",
+    "text": "PLAY_ALIEN_ENTERS_BACKSTAGE"
+  },
+  {
+    "offset": 15409204,
+    "encoding": "ascii",
+    "text": "PLAY_ALIEN_BREATHING"
+  },
+  {
+    "offset": 15409228,
+    "encoding": "ascii",
+    "text": "STOP_ALIEN_THREAT_AWARE"
+  },
+  {
+    "offset": 15409252,
+    "encoding": "ascii",
+    "text": "PLAY_ALIEN_THREAT_AWARE"
+  },
+  {
+    "offset": 15409480,
+    "encoding": "ascii",
+    "text": "ALIEN_VOICE"
+  },
+  {
+    "offset": 15410020,
+    "encoding": "ascii",
+    "text": "EVENT"
+  },
+  {
+    "offset": 15410028,
+    "encoding": "ascii",
+    "text": "EVENT={"
+  },
+  {
+    "offset": 15410336,
+    "encoding": "ascii",
+    "text": "Playing music event %s, setting RTPC to %.2f"
+  },
+  {
+    "offset": 15411092,
+    "encoding": "ascii",
+    "text": "Alien_Hive"
+  },
+  {
+    "offset": 15411164,
+    "encoding": "ascii",
+    "text": "Metal_Vent"
+  },
+  {
+    "offset": 15411372,
+    "encoding": "ascii",
+    "text": "DISTANCE_TO_ALIEN_UNOBSTRUCTED"
+  },
+  {
+    "offset": 15411404,
+    "encoding": "ascii",
+    "text": "DISTANCE_TO_ALIEN"
+  },
+  {
+    "offset": 15411560,
+    "encoding": "ascii",
+    "text": "Alien_Backstage"
+  },
+  {
+    "offset": 15411576,
+    "encoding": "ascii",
+    "text": "Alien_In_Level"
+  },
+  {
+    "offset": 15411592,
+    "encoding": "ascii",
+    "text": "Alien_Not_Present"
+  },
+  {
+    "offset": 15411612,
+    "encoding": "ascii",
+    "text": "Alien_State"
+  },
+  {
+    "offset": 15411908,
+    "encoding": "ascii",
+    "text": "Search"
+  },
+  {
+    "offset": 15412492,
+    "encoding": "ascii",
+    "text": "AlienConfigs.bml"
+  },
+  {
+    "offset": 15412512,
+    "encoding": "ascii",
+    "text": "data\\alienconfigs\\"
+  },
+  {
+    "offset": 15412668,
+    "encoding": "ascii",
+    "text": "BackstageAreaSweep"
+  },
+  {
+    "offset": 15412688,
+    "encoding": "ascii",
+    "text": "Vent_Attract_Time_Max"
+  },
+  {
+    "offset": 15412712,
+    "encoding": "ascii",
+    "text": "Vent_Attract_Time_Min"
+  },
+  {
+    "offset": 15412788,
+    "encoding": "ascii",
+    "text": "menace_gauge_seconds_to_fill"
+  },
+  {
+    "offset": 15412820,
+    "encoding": "ascii",
+    "text": "max_menaces"
+  },
+  {
+    "offset": 15412852,
+    "encoding": "ascii",
+    "text": "menace_cool_down_time"
+  },
+  {
+    "offset": 15412876,
+    "encoding": "ascii",
+    "text": "menace_gauge_decrease_time"
+  },
+  {
+    "offset": 15412904,
+    "encoding": "ascii",
+    "text": "near_objective_exclusion_radius_subsequent_stalk_max"
+  },
+  {
+    "offset": 15412960,
+    "encoding": "ascii",
+    "text": "near_objective_exclusion_radius_subsequent_stalk_min"
+  },
+  {
+    "offset": 15413016,
+    "encoding": "ascii",
+    "text": "near_objective_exclusion_radius_first_stalk_max"
+  },
+  {
+    "offset": 15413064,
+    "encoding": "ascii",
+    "text": "near_objective_exclusion_radius_first_stalk_min"
+  },
+  {
+    "offset": 15413112,
+    "encoding": "ascii",
+    "text": "near_target_exclusion_radius_subsequent_stalk_max"
+  },
+  {
+    "offset": 15413164,
+    "encoding": "ascii",
+    "text": "near_target_exclusion_radius_subsequent_stalk_min"
+  },
+  {
+    "offset": 15413216,
+    "encoding": "ascii",
+    "text": "near_target_exclusion_radius_first_stalk_max"
+  },
+  {
+    "offset": 15413264,
+    "encoding": "ascii",
+    "text": "near_target_exclusion_radius_first_stalk_min"
+  },
+  {
+    "offset": 15413372,
+    "encoding": "ascii",
+    "text": "AlienConfig"
+  },
+  {
+    "offset": 15413472,
+    "encoding": "ascii",
+    "text": "vent"
+  },
+  {
+    "offset": 15414424,
+    "encoding": "ascii",
+    "text": "ALIEN_SUSPECTS_TARGET"
+  },
+  {
+    "offset": 15414448,
+    "encoding": "ascii",
+    "text": "ALIEN_STARTS_SEARCHING"
+  },
+  {
+    "offset": 15414472,
+    "encoding": "ascii",
+    "text": "ALIEN_STALKING"
+  },
+  {
+    "offset": 15414488,
+    "encoding": "ascii",
+    "text": "ALIEN_SEARCHING_FAIL"
+  },
+  {
+    "offset": 15414512,
+    "encoding": "ascii",
+    "text": "ALIEN_SEARCHING"
+  },
+  {
+    "offset": 15414528,
+    "encoding": "ascii",
+    "text": "ALIEN_DAMAGED_BY_ORDNANCE"
+  },
+  {
+    "offset": 15414556,
+    "encoding": "ascii",
+    "text": "ALIEN_DAMAGED_BY_FLAME_THROWER"
+  },
+  {
+    "offset": 15414588,
+    "encoding": "ascii",
+    "text": "ALIEN_CHARGE_TO_ATTACK"
+  },
+  {
+    "offset": 15414612,
+    "encoding": "ascii",
+    "text": "ALIEN_BREATH_SLOW_LOOP"
+  },
+  {
+    "offset": 15414636,
+    "encoding": "ascii",
+    "text": "ALIEN_ATTACK"
+  },
+  {
+    "offset": 15414652,
+    "encoding": "ascii",
+    "text": "ALIEN_AFFECTED_BY_FLAME_THROWER"
+  },
+  {
+    "offset": 15414756,
+    "encoding": "ascii",
+    "text": "VENT"
+  },
+  {
+    "offset": 15415820,
+    "encoding": "ascii",
+    "text": "ATOMIC_IDLE_TIME_FACING_TARGET_SENSED_POSITION"
+  },
+  {
+    "offset": 15416900,
+    "encoding": "ascii",
+    "text": "ATOMIC_IDLE_TIME_FACING_TARGET_MOST_RECENT_SENSED_POSITION"
+  },
+  {
+    "offset": 15418212,
+    "encoding": "ascii",
+    "text": "SenseType"
+  },
+  {
+    "offset": 15421604,
+    "encoding": "ascii",
+    "text": "STALK"
+  },
+  {
+    "offset": 15421612,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_SUSPICIOUS_ITEM"
+  },
+  {
+    "offset": 15421648,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH"
+  },
+  {
+    "offset": 15425016,
+    "encoding": "ascii",
+    "text": "DECORATOR_SET_SENSE_SET"
+  },
+  {
+    "offset": 15425040,
+    "encoding": "ascii",
+    "text": "SenseSet"
+  },
+  {
+    "offset": 15427184,
+    "encoding": "ascii",
+    "text": "ATOMIC_AFFECTED_BY_FLAME_THROWER_IN_VENT"
+  },
+  {
+    "offset": 15428256,
+    "encoding": "ascii",
+    "text": "ATOMIC_FAKE_SENSE"
+  },
+  {
+    "offset": 15429348,
+    "encoding": "ascii",
+    "text": "ATOMIC_MOVE_TO_MOST_RECENT_SENSED_POSITION"
+  },
+  {
+    "offset": 15446732,
+    "encoding": "ascii",
+    "text": "ATOMIC_BACKSTAGE_AREA_SWEEP"
+  },
+  {
+    "offset": 15446776,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_ONLY"
+  },
+  {
+    "offset": 15446792,
+    "encoding": "ascii",
+    "text": "BackstageBehaviour"
+  },
+  {
+    "offset": 15447872,
+    "encoding": "ascii",
+    "text": "SEARCHING_LAST_SENSED"
+  },
+  {
+    "offset": 15447896,
+    "encoding": "ascii",
+    "text": "SEARCHING_AREA"
+  },
+  {
+    "offset": 15447952,
+    "encoding": "ascii",
+    "text": "ANDROID_ATTACK_MOTIVATION"
+  },
+  {
+    "offset": 15447980,
+    "encoding": "ascii",
+    "text": "ALIEN_ATTACK_MOTIVATION"
+  },
+  {
+    "offset": 15448004,
+    "encoding": "ascii",
+    "text": "ESCALATION_PREVENTS_SEARCH_MOTIVATION"
+  },
+  {
+    "offset": 15448044,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_ALIEN_RESPONSE_MOTIVATION"
+  },
+  {
+    "offset": 15448080,
+    "encoding": "ascii",
+    "text": "DEBUG_FORCE_CHARACTER_IDLE_MOTIVATION"
+  },
+  {
+    "offset": 15448120,
+    "encoding": "ascii",
+    "text": "PANIC_MOTIVATION"
+  },
+  {
+    "offset": 15448140,
+    "encoding": "ascii",
+    "text": "AMBUSH_MOTIVATION"
+  },
+  {
+    "offset": 15448160,
+    "encoding": "ascii",
+    "text": "ADVANCING_MOTIVATION"
+  },
+  {
+    "offset": 15448184,
+    "encoding": "ascii",
+    "text": "OBSERVE_TARGET_MOTIVATION"
+  },
+  {
+    "offset": 15448212,
+    "encoding": "ascii",
+    "text": "PLAYER_HIDE_MOTIVATION"
+  },
+  {
+    "offset": 15448236,
+    "encoding": "ascii",
+    "text": "BREAKOUT_MOTIVATION"
+  },
+  {
+    "offset": 15448256,
+    "encoding": "ascii",
+    "text": "STUN_DAMAGE_MOTIVATION"
+  },
+  {
+    "offset": 15448280,
+    "encoding": "ascii",
+    "text": "AGGRESSION_ESCALATION_MOTIVATION"
+  },
+  {
+    "offset": 15448316,
+    "encoding": "ascii",
+    "text": "SUSPICIOUS_ITEM_MOTIVATION"
+  },
+  {
+    "offset": 15448344,
+    "encoding": "ascii",
+    "text": "REACT_TO_WEAPON_MOTIVATION"
+  },
+  {
+    "offset": 15448372,
+    "encoding": "ascii",
+    "text": "MULTIPLAYER_MOTIVATION"
+  },
+  {
+    "offset": 15448396,
+    "encoding": "ascii",
+    "text": "VENT_MELEE_MOTIVATION"
+  },
+  {
+    "offset": 15448420,
+    "encoding": "ascii",
+    "text": "MUTUAL_MELEE_ONLY_MOTIVATION"
+  },
+  {
+    "offset": 15448452,
+    "encoding": "ascii",
+    "text": "CLOSE_ON_TARGET_MOTIVATION"
+  },
+  {
+    "offset": 15448480,
+    "encoding": "ascii",
+    "text": "RETREAT_MOTIVATION"
+  },
+  {
+    "offset": 15448500,
+    "encoding": "ascii",
+    "text": "MELEE_MOTIVATION"
+  },
+  {
+    "offset": 15448520,
+    "encoding": "ascii",
+    "text": "ASSAULT_MOTIVATION"
+  },
+  {
+    "offset": 15448540,
+    "encoding": "ascii",
+    "text": "USE_COVER_MOTIVATION"
+  },
+  {
+    "offset": 15448564,
+    "encoding": "ascii",
+    "text": "IDLE_JOB_MOTIVATION"
+  },
+  {
+    "offset": 15448584,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_AMBUSH_MOTIVATION"
+  },
+  {
+    "offset": 15448612,
+    "encoding": "ascii",
+    "text": "THREAT_AWARE_MOTIVATION"
+  },
+  {
+    "offset": 15448636,
+    "encoding": "ascii",
+    "text": "SUSPECT_TARGET_RESPONSE_MOTIVATION"
+  },
+  {
+    "offset": 15448672,
+    "encoding": "ascii",
+    "text": "SHOT_MOTIVATION"
+  },
+  {
+    "offset": 15448688,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_STALK_MOTIVATION"
+  },
+  {
+    "offset": 15448716,
+    "encoding": "ascii",
+    "text": "STALK_MOTIVATION"
+  },
+  {
+    "offset": 15448736,
+    "encoding": "ascii",
+    "text": "SEARCH_SYSTEMATIC_MOTIVATION"
+  },
+  {
+    "offset": 15448768,
+    "encoding": "ascii",
+    "text": "STANDARD_MOTIVATION"
+  },
+  {
+    "offset": 15448788,
+    "encoding": "ascii",
+    "text": "FOLLOW_MOTIVATION"
+  },
+  {
+    "offset": 15448808,
+    "encoding": "ascii",
+    "text": "DESPAWN_MOTIVATION"
+  },
+  {
+    "offset": 15448828,
+    "encoding": "ascii",
+    "text": "AIM_MOTIVATION"
+  },
+  {
+    "offset": 15448844,
+    "encoding": "ascii",
+    "text": "ATTACK_MOTIVATION"
+  },
+  {
+    "offset": 15448864,
+    "encoding": "ascii",
+    "text": "CINEMATIC_MOTIVATION"
+  },
+  {
+    "offset": 15448888,
+    "encoding": "ascii",
+    "text": "MotivationType"
+  },
+  {
+    "offset": 15449088,
+    "encoding": "ascii",
+    "text": "UseLastSensedPosition"
+  },
+  {
+    "offset": 15449220,
+    "encoding": "ascii",
+    "text": "ALIEN_THREAT_AWARE_OF"
+  },
+  {
+    "offset": 15449460,
+    "encoding": "ascii",
+    "text": "LastSensedTimeWithin"
+  },
+  {
+    "offset": 15453016,
+    "encoding": "ascii",
+    "text": "E:\\Console\\Moon-Branches\\BUILD\\game\\source\\behavior_manager/menace_manager.cpp"
+  },
+  {
+    "offset": 15454136,
+    "encoding": "ascii",
+    "text": "ATOMIC_FORCE_SEARCH"
+  },
+  {
+    "offset": 15464672,
+    "encoding": "ascii",
+    "text": "ATOMIC_SET_MENACE_MANAGER"
+  },
+  {
+    "offset": 15467160,
+    "encoding": "ascii",
+    "text": "DECORATOR_LOCK_BEST_VENTS"
+  },
+  {
+    "offset": 15467188,
+    "encoding": "ascii",
+    "text": "data/binary_behavior/_directory_contents.bml"
+  },
+  {
+    "offset": 15467504,
+    "encoding": "ascii",
+    "text": "CHARACTER_BB_ENTRY_MOST_RECENT_TARGET_SENSE_IS_ACTIVATED"
+  },
+  {
+    "offset": 15467664,
+    "encoding": "ascii",
+    "text": "CHARACTER_BB_ENTRY_MOST_RECENT_TARGET_SENSE_HAS_BEEN_ACTIVATED"
+  },
+  {
+    "offset": 15467824,
+    "encoding": "ascii",
+    "text": "CHARACTER_BB_ENTRY_SENSE_ABOVE"
+  },
+  {
+    "offset": 15467952,
+    "encoding": "ascii",
+    "text": "CHARACTER_BB_ENTRY_SENSE_TRIGGERED"
+  },
+  {
+    "offset": 15468088,
+    "encoding": "ascii",
+    "text": "CHARACTER_BB_ENTRY_SENSE_BEEN_ABOVE"
+  },
+  {
+    "offset": 15468224,
+    "encoding": "ascii",
+    "text": "CHARACTER_BB_ENTRY_SENSE_LAST_TIME"
+  },
+  {
+    "offset": 15479504,
+    "encoding": "ascii",
+    "text": "ATOMIC_RESET_SEARCH_JOBS"
+  },
+  {
+    "offset": 15480560,
+    "encoding": "ascii",
+    "text": "ATOMIC_ALIEN_WON_SCARE_TEST"
+  },
+  {
+    "offset": 15490008,
+    "encoding": "ascii",
+    "text": "ATOMIC_PAUSE_SENSES"
+  },
+  {
+    "offset": 15501592,
+    "encoding": "ascii",
+    "text": "ATOMIC_DONE_SYSTEMATIC_SEARCH"
+  },
+  {
+    "offset": 15502652,
+    "encoding": "ascii",
+    "text": "ATOMIC_BACKSTAGE_ALIEN_RESPONSE"
+  },
+  {
+    "offset": 15506776,
+    "encoding": "ascii",
+    "text": "DECORATOR_SQUAD_SEARCH"
+  },
+  {
+    "offset": 15510216,
+    "encoding": "ascii",
+    "text": "CHARACTER_BB_ENTRY_AGENT_MOTIVATION"
+  },
+  {
+    "offset": 15512924,
+    "encoding": "ascii",
+    "text": "CONDITION_ALLOWED_TO_SEARCH"
+  },
+  {
+    "offset": 15513948,
+    "encoding": "ascii",
+    "text": "CONDITION_IS_ANY_SENSE_ACTIVATION_ABOVE"
+  },
+  {
+    "offset": 15514988,
+    "encoding": "ascii",
+    "text": "CONDITION_IS_SENSE_ACTIVATION_ABOVE"
+  },
+  {
+    "offset": 15517432,
+    "encoding": "ascii",
+    "text": "Play_ALIEN_BackstageAwareOfPlayer"
+  },
+  {
+    "offset": 15522652,
+    "encoding": "ascii",
+    "text": "CONDITION_HAS_MOTIVATION"
+  },
+  {
+    "offset": 15545412,
+    "encoding": "ascii",
+    "text": "CONDITION_HAS_ANY_SENSE_BEEN_ABOVE_WITHIN_TIME"
+  },
+  {
+    "offset": 15546460,
+    "encoding": "ascii",
+    "text": "CONDITION_HAS_SENSE_ACTIVATION_BEEN_ABOVE"
+  },
+  {
+    "offset": 15547500,
+    "encoding": "ascii",
+    "text": "CONDITION_WAS_SENSE_THRESHOLD_LAST_INCREASE_ACTIVATION"
+  },
+  {
+    "offset": 15548556,
+    "encoding": "ascii",
+    "text": "CONDITION_WAS_SENSE_THRESHOLD_LAST_INCREASE_ACTIVATION_ABOVE"
+  },
+  {
+    "offset": 15549620,
+    "encoding": "ascii",
+    "text": "CONDITION_MOST_RECENT_SENSE_HAS_BEEN_ABOVE"
+  },
+  {
+    "offset": 15550660,
+    "encoding": "ascii",
+    "text": "CONDITION_LAST_TIME_SENSED"
+  },
+  {
+    "offset": 15551684,
+    "encoding": "ascii",
+    "text": "CONDITION_LAST_TIME_SENSED_FLOAT"
+  },
+  {
+    "offset": 15552716,
+    "encoding": "ascii",
+    "text": "CONDITION_HAS_ANY_SENSE_BEEN_ABOVE"
+  },
+  {
+    "offset": 15553748,
+    "encoding": "ascii",
+    "text": "CONDITION_LAST_TIME_SEARCHED_WITHIN_TIME"
+  },
+  {
+    "offset": 15555352,
+    "encoding": "ascii",
+    "text": "E:\\Console\\Moon-Branches\\BUILD\\game\\source\\behavior_manager\\alien_attack_manager.cpp"
+  },
+  {
+    "offset": 15556372,
+    "encoding": "ascii",
+    "text": "motivation"
+  },
+  {
+    "offset": 15556384,
+    "encoding": "ascii",
+    "text": "m_alien_behaviour_data"
+  },
+  {
+    "offset": 15556444,
+    "encoding": "ascii",
+    "text": "stalk_box_ojective_pos"
+  },
+  {
+    "offset": 15559708,
+    "encoding": "ascii",
+    "text": "CONDITION_TARGET_IS_WITHIN_DISTANCE_OF_ALIEN"
+  },
+  {
+    "offset": 15572068,
+    "encoding": "ascii",
+    "text": "CONDITION_IS_IN_VENT"
+  },
+  {
+    "offset": 15589628,
+    "encoding": "ascii",
+    "text": "CONDITION_IS_BACKSTAGE"
+  },
+  {
+    "offset": 15594780,
+    "encoding": "ascii",
+    "text": "CONDITION_HAS_FLANKED_VENT_CLOSE_TO_PLAYER"
+  },
+  {
+    "offset": 15595820,
+    "encoding": "ascii",
+    "text": "CONDITION_HAS_VENT_CLOSE_TO_ALIEN"
+  },
+  {
+    "offset": 15596852,
+    "encoding": "ascii",
+    "text": "CONDITION_ANOTHER_ALIEN_IS_ATTACKING_THIS_TARGET"
+  },
+  {
+    "offset": 15598932,
+    "encoding": "ascii",
+    "text": "CONDITION_ALIEN_IS_ALLOWED"
+  },
+  {
+    "offset": 15634204,
+    "encoding": "ascii",
+    "text": "CONDITION_HAS_SEARCHED_MOST_RECENT_SENSED_POSITION"
+  },
+  {
+    "offset": 15644828,
+    "encoding": "ascii",
+    "text": "visual_sense_stance_effect_upper_modifier"
+  },
+  {
+    "offset": 15644872,
+    "encoding": "ascii",
+    "text": "visual_sense_stance_effect_lower_modifier"
+  },
+  {
+    "offset": 15644916,
+    "encoding": "ascii",
+    "text": "visual_sense_exposure_effect_upper_modifier"
+  },
+  {
+    "offset": 15644960,
+    "encoding": "ascii",
+    "text": "visual_sense_exposure_effect_lower_modifier"
+  },
+  {
+    "offset": 15645224,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_activation_modifier"
+  },
+  {
+    "offset": 15645268,
+    "encoding": "ascii",
+    "text": "visual_sense_activation_modifier"
+  },
+  {
+    "offset": 15645304,
+    "encoding": "ascii",
+    "text": "flash_light_combined_sense_activation_modifier"
+  },
+  {
+    "offset": 15645352,
+    "encoding": "ascii",
+    "text": "flash_light_sense_activation_modifier"
+  },
+  {
+    "offset": 15645392,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_activation_modifier"
+  },
+  {
+    "offset": 15645444,
+    "encoding": "ascii",
+    "text": "movement_sound_sense_activation_modifier"
+  },
+  {
+    "offset": 15645488,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_activation_modifier"
+  },
+  {
+    "offset": 15645536,
+    "encoding": "ascii",
+    "text": "weapon_sound_sense_activation_modifier"
+  },
+  {
+    "offset": 15645608,
+    "encoding": "ascii",
+    "text": "Senses"
+  },
+  {
+    "offset": 15645628,
+    "encoding": "ascii",
+    "text": "backstage_area_sweep_killtrap_time_modifier"
+  },
+  {
+    "offset": 15645672,
+    "encoding": "ascii",
+    "text": "backstage_area_sweep_max_idle_time_modifier"
+  },
+  {
+    "offset": 15645716,
+    "encoding": "ascii",
+    "text": "backstage_area_sweep_min_idle_time_modifier"
+  },
+  {
+    "offset": 15645760,
+    "encoding": "ascii",
+    "text": "backstage_area_sweep_max_distance_modifier"
+  },
+  {
+    "offset": 15645804,
+    "encoding": "ascii",
+    "text": "backstage_area_sweep_min_distance_modifier"
+  },
+  {
+    "offset": 15645848,
+    "encoding": "ascii",
+    "text": "backstage_area_sweep_ambush_timeout_modifier"
+  },
+  {
+    "offset": 15645896,
+    "encoding": "ascii",
+    "text": "backstage_area_sweep_role_timeout_modifier"
+  },
+  {
+    "offset": 15646004,
+    "encoding": "ascii",
+    "text": "menace_gauge_seconds_to_fill_modifier"
+  },
+  {
+    "offset": 15646044,
+    "encoding": "ascii",
+    "text": "max_menaces_modifier"
+  },
+  {
+    "offset": 15646096,
+    "encoding": "ascii",
+    "text": "menace_cool_down_time_modifier"
+  },
+  {
+    "offset": 15646128,
+    "encoding": "ascii",
+    "text": "menace_gauge_decrease_time_modifier"
+  },
+  {
+    "offset": 15646164,
+    "encoding": "ascii",
+    "text": "near_objective_exclusion_radius_subsequent_stalk_max_modifier"
+  },
+  {
+    "offset": 15646228,
+    "encoding": "ascii",
+    "text": "near_objective_exclusion_radius_subsequent_stalk_min_modifier"
+  },
+  {
+    "offset": 15646292,
+    "encoding": "ascii",
+    "text": "near_objective_exclusion_radius_first_stalk_max_modifier"
+  },
+  {
+    "offset": 15646352,
+    "encoding": "ascii",
+    "text": "near_objective_exclusion_radius_first_stalk_min_modifier"
+  },
+  {
+    "offset": 15646412,
+    "encoding": "ascii",
+    "text": "near_target_exclusion_radius_subsequent_stalk_max_modifier"
+  },
+  {
+    "offset": 15646472,
+    "encoding": "ascii",
+    "text": "near_target_exclusion_radius_subsequent_stalk_min_modifier"
+  },
+  {
+    "offset": 15646532,
+    "encoding": "ascii",
+    "text": "near_target_exclusion_radius_first_stalk_max_modifier"
+  },
+  {
+    "offset": 15646588,
+    "encoding": "ascii",
+    "text": "near_target_exclusion_radius_first_stalk_min_modifier"
+  },
+  {
+    "offset": 15646716,
+    "encoding": "ascii",
+    "text": "Alien"
+  },
+  {
+    "offset": 15648067,
+    "encoding": "ascii",
+    "text": "ATask_SearchTarget"
+  },
+  {
+    "offset": 15648088,
+    "encoding": "ascii",
+    "text": "JOBS\\INTERNAL\\SEARCHTARGETJOB"
+  },
+  {
+    "offset": 15650232,
+    "encoding": "ascii",
+    "text": "CA_ALIENRETREAT_MOLOTOV"
+  },
+  {
+    "offset": 15650256,
+    "encoding": "ascii",
+    "text": "CA_ALIENRETREAT_FLAMER"
+  },
+  {
+    "offset": 15650452,
+    "encoding": "ascii",
+    "text": "delay sense passing timer"
+  },
+  {
+    "offset": 15650504,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.DecoratorLockBestVents"
+  },
+  {
+    "offset": 15650584,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.DecoratorSetSenseSet"
+  },
+  {
+    "offset": 15650624,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.DecoratorSquadSearch"
+  },
+  {
+    "offset": 15651672,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionWasSenseThresholdLastIncreaseActivationAbove"
+  },
+  {
+    "offset": 15651956,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionEventAOccuredAfterB"
+  },
+  {
+    "offset": 15652064,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionAlienIsAllowed"
+  },
+  {
+    "offset": 15652160,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionAnotherAlienIsAttackingThisTarget"
+  },
+  {
+    "offset": 15652224,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionHasVentCloseToAlien"
+  },
+  {
+    "offset": 15652272,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionHasFlankedVentCloseToPlayer"
+  },
+  {
+    "offset": 15652520,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionLastTimeSensedFloat"
+  },
+  {
+    "offset": 15652568,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionIsBackstage"
+  },
+  {
+    "offset": 15652708,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionLastTimeSearchedWithinTime"
+  },
+  {
+    "offset": 15652764,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionHasAnySenseBeenAboveWithinTime"
+  },
+  {
+    "offset": 15652932,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionAllowedToSearch"
+  },
+  {
+    "offset": 15653968,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionHasSearchedMostRecentSensedPosition"
+  },
+  {
+    "offset": 15655176,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionLastTimeSensed"
+  },
+  {
+    "offset": 15655656,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionIsInVent"
+  },
+  {
+    "offset": 15656536,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionWasSenseThresholdLastIncreaseActivation"
+  },
+  {
+    "offset": 15656604,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionHasAnySenseBeenAbove"
+  },
+  {
+    "offset": 15656656,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionHasSenseActivationBeenAbove"
+  },
+  {
+    "offset": 15656712,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionIsAnySenseActivationAbove"
+  },
+  {
+    "offset": 15656768,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionIsSenseActivationAbove"
+  },
+  {
+    "offset": 15657208,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionHasMotivation"
+  },
+  {
+    "offset": 15657256,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionMostRecentSenseActivationHasBeenAbove"
+  },
+  {
+    "offset": 15657444,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ConditionTargetIsWithinDistanceOfAlien"
+  },
+  {
+    "offset": 15657884,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionSetMenaceManager"
+  },
+  {
+    "offset": 15657928,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionBackstageAlienResponse"
+  },
+  {
+    "offset": 15657976,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionMoveToBackstageViaVentClosestToAlien"
+  },
+  {
+    "offset": 15658040,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionMoveToFrontStageViaFlankedVentClosestToPlayer"
+  },
+  {
+    "offset": 15658192,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionBackstageAreaSweep"
+  },
+  {
+    "offset": 15658272,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionDoneSystematicSearch"
+  },
+  {
+    "offset": 15659040,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionFakeSense"
+  },
+  {
+    "offset": 15659124,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionMoveToMostRecentSensedPosition"
+  },
+  {
+    "offset": 15659180,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionAffectedByFlameThrowerInVent"
+  },
+  {
+    "offset": 15659368,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionPauseSenses"
+  },
+  {
+    "offset": 15659908,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionForceSearch"
+  },
+  {
+    "offset": 15660060,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionAlienWonScareTest"
+  },
+  {
+    "offset": 15660104,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionResetSearchJobs"
+  },
+  {
+    "offset": 15660216,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionIdleTimeFacingTargetMostRecentSensedPosition"
+  },
+  {
+    "offset": 15660288,
+    "encoding": "ascii",
+    "text": "LegendPlugin.Nodes.ActionIdleTimeFacingTargetSensedPosition"
+  },
+  {
+    "offset": 15663600,
+    "encoding": "ascii",
+    "text": "m_screen_effect_event_monitors"
+  },
+  {
+    "offset": 15664229,
+    "encoding": "ascii",
+    "text": "FIND STALKING POSITIONS"
+  },
+  {
+    "offset": 15664257,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC SEARCH"
+  },
+  {
+    "offset": 15669172,
+    "encoding": "ascii",
+    "text": "m_sys_search_spotting_task_los_mem"
+  },
+  {
+    "offset": 15669324,
+    "encoding": "ascii",
+    "text": "CA_PLAYER_AVOIDS_ALIEN_STAT"
+  },
+  {
+    "offset": 15669352,
+    "encoding": "ascii",
+    "text": "CA_ALIEN_HUNTS_PLAYER_STAT"
+  },
+  {
+    "offset": 15670672,
+    "encoding": "ascii",
+    "text": "alienstun"
+  },
+  {
+    "offset": 15670756,
+    "encoding": "ascii",
+    "text": "vsalien"
+  },
+  {
+    "offset": 15670928,
+    "encoding": "ascii",
+    "text": "m_oneshot_events"
+  },
+  {
+    "offset": 15673184,
+    "encoding": "ascii",
+    "text": "backstage"
+  },
+  {
+    "offset": 15673336,
+    "encoding": "ascii",
+    "text": "CA_ALIEN_ENCOUNTERED"
+  },
+  {
+    "offset": 15673360,
+    "encoding": "ascii",
+    "text": "CA_RETREATED_ALIEN_STAT"
+  },
+  {
+    "offset": 15674168,
+    "encoding": "ascii",
+    "text": "m_sense_set"
+  },
+  {
+    "offset": 15681004,
+    "encoding": "ascii",
+    "text": "DisplayModel:ALIEN"
+  },
+  {
+    "offset": 15683400,
+    "encoding": "ascii",
+    "text": "Alien: Isolation"
+  },
+  {
+    "offset": 15683432,
+    "encoding": "ascii",
+    "text": "There seems to be an issue with your game data. Please verify the integrity of the game cache in the Steam properties of Alien: Isolation and try again. If the issue persists please contact the customer support."
+  },
+  {
+    "offset": 15683976,
+    "encoding": "ascii",
+    "text": "%sCUTSCENE_DIRECTOR_DATA.BIN"
+  },
+  {
+    "offset": 15684216,
+    "encoding": "ascii",
+    "text": "PLAYER_INVENTORY"
+  },
+  {
+    "offset": 15684408,
+    "encoding": "ascii",
+    "text": "Gameplay\\MP_AlienEgg"
+  },
+  {
+    "offset": 15687336,
+    "encoding": "ascii",
+    "text": "ALIEN_SPOTTED"
+  },
+  {
+    "offset": 15701360,
+    "encoding": "ascii",
+    "text": "ALIEN_NEST_AmbientLoad"
+  },
+  {
+    "offset": 15701384,
+    "encoding": "ascii",
+    "text": "ENG_Alien_Nest"
+  },
+  {
+    "offset": 15705296,
+    "encoding": "ascii",
+    "text": "HEARTBEAT_DISTANCE_TO_ALIEN"
+  },
+  {
+    "offset": 15705352,
+    "encoding": "ascii",
+    "text": "MOTION_TRACKER_PLAYER_TO_ALIEN_DIRECTION"
+  },
+  {
+    "offset": 15705396,
+    "encoding": "ascii",
+    "text": "MOTION_TRACKER_DISTANCE_TO_ALIEN"
+  },
+  {
+    "offset": 15705432,
+    "encoding": "ascii",
+    "text": "TENSION_Heartbeat"
+  },
+  {
+    "offset": 15709388,
+    "encoding": "ascii",
+    "text": "setInventoryData"
+  },
+  {
+    "offset": 15711212,
+    "encoding": "ascii",
+    "text": "Stop_Inventory_Wheel"
+  },
+  {
+    "offset": 15714664,
+    "encoding": "ascii",
+    "text": "handleCuePointEvent"
+  },
+  {
+    "offset": 15714776,
+    "encoding": "ascii",
+    "text": "PlayInventoryFullAnimFromIndex"
+  },
+  {
+    "offset": 15716772,
+    "encoding": "ascii",
+    "text": "Start_Inventory_Wheel"
+  },
+  {
+    "offset": 15718204,
+    "encoding": "ascii",
+    "text": "FlashInventoryFull"
+  },
+  {
+    "offset": 15718304,
+    "encoding": "ascii",
+    "text": "Set_Inventory_Full"
+  },
+  {
+    "offset": 15726564,
+    "encoding": "ascii",
+    "text": "Prepared Events Pool"
+  },
+  {
+    "offset": 15726720,
+    "encoding": "ascii",
+    "text": "%s\\SoundEventData.dat"
+  },
+  {
+    "offset": 15747108,
+    "encoding": "ascii",
+    "text": "CONTAINER_FOR_INVENTORY_ITEM_QUANTITY"
+  },
+  {
+    "offset": 15747496,
+    "encoding": "ascii",
+    "text": "CONTAINER_FOR_VENT_ENTRANCE"
+  },
+  {
+    "offset": 15747524,
+    "encoding": "ascii",
+    "text": "CONTAINER_FOR_VENT_SYSTEM"
+  },
+  {
+    "offset": 15747784,
+    "encoding": "ascii",
+    "text": "CONTAINER_FOR_BACKSTAGE_VENT_ANIM_RESOURCE_DATA"
+  },
+  {
+    "offset": 15747880,
+    "encoding": "ascii",
+    "text": "CONTAINER_FOR_VENT_KILLTRAP_PRIORITY_DATA"
+  },
+  {
+    "offset": 15763780,
+    "encoding": "ascii",
+    "text": "SENSED_SUSPICIOUS_ITEM"
+  },
+  {
+    "offset": 15763804,
+    "encoding": "ascii",
+    "text": "SENSED_TARGET"
+  },
+  {
+    "offset": 15763820,
+    "encoding": "ascii",
+    "text": "EVENT_OCCURED_TYPE"
+  },
+  {
+    "offset": 15763880,
+    "encoding": "ascii",
+    "text": "ALIEN_DEVELOPMENT_MANAGER_STAGES"
+  },
+  {
+    "offset": 15763916,
+    "encoding": "ascii",
+    "text": "ALIEN_DEVELOPMENT_MANAGER_ABILITY_MASKS"
+  },
+  {
+    "offset": 15763956,
+    "encoding": "ascii",
+    "text": "SEARCH_UNDER_STUFF"
+  },
+  {
+    "offset": 15763976,
+    "encoding": "ascii",
+    "text": "SEARCH_LOCKERS"
+  },
+  {
+    "offset": 15764064,
+    "encoding": "ascii",
+    "text": "LIKES_TO_CLOSE_VIA_BACKSTAGE"
+  },
+  {
+    "offset": 15764112,
+    "encoding": "ascii",
+    "text": "ALIEN_DEVELOPMENT_MANAGER_ABILITIES"
+  },
+  {
+    "offset": 15764244,
+    "encoding": "ascii",
+    "text": "PLAYER_INVENTORY_SET"
+  },
+  {
+    "offset": 15764268,
+    "encoding": "ascii",
+    "text": "FLANKED_VENT_ATTACK_FROM_THREAT_AWARE"
+  },
+  {
+    "offset": 15764308,
+    "encoding": "ascii",
+    "text": "FLANKED_VENT_ATTACK_FROM_ATTACK"
+  },
+  {
+    "offset": 15764340,
+    "encoding": "ascii",
+    "text": "VENT_LOCK_REASON"
+  },
+  {
+    "offset": 15765224,
+    "encoding": "ascii",
+    "text": "AI_MEM_VENT_CONTAINER"
+  },
+  {
+    "offset": 15765444,
+    "encoding": "ascii",
+    "text": "AI_MEM_VENT_MANAGER_CONTAINER"
+  },
+  {
+    "offset": 15765476,
+    "encoding": "ascii",
+    "text": "AI_MEM_SEARCH_TASK_CONTAINER"
+  },
+  {
+    "offset": 15765824,
+    "encoding": "ascii",
+    "text": "COULD_SEARCH"
+  },
+  {
+    "offset": 15766768,
+    "encoding": "ascii",
+    "text": "BACKSTAGEHOLD_VCLOSE"
+  },
+  {
+    "offset": 15766812,
+    "encoding": "ascii",
+    "text": "BACKSTAGEALERT"
+  },
+  {
+    "offset": 15766848,
+    "encoding": "ascii",
+    "text": "BACKSTAGEHOLD"
+  },
+  {
+    "offset": 15766880,
+    "encoding": "ascii",
+    "text": "ALIEN_CONFIGURATION_TYPE"
+  },
+  {
+    "offset": 15767032,
+    "encoding": "ascii",
+    "text": "SEARCH_BAN_TIMER"
+  },
+  {
+    "offset": 15767084,
+    "encoding": "ascii",
+    "text": "VENT_ATTRACT_TIMER"
+  },
+  {
+    "offset": 15767104,
+    "encoding": "ascii",
+    "text": "RESPONSE_TO_BACKSTAGE_ALIEN_TIMEOUT_TIMER"
+  },
+  {
+    "offset": 15767184,
+    "encoding": "ascii",
+    "text": "FLANKED_VENT_ATTACK_TIMER"
+  },
+  {
+    "offset": 15767212,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_STALK_PICK_KILLTRAP_TIMER"
+  },
+  {
+    "offset": 15767248,
+    "encoding": "ascii",
+    "text": "HEIGHTENED_SENSES_TIMER"
+  },
+  {
+    "offset": 15767272,
+    "encoding": "ascii",
+    "text": "DURATION_SINCE_SEARCH_TIMER"
+  },
+  {
+    "offset": 15767452,
+    "encoding": "ascii",
+    "text": "VENT_BAN_TIMER"
+  },
+  {
+    "offset": 15767536,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_STALK_TIMEOUT_TIMER"
+  },
+  {
+    "offset": 15767568,
+    "encoding": "ascii",
+    "text": "SEARCH_TIMEOUT_TIMER"
+  },
+  {
+    "offset": 15767740,
+    "encoding": "ascii",
+    "text": "IS_BACKSTAGE_STALK_LOCKED"
+  },
+  {
+    "offset": 15767864,
+    "encoding": "ascii",
+    "text": "CLOSE_TO_BACKSTAGE_ALIEN"
+  },
+  {
+    "offset": 15767960,
+    "encoding": "ascii",
+    "text": "IGNORE_PLAYER_IN_VENT_BEHAVIOUR"
+  },
+  {
+    "offset": 15767992,
+    "encoding": "ascii",
+    "text": "ALLOW_FLANKED_VENT_ATTACK"
+  },
+  {
+    "offset": 15768020,
+    "encoding": "ascii",
+    "text": "PREVENT_ALL_ATTACKS"
+  },
+  {
+    "offset": 15768040,
+    "encoding": "ascii",
+    "text": "PREVENT_GRAPPLES"
+  },
+  {
+    "offset": 15768288,
+    "encoding": "ascii",
+    "text": "LOCK_BACKSTAGE_STALK"
+  },
+  {
+    "offset": 15768392,
+    "encoding": "ascii",
+    "text": "ALIEN_ALWAYS_KNOWS_WHEN_IN_VENT"
+  },
+  {
+    "offset": 15768596,
+    "encoding": "ascii",
+    "text": "BANNED_FROM_VENT"
+  },
+  {
+    "offset": 15768616,
+    "encoding": "ascii",
+    "text": "IS_IN_VENT"
+  },
+  {
+    "offset": 15768948,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_SEARCH_BAN_TIMER"
+  },
+  {
+    "offset": 15769040,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_VENT_ATTRACT_TIMER"
+  },
+  {
+    "offset": 15769080,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_RESPONSE_TO_BACKSTAGE_ALIEN_TIMEOUT_TIMER"
+  },
+  {
+    "offset": 15769200,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_FLANKED_VENT_ATTACK_TIMER"
+  },
+  {
+    "offset": 15769248,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_HEIGHTENED_SENSES_TIMER"
+  },
+  {
+    "offset": 15769292,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_DURATION_SINCE_SEARCH_TIMER"
+  },
+  {
+    "offset": 15769584,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_VENT_BAN_TIMER"
+  },
+  {
+    "offset": 15769704,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_BACKSTAGE_STALK_PICK_KILLTRAP_TIMER"
+  },
+  {
+    "offset": 15769804,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_BACKSTAGE_STALK_TIMEOUT_TIMER"
+  },
+  {
+    "offset": 15769856,
+    "encoding": "ascii",
+    "text": "CBB_LOGIC_CHARACTER_SEARCH_TIMEOUT_TIMER"
+  },
+  {
+    "offset": 15770404,
+    "encoding": "ascii",
+    "text": "CBB_AGENT_MOTIVATION"
+  },
+  {
+    "offset": 15770508,
+    "encoding": "ascii",
+    "text": "CBB_SENSE_LAST_TIME_LAST"
+  },
+  {
+    "offset": 15770536,
+    "encoding": "ascii",
+    "text": "CBB_SENSE_LAST_TIME_FIRST"
+  },
+  {
+    "offset": 15770564,
+    "encoding": "ascii",
+    "text": "CBB_SENSE_BEEN_ABOVE_LAST"
+  },
+  {
+    "offset": 15770592,
+    "encoding": "ascii",
+    "text": "CBB_SENSE_BEEN_ABOVE_FIRST"
+  },
+  {
+    "offset": 15770620,
+    "encoding": "ascii",
+    "text": "CBB_SENSE_TRIGGERED_LAST"
+  },
+  {
+    "offset": 15770648,
+    "encoding": "ascii",
+    "text": "CBB_SENSE_TRIGGERED_FIRST"
+  },
+  {
+    "offset": 15770676,
+    "encoding": "ascii",
+    "text": "CBB_SENSE_ABOVE_LAST"
+  },
+  {
+    "offset": 15770700,
+    "encoding": "ascii",
+    "text": "CBB_SENSE_ABOVE_FIRST"
+  },
+  {
+    "offset": 15770724,
+    "encoding": "ascii",
+    "text": "CBB_MOST_RECENT_TARGET_SENSE_HAS_BEEN_ACTIVATED"
+  },
+  {
+    "offset": 15770772,
+    "encoding": "ascii",
+    "text": "CBB_MOST_RECENT_TARGET_SENSE_IS_ACTIVATED"
+  },
+  {
+    "offset": 15770916,
+    "encoding": "ascii",
+    "text": "PAUSE_SENSES_TYPE"
+  },
+  {
+    "offset": 15771040,
+    "encoding": "ascii",
+    "text": "ALIEN_DISTANCE"
+  },
+  {
+    "offset": 15771584,
+    "encoding": "ascii",
+    "text": "AI_UI_VENT_ACCESS"
+  },
+  {
+    "offset": 15771676,
+    "encoding": "ascii",
+    "text": "BACKSTAGE"
+  },
+  {
+    "offset": 15771740,
+    "encoding": "ascii",
+    "text": "PLAYER_IN_VENT"
+  },
+  {
+    "offset": 15771936,
+    "encoding": "ascii",
+    "text": "SEARCH_AREA"
+  },
+  {
+    "offset": 15772048,
+    "encoding": "ascii",
+    "text": "FIRST_SENSED"
+  },
+  {
+    "offset": 15772308,
+    "encoding": "ascii",
+    "text": "VENT_HISS"
+  },
+  {
+    "offset": 15773004,
+    "encoding": "ascii",
+    "text": "Last_Activated_Sense"
+  },
+  {
+    "offset": 15773200,
+    "encoding": "ascii",
+    "text": "Alien_Heard_Backstage"
+  },
+  {
+    "offset": 15773516,
+    "encoding": "ascii",
+    "text": "Search_Fail"
+  },
+  {
+    "offset": 15773528,
+    "encoding": "ascii",
+    "text": "Search_Loop"
+  },
+  {
+    "offset": 15773540,
+    "encoding": "ascii",
+    "text": "Search_Starts"
+  },
+  {
+    "offset": 15773632,
+    "encoding": "ascii",
+    "text": "ALIEN_ATTACKING_ME"
+  },
+  {
+    "offset": 15773652,
+    "encoding": "ascii",
+    "text": "ALIEN_HEARD_BACKSTAGE"
+  },
+  {
+    "offset": 15773984,
+    "encoding": "ascii",
+    "text": "SEARCH_COMPLETED"
+  },
+  {
+    "offset": 15774004,
+    "encoding": "ascii",
+    "text": "SEARCH_LOOP"
+  },
+  {
+    "offset": 15774016,
+    "encoding": "ascii",
+    "text": "SEARCH_STARTED"
+  },
+  {
+    "offset": 15774072,
+    "encoding": "ascii",
+    "text": "DIALOGUE_NPC_EVENT"
+  },
+  {
+    "offset": 15774172,
+    "encoding": "ascii",
+    "text": "Systematic_Search"
+  },
+  {
+    "offset": 15774548,
+    "encoding": "ascii",
+    "text": "ALL_SEARCH_VARIANTS_BRANCH"
+  },
+  {
+    "offset": 15774608,
+    "encoding": "ascii",
+    "text": "IN_COVER_VS_ALIEN_BRANCH"
+  },
+  {
+    "offset": 15774636,
+    "encoding": "ascii",
+    "text": "USE_COVER_VS_ALIEN_BRANCH"
+  },
+  {
+    "offset": 15774664,
+    "encoding": "ascii",
+    "text": "NPC_VS_ALIEN_BRANCH"
+  },
+  {
+    "offset": 15774684,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_ALIEN_RESPONSE_BRANCH"
+  },
+  {
+    "offset": 15774748,
+    "encoding": "ascii",
+    "text": "MB_THREAT_AWARE_MOVE_TO_FLANKED_VENT"
+  },
+  {
+    "offset": 15775788,
+    "encoding": "ascii",
+    "text": "IN_VENT_BRANCH"
+  },
+  {
+    "offset": 15775832,
+    "encoding": "ascii",
+    "text": "VENT_MELEE_BRANCH"
+  },
+  {
+    "offset": 15775988,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_AMBUSH_BRANCH"
+  },
+  {
+    "offset": 15776076,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_AREA_SWEEP_BRANCH"
+  },
+  {
+    "offset": 15776124,
+    "encoding": "ascii",
+    "text": "SEARCH_BRANCH"
+  },
+  {
+    "offset": 15776308,
+    "encoding": "ascii",
+    "text": "ALIEN_SIGHTED"
+  },
+  {
+    "offset": 15776324,
+    "encoding": "ascii",
+    "text": "HEARD_BS_ALIEN"
+  },
+  {
+    "offset": 15776432,
+    "encoding": "ascii",
+    "text": "LOST_SENSE"
+  },
+  {
+    "offset": 15776568,
+    "encoding": "ascii",
+    "text": "FLOOR_VENT_EXIT"
+  },
+  {
+    "offset": 15776584,
+    "encoding": "ascii",
+    "text": "FLOOR_VENT_ENTRY"
+  },
+  {
+    "offset": 15776604,
+    "encoding": "ascii",
+    "text": "VENT_EXIT"
+  },
+  {
+    "offset": 15776616,
+    "encoding": "ascii",
+    "text": "VENT_ENTRY"
+  },
+  {
+    "offset": 15777100,
+    "encoding": "ascii",
+    "text": "BOLTGUN_AIM_VENTS"
+  },
+  {
+    "offset": 15777156,
+    "encoding": "ascii",
+    "text": "MOTION_TRACKER_VENTS"
+  },
+  {
+    "offset": 15777856,
+    "encoding": "ascii",
+    "text": "VENTS_AIM"
+  },
+  {
+    "offset": 15777868,
+    "encoding": "ascii",
+    "text": "VENTS_CROUCH"
+  },
+  {
+    "offset": 15778648,
+    "encoding": "ascii",
+    "text": "IN_VENT"
+  },
+  {
+    "offset": 15779048,
+    "encoding": "ascii",
+    "text": "SENSE_SET"
+  },
+  {
+    "offset": 15779088,
+    "encoding": "ascii",
+    "text": "SENSE_SET_DEFAULT"
+  },
+  {
+    "offset": 15779180,
+    "encoding": "ascii",
+    "text": "SENSE_SET_SYSTEM"
+  },
+  {
+    "offset": 15779248,
+    "encoding": "ascii",
+    "text": "COMBINED_SENSE"
+  },
+  {
+    "offset": 15780404,
+    "encoding": "ascii",
+    "text": "ANDROID_AND_ALIEN"
+  },
+  {
+    "offset": 15780580,
+    "encoding": "ascii",
+    "text": "PLAYER_AND_ALIEN"
+  },
+  {
+    "offset": 15780600,
+    "encoding": "ascii",
+    "text": "ANDROIDS_AND_ALIEN"
+  },
+  {
+    "offset": 15780648,
+    "encoding": "ascii",
+    "text": "ALIENS"
+  },
+  {
+    "offset": 15780788,
+    "encoding": "ascii",
+    "text": "ALIEN_ONLY"
+  },
+  {
+    "offset": 15782568,
+    "encoding": "ascii",
+    "text": "ALLOW_ESCALATION_PREVENTS_SEARCH"
+  },
+  {
+    "offset": 15782604,
+    "encoding": "ascii",
+    "text": "ALLOW_RESPONSE_TO_BACKSTAGE_ALIEN"
+  },
+  {
+    "offset": 15782676,
+    "encoding": "ascii",
+    "text": "ALLOW_ALIEN_AMBUSHES"
+  },
+  {
+    "offset": 15782872,
+    "encoding": "ascii",
+    "text": "ALLOW_BACKSTAGE_AMBUSH"
+  },
+  {
+    "offset": 15782976,
+    "encoding": "ascii",
+    "text": "ALLOW_WITHDRAW_TO_BACKSTAGE"
+  },
+  {
+    "offset": 15783024,
+    "encoding": "ascii",
+    "text": "ALLOW_SYSTEMATIC_SEARCH"
+  },
+  {
+    "offset": 15783048,
+    "encoding": "ascii",
+    "text": "VENT_MELEE"
+  },
+  {
+    "offset": 15783636,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_CRAWL_SPACE_SPOTTING_POSITION"
+  },
+  {
+    "offset": 15783684,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_SPOTTING_POSITION"
+  },
+  {
+    "offset": 15783720,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_FLARE"
+  },
+  {
+    "offset": 15783744,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_TARGET_JOB"
+  },
+  {
+    "offset": 15785508,
+    "encoding": "ascii",
+    "text": "VENT_KILLTRAP_PRIORITY_DATA"
+  },
+  {
+    "offset": 15785568,
+    "encoding": "ascii",
+    "text": "BACKSTAGE_VENT_ANIM_RESOURCE_DATA"
+  },
+  {
+    "offset": 15785756,
+    "encoding": "ascii",
+    "text": "VENT_SYSTEM"
+  },
+  {
+    "offset": 15785768,
+    "encoding": "ascii",
+    "text": "VENT_ENTRANCE"
+  },
+  {
+    "offset": 15785984,
+    "encoding": "ascii",
+    "text": "INVENTORY_ITEM_QUANTITY"
+  },
+  {
+    "offset": 16531256,
+    "encoding": "ascii",
+    "text": "EventKey"
+  },
+  {
+    "offset": 16531280,
+    "encoding": "ascii",
+    "text": "EventTrack"
+  },
+  {
+    "offset": 16531308,
+    "encoding": "ascii",
+    "text": "EventTrackPtr"
+  },
+  {
+    "offset": 16531344,
+    "encoding": "ascii",
+    "text": "EventTrackArrayPtr"
+  },
+  {
+    "offset": 16531364,
+    "encoding": "ascii",
+    "text": "EventTrackVariablePtr"
+  },
+  {
+    "offset": 16531388,
+    "encoding": "ascii",
+    "text": "EventTrackVariablesArrayPtr"
+  },
+  {
+    "offset": 16531524,
+    "encoding": "ascii",
+    "text": "EventTrackVariable"
+  },
+  {
+    "offset": 16584644,
+    "encoding": "ascii",
+    "text": "SYSTEMATIC_SEARCH_SPOTTING_JOB_ENTITY"
+  },
+  {
+    "offset": 16586256,
+    "encoding": "ascii",
+    "text": "event"
+  },
+  {
+    "offset": 16598056,
+    "encoding": "ascii",
+    "text": "Logic_Vent_Entrance"
+  },
+  {
+    "offset": 16598120,
+    "encoding": "ascii",
+    "text": "Logic_Vent_System"
+  },
+  {
+    "offset": 16598140,
+    "encoding": "ascii",
+    "text": "Vent_Entrances"
+  },
+  {
+    "offset": 16599608,
+    "encoding": "ascii",
+    "text": "InitiallyBackstage"
+  },
+  {
+    "offset": 16600084,
+    "encoding": "ascii",
+    "text": "allow_to_use_vents"
+  },
+  {
+    "offset": 16600104,
+    "encoding": "ascii",
+    "text": "DestinationIsBackstage"
+  },
+  {
+    "offset": 16600196,
+    "encoding": "ascii",
+    "text": "SearchRadius"
+  },
+  {
+    "offset": 16601128,
+    "encoding": "ascii",
+    "text": "Vent"
+  },
+  {
+    "offset": 16601160,
+    "encoding": "ascii",
+    "text": "Motion_Tracked_Vent"
+  },
+  {
+    "offset": 16602236,
+    "encoding": "ascii",
+    "text": "CHR_VentMonitor"
+  },
+  {
+    "offset": 16602252,
+    "encoding": "ascii",
+    "text": "entered_vent"
+  },
+  {
+    "offset": 16602268,
+    "encoding": "ascii",
+    "text": "exited_vent"
+  },
+  {
+    "offset": 16602280,
+    "encoding": "ascii",
+    "text": "IsInVent"
+  },
+  {
+    "offset": 16602436,
+    "encoding": "ascii",
+    "text": "alwaysTalkToPlayerIfPresent"
+  },
+  {
+    "offset": 16602564,
+    "encoding": "ascii",
+    "text": "NPC_NotifyDynamicDialogueEvent"
+  },
+  {
+    "offset": 16602596,
+    "encoding": "ascii",
+    "text": "DialogueEvent"
+  },
+  {
+    "offset": 16602664,
+    "encoding": "ascii",
+    "text": "Search_Started"
+  },
+  {
+    "offset": 16602680,
+    "encoding": "ascii",
+    "text": "Search_Complete"
+  },
+  {
+    "offset": 16602944,
+    "encoding": "ascii",
+    "text": "NPC_AllSensesLimiter"
+  },
+  {
+    "offset": 16602968,
+    "encoding": "ascii",
+    "text": "NPC_SenseLimiter"
+  },
+  {
+    "offset": 16602988,
+    "encoding": "ascii",
+    "text": "Sense"
+  },
+  {
+    "offset": 16602996,
+    "encoding": "ascii",
+    "text": "NPC_ResetSensesAndMemory"
+  },
+  {
+    "offset": 16603024,
+    "encoding": "ascii",
+    "text": "ResetMenaceToFull"
+  },
+  {
+    "offset": 16603044,
+    "encoding": "ascii",
+    "text": "ResetSensesLimiters"
+  },
+  {
+    "offset": 16603064,
+    "encoding": "ascii",
+    "text": "NPC_SetupMenaceManager"
+  },
+  {
+    "offset": 16603088,
+    "encoding": "ascii",
+    "text": "AgressiveMenace"
+  },
+  {
+    "offset": 16603104,
+    "encoding": "ascii",
+    "text": "ResetMenaceMeter"
+  },
+  {
+    "offset": 16603124,
+    "encoding": "ascii",
+    "text": "NPC_AlienConfig"
+  },
+  {
+    "offset": 16603140,
+    "encoding": "ascii",
+    "text": "AlienConfigString"
+  },
+  {
+    "offset": 16603160,
+    "encoding": "ascii",
+    "text": "NPC_SetSenseSet"
+  },
+  {
+    "offset": 16603176,
+    "encoding": "ascii",
+    "text": "NPC_GetLastSensedPositionOfTarget"
+  },
+  {
+    "offset": 16603212,
+    "encoding": "ascii",
+    "text": "NoRecentSense"
+  },
+  {
+    "offset": 16603228,
+    "encoding": "ascii",
+    "text": "SensedOnLeft"
+  },
+  {
+    "offset": 16603244,
+    "encoding": "ascii",
+    "text": "SensedOnRight"
+  },
+  {
+    "offset": 16603260,
+    "encoding": "ascii",
+    "text": "SensedInFront"
+  },
+  {
+    "offset": 16603276,
+    "encoding": "ascii",
+    "text": "SensedBehind"
+  },
+  {
+    "offset": 16603308,
+    "encoding": "ascii",
+    "text": "LastSensedPosition"
+  },
+  {
+    "offset": 16603788,
+    "encoding": "ascii",
+    "text": "SearchingArea"
+  },
+  {
+    "offset": 16603804,
+    "encoding": "ascii",
+    "text": "SearchingLastSensed"
+  },
+  {
+    "offset": 16603944,
+    "encoding": "ascii",
+    "text": "AlienKill"
+  },
+  {
+    "offset": 16603956,
+    "encoding": "ascii",
+    "text": "AlienKillBroken"
+  },
+  {
+    "offset": 16603972,
+    "encoding": "ascii",
+    "text": "AlienKillInVent"
+  },
+  {
+    "offset": 16604036,
+    "encoding": "ascii",
+    "text": "ScreenEffectEventMonitor"
+  },
+  {
+    "offset": 16604240,
+    "encoding": "ascii",
+    "text": "DEBUG_SenseLevels"
+  },
+  {
+    "offset": 16604356,
+    "encoding": "ascii",
+    "text": "NPC_FakeSense"
+  },
+  {
+    "offset": 16604372,
+    "encoding": "ascii",
+    "text": "SensedObject"
+  },
+  {
+    "offset": 16604600,
+    "encoding": "ascii",
+    "text": "SystematicSearchRadius"
+  },
+  {
+    "offset": 16604848,
+    "encoding": "ascii",
+    "text": "DetectableByBackstageAlien"
+  },
+  {
+    "offset": 16604976,
+    "encoding": "ascii",
+    "text": "DoSystematicSearch"
+  },
+  {
+    "offset": 16605188,
+    "encoding": "ascii",
+    "text": "DoSystematicSearchSubsequentGroupMember"
+  },
+  {
+    "offset": 16605228,
+    "encoding": "ascii",
+    "text": "NPC_SetAlienDevelopmentStage"
+  },
+  {
+    "offset": 16605260,
+    "encoding": "ascii",
+    "text": "AlienStage"
+  },
+  {
+    "offset": 16605844,
+    "encoding": "ascii",
+    "text": "NPC_DefineBackstageAvoidanceArea"
+  },
+  {
+    "offset": 16606156,
+    "encoding": "ascii",
+    "text": "NPC_SetHidingSearchRadius"
+  },
+  {
+    "offset": 16606228,
+    "encoding": "ascii",
+    "text": "NPC_WithdrawAlien"
+  },
+  {
+    "offset": 16606248,
+    "encoding": "ascii",
+    "text": "allow_any_searches_to_complete"
+  },
+  {
+    "offset": 16606636,
+    "encoding": "ascii",
+    "text": "Backstage_set"
+  },
+  {
+    "offset": 16606652,
+    "encoding": "ascii",
+    "text": "Backstage_unset"
+  },
+  {
+    "offset": 16606668,
+    "encoding": "ascii",
+    "text": "In_Vent_set"
+  },
+  {
+    "offset": 16606680,
+    "encoding": "ascii",
+    "text": "In_Vent_unset"
+  },
+  {
+    "offset": 16606912,
+    "encoding": "ascii",
+    "text": "Search_set"
+  },
+  {
+    "offset": 16606924,
+    "encoding": "ascii",
+    "text": "Search_unset"
+  },
+  {
+    "offset": 16607760,
+    "encoding": "ascii",
+    "text": "Start_Busted_By_Alien"
+  },
+  {
+    "offset": 16607928,
+    "encoding": "ascii",
+    "text": "AlienBusted_Player_1"
+  },
+  {
+    "offset": 16607952,
+    "encoding": "ascii",
+    "text": "AlienBusted_Alien_1"
+  },
+  {
+    "offset": 16607972,
+    "encoding": "ascii",
+    "text": "AlienBusted_Player_2"
+  },
+  {
+    "offset": 16607996,
+    "encoding": "ascii",
+    "text": "AlienBusted_Alien_2"
+  },
+  {
+    "offset": 16608016,
+    "encoding": "ascii",
+    "text": "AlienBusted_Player_3"
+  },
+  {
+    "offset": 16608040,
+    "encoding": "ascii",
+    "text": "AlienBusted_Alien_3"
+  },
+  {
+    "offset": 16608060,
+    "encoding": "ascii",
+    "text": "AlienBusted_Player_4"
+  },
+  {
+    "offset": 16608084,
+    "encoding": "ascii",
+    "text": "AlienBusted_Alien_4"
+  },
+  {
+    "offset": 16608636,
+    "encoding": "ascii",
+    "text": "inventory_name"
+  },
+  {
+    "offset": 16610316,
+    "encoding": "ascii",
+    "text": "alien_threat_aware"
+  },
+  {
+    "offset": 16620192,
+    "encoding": "ascii",
+    "text": "on_event_entered"
+  },
+  {
+    "offset": 16620212,
+    "encoding": "ascii",
+    "text": "on_event_exited"
+  },
+  {
+    "offset": 16620564,
+    "encoding": "ascii",
+    "text": "touch_event"
+  },
+  {
+    "offset": 16625204,
+    "encoding": "ascii",
+    "text": "is_backstage"
+  },
+  {
+    "offset": 16625220,
+    "encoding": "ascii",
+    "text": "force_backstage_on_respawn"
+  },
+  {
+    "offset": 16625548,
+    "encoding": "ascii",
+    "text": "inventory_set"
+  },
+  {
+    "offset": 16625928,
+    "encoding": "ascii",
+    "text": "FilterIsWithdrawnAlien"
+  },
+  {
+    "offset": 16626076,
+    "encoding": "ascii",
+    "text": "FilterIsinInventory"
+  },
+  {
+    "offset": 16626304,
+    "encoding": "ascii",
+    "text": "FilterIsValidInventoryItem"
+  },
+  {
+    "offset": 16626684,
+    "encoding": "ascii",
+    "text": "JOB_SystematicSearch"
+  },
+  {
+    "offset": 16626708,
+    "encoding": "ascii",
+    "text": "JOB_SystematicSearchFlare"
+  },
+  {
+    "offset": 16626812,
+    "encoding": "ascii",
+    "text": "Internal_JOB_SearchTarget"
+  },
+  {
+    "offset": 16627904,
+    "encoding": "ascii",
+    "text": "sound_event"
+  },
+  {
+    "offset": 16628044,
+    "encoding": "ascii",
+    "text": "stop_event"
+  },
+  {
+    "offset": 16628628,
+    "encoding": "ascii",
+    "text": "line_01_event"
+  },
+  {
+    "offset": 16628680,
+    "encoding": "ascii",
+    "text": "line_02_event"
+  },
+  {
+    "offset": 16628732,
+    "encoding": "ascii",
+    "text": "line_03_event"
+  },
+  {
+    "offset": 16628784,
+    "encoding": "ascii",
+    "text": "line_04_event"
+  },
+  {
+    "offset": 16628836,
+    "encoding": "ascii",
+    "text": "line_05_event"
+  },
+  {
+    "offset": 16628888,
+    "encoding": "ascii",
+    "text": "line_06_event"
+  },
+  {
+    "offset": 16628940,
+    "encoding": "ascii",
+    "text": "line_07_event"
+  },
+  {
+    "offset": 16628992,
+    "encoding": "ascii",
+    "text": "line_08_event"
+  },
+  {
+    "offset": 16629044,
+    "encoding": "ascii",
+    "text": "line_09_event"
+  },
+  {
+    "offset": 16629096,
+    "encoding": "ascii",
+    "text": "line_10_event"
+  },
+  {
+    "offset": 16629200,
+    "encoding": "ascii",
+    "text": "on_enter_event"
+  },
+  {
+    "offset": 16629216,
+    "encoding": "ascii",
+    "text": "on_exit_event"
+  },
+  {
+    "offset": 16629612,
+    "encoding": "ascii",
+    "text": "music_start_event"
+  },
+  {
+    "offset": 16629632,
+    "encoding": "ascii",
+    "text": "music_end_event"
+  },
+  {
+    "offset": 16629648,
+    "encoding": "ascii",
+    "text": "music_restart_event"
+  },
+  {
+    "offset": 16629688,
+    "encoding": "ascii",
+    "text": "alien_max_distance"
+  },
+  {
+    "offset": 16629764,
+    "encoding": "ascii",
+    "text": "music_event"
+  },
+  {
+    "offset": 16630100,
+    "encoding": "ascii",
+    "text": "alien_max_threat"
+  },
+  {
+    "offset": 16630500,
+    "encoding": "ascii",
+    "text": "AddToInventory"
+  },
+  {
+    "offset": 16630524,
+    "encoding": "ascii",
+    "text": "RemoveFromInventory"
+  },
+  {
+    "offset": 16630680,
+    "encoding": "ascii",
+    "text": "InventoryItem"
+  },
+  {
+    "offset": 16630792,
+    "encoding": "ascii",
+    "text": "GetInventoryItemName"
+  },
+  {
+    "offset": 16635056,
+    "encoding": "ascii",
+    "text": "TRAV_1ShotVentEntrance"
+  },
+  {
+    "offset": 16635080,
+    "encoding": "ascii",
+    "text": "TRAV_1ShotVentExit"
+  },
+  {
+    "offset": 16635100,
+    "encoding": "ascii",
+    "text": "TRAV_1ShotFloorVentEntrance"
+  },
+  {
+    "offset": 16635128,
+    "encoding": "ascii",
+    "text": "TRAV_1ShotFloorVentExit"
+  },
+  {
+    "offset": 16636176,
+    "encoding": "ascii",
+    "text": "PathfindingAlienBackstageNode"
+  },
+  {
+    "offset": 16636432,
+    "encoding": "ascii",
+    "text": "Killtrap_alien"
+  },
+  {
+    "offset": 16643832,
+    "encoding": "ascii",
+    "text": "GlobalEvent"
+  },
+  {
+    "offset": 16643844,
+    "encoding": "ascii",
+    "text": "EventValue"
+  },
+  {
+    "offset": 16643856,
+    "encoding": "ascii",
+    "text": "EventName"
+  },
+  {
+    "offset": 16643868,
+    "encoding": "ascii",
+    "text": "GlobalEventMonitor"
+  },
+  {
+    "offset": 16643888,
+    "encoding": "ascii",
+    "text": "Event_1"
+  },
+  {
+    "offset": 16643896,
+    "encoding": "ascii",
+    "text": "Event_2"
+  },
+  {
+    "offset": 16643904,
+    "encoding": "ascii",
+    "text": "Event_3"
+  },
+  {
+    "offset": 16643912,
+    "encoding": "ascii",
+    "text": "Event_4"
+  },
+  {
+    "offset": 16643920,
+    "encoding": "ascii",
+    "text": "Event_5"
+  },
+  {
+    "offset": 16643928,
+    "encoding": "ascii",
+    "text": "Event_6"
+  },
+  {
+    "offset": 16643936,
+    "encoding": "ascii",
+    "text": "Event_7"
+  },
+  {
+    "offset": 16643944,
+    "encoding": "ascii",
+    "text": "Event_8"
+  },
+  {
+    "offset": 16643952,
+    "encoding": "ascii",
+    "text": "Event_9"
+  },
+  {
+    "offset": 16643960,
+    "encoding": "ascii",
+    "text": "Event_10"
+  },
+  {
+    "offset": 16643972,
+    "encoding": "ascii",
+    "text": "Event_11"
+  },
+  {
+    "offset": 16643984,
+    "encoding": "ascii",
+    "text": "Event_12"
+  },
+  {
+    "offset": 16643996,
+    "encoding": "ascii",
+    "text": "Event_13"
+  },
+  {
+    "offset": 16644008,
+    "encoding": "ascii",
+    "text": "Event_14"
+  },
+  {
+    "offset": 16644020,
+    "encoding": "ascii",
+    "text": "Event_15"
+  },
+  {
+    "offset": 16644032,
+    "encoding": "ascii",
+    "text": "Event_16"
+  },
+  {
+    "offset": 16644044,
+    "encoding": "ascii",
+    "text": "Event_17"
+  },
+  {
+    "offset": 16644056,
+    "encoding": "ascii",
+    "text": "Event_18"
+  },
+  {
+    "offset": 16644068,
+    "encoding": "ascii",
+    "text": "Event_19"
+  },
+  {
+    "offset": 16644080,
+    "encoding": "ascii",
+    "text": "Event_20"
+  },
+  {
+    "offset": 16648384,
+    "encoding": "ascii",
+    "text": "SOUND_EVENT"
+  },
+  {
+    "offset": 16657508,
+    "encoding": "ascii",
+    "text": "# AlienHDR"
+  },
+  {
+    "offset": 16668736,
+    "encoding": "ascii",
+    "text": "WEBSEARCH"
+  },
+  {
+    "offset": 16670624,
+    "encoding": "ascii",
+    "text": "ayz\\smaa_searchtex.dds"
+  },
+  {
+    "offset": 16672220,
+    "encoding": "ascii",
+    "text": "Alien:Pelvis"
+  },
+  {
+    "offset": 16673496,
+    "encoding": "ascii",
+    "text": "Production\\ENG_Alien_Nest"
+  },
+  {
+    "offset": 16678024,
+    "encoding": "ascii",
+    "text": "CA_ALIENDEATHCOUNT"
+  },
+  {
+    "offset": 16678292,
+    "encoding": "ascii",
+    "text": "CA_VENTUSE_STAT"
+  },
+  {
+    "offset": 16678308,
+    "encoding": "ascii",
+    "text": "CA_VENTUSE"
+  },
+  {
+    "offset": 16757716,
+    "encoding": "ascii",
+    "text": "Directory not empty"
+  },
+  {
+    "offset": 16758084,
+    "encoding": "ascii",
+    "text": "Is a directory"
+  },
+  {
+    "offset": 16758100,
+    "encoding": "ascii",
+    "text": "Not a directory"
+  },
+  {
+    "offset": 16758452,
+    "encoding": "ascii",
+    "text": "No such file or directory"
+  },
+  {
+    "offset": 16793320,
+    "encoding": "ascii",
+    "text": "PostSimulateEvent"
+  },
+  {
+    "offset": 16793476,
+    "encoding": "ascii",
+    "text": "PostCollideEvent"
+  },
+  {
+    "offset": 16847304,
+    "encoding": "ascii",
+    "text": "Please contact Havok.com for an extension."
+  },
+  {
+    "offset": 16858880,
+    "encoding": "ascii",
+    "text": "eventFilter"
+  },
+  {
+    "offset": 16858932,
+    "encoding": "ascii",
+    "text": "SpuCollisionCallbackEventFilter"
+  },
+  {
+    "offset": 16864428,
+    "encoding": "ascii",
+    "text": "sizeOfToiEventQueue"
+  },
+  {
+    "offset": 16864772,
+    "encoding": "ascii",
+    "text": "worldExtensions"
+  },
+  {
+    "offset": 16873536,
+    "encoding": "ascii",
+    "text": "TOI event queue full, consider using HK_COLLIDABLE_QUALITY_DEBRIS for some objects or increase hkpWorldCinfo::m_sizeOfToiEventQueue"
+  },
+  {
+    "offset": 16882144,
+    "encoding": "ascii",
+    "text": "eventQueue"
+  },
+  {
+    "offset": 16882220,
+    "encoding": "ascii",
+    "text": "EventType"
+  },
+  {
+    "offset": 16882276,
+    "encoding": "ascii",
+    "text": "TRIGGER_BODY_LEFT_EVENT"
+  },
+  {
+    "offset": 16882300,
+    "encoding": "ascii",
+    "text": "ENTERED_AND_LEFT_EVENT"
+  },
+  {
+    "offset": 16882324,
+    "encoding": "ascii",
+    "text": "LEFT_EVENT"
+  },
+  {
+    "offset": 16882336,
+    "encoding": "ascii",
+    "text": "ENTERED_EVENT"
+  },
+  {
+    "offset": 16882808,
+    "encoding": "ascii",
+    "text": "hkpTriggerVolumeEventInfo"
+  },
+  {
+    "offset": 16882836,
+    "encoding": "ascii",
+    "text": "!hkpTriggerVolume::EventInfo"
+  },
+  {
+    "offset": 16885280,
+    "encoding": "ascii",
+    "text": "onExtension"
+  },
+  {
+    "offset": 17002440,
+    "encoding": "ascii",
+    "text": "Please contact Havok.com for an extension."
+  },
+  {
+    "offset": 17017260,
+    "encoding": "ascii",
+    "text": "AK::EventManager"
+  },
+  {
+    "offset": 17172976,
+    "encoding": "ascii",
+    "text": "Searching again without [Device] flag:"
+  },
+  {
+    "offset": 17173016,
+    "encoding": "ascii",
+    "text": "Searching FontLib without [Device] flag: \""
+  },
+  {
+    "offset": 17173088,
+    "encoding": "ascii",
+    "text": "Searching FontProvider: \""
+  },
+  {
+    "offset": 17173140,
+    "encoding": "ascii",
+    "text": "Searching FontLib: \""
+  },
+  {
+    "offset": 17173328,
+    "encoding": "ascii",
+    "text": "Searching for font: \""
+  },
+  {
+    "offset": 17175884,
+    "encoding": "ascii",
+    "text": "Missing font \"%s\" in \"%s\". Search log:"
+  },
+  {
+    "offset": 17176007,
+    "encoding": "ascii",
+    "text": "Search log: "
+  },
+  {
+    "offset": 17197248,
+    "encoding": "ascii",
+    "text": "supportsTouchEvents"
+  },
+  {
+    "offset": 17197268,
+    "encoding": "ascii",
+    "text": "supportsGestureEvents"
+  },
+  {
+    "offset": 17205256,
+    "encoding": "ascii",
+    "text": "No user event handler interface is installed; Mouse.hide failed."
+  },
+  {
+    "offset": 17206460,
+    "encoding": "ascii",
+    "text": "addEventListener"
+  },
+  {
+    "offset": 17212460,
+    "encoding": "ascii",
+    "text": "extension"
+  },
+  {
+    "offset": 17227292,
+    "encoding": "ascii",
+    "text": "StageOrientationEvent"
+  },
+  {
+    "offset": 17227400,
+    "encoding": "ascii",
+    "text": "AppLifecycleEvent"
+  },
+  {
+    "offset": 17227456,
+    "encoding": "ascii",
+    "text": "TouchEvent"
+  },
+  {
+    "offset": 17227664,
+    "encoding": "ascii",
+    "text": "PressAndTapGestureEvent"
+  },
+  {
+    "offset": 17227760,
+    "encoding": "ascii",
+    "text": "TransformGestureEvent"
+  },
+  {
+    "offset": 17227876,
+    "encoding": "ascii",
+    "text": "GestureEvent"
+  },
+  {
+    "offset": 17227916,
+    "encoding": "ascii",
+    "text": "TimerEvent"
+  },
+  {
+    "offset": 17227972,
+    "encoding": "ascii",
+    "text": "SyncEvent"
+  },
+  {
+    "offset": 17228004,
+    "encoding": "ascii",
+    "text": "StatusEvent"
+  },
+  {
+    "offset": 17228024,
+    "encoding": "ascii",
+    "text": "SecurityErrorEvent"
+  },
+  {
+    "offset": 17228060,
+    "encoding": "ascii",
+    "text": "ProgressEvent"
+  },
+  {
+    "offset": 17228100,
+    "encoding": "ascii",
+    "text": "NetStatusEvent"
+  },
+  {
+    "offset": 17228128,
+    "encoding": "ascii",
+    "text": "MouseEvent"
+  },
+  {
+    "offset": 17228432,
+    "encoding": "ascii",
+    "text": "KeyboardEvent"
+  },
+  {
+    "offset": 17228468,
+    "encoding": "ascii",
+    "text": "updateAfterEvent"
+  },
+  {
+    "offset": 17228552,
+    "encoding": "ascii",
+    "text": "IOErrorEvent"
+  },
+  {
+    "offset": 17228580,
+    "encoding": "ascii",
+    "text": "IMEEvent"
+  },
+  {
+    "offset": 17228608,
+    "encoding": "ascii",
+    "text": "flash.events:IEventDispatcher"
+  },
+  {
+    "offset": 17228640,
+    "encoding": "ascii",
+    "text": "HTTPStatusEvent"
+  },
+  {
+    "offset": 17228720,
+    "encoding": "ascii",
+    "text": "GeolocationEvent"
+  },
+  {
+    "offset": 17228816,
+    "encoding": "ascii",
+    "text": "FullScreenEvent"
+  },
+  {
+    "offset": 17228856,
+    "encoding": "ascii",
+    "text": "FocusEvent"
+  },
+  {
+    "offset": 17228968,
+    "encoding": "ascii",
+    "text": "EventPhase"
+  },
+  {
+    "offset": 17229024,
+    "encoding": "ascii",
+    "text": "EventDispatcher"
+  },
+  {
+    "offset": 17238304,
+    "encoding": "ascii",
+    "text": "IEventDispatcher"
+  },
+  {
+    "offset": 17238336,
+    "encoding": "ascii",
+    "text": "removeEventListener"
+  },
+  {
+    "offset": 17238356,
+    "encoding": "ascii",
+    "text": "hasEventListener"
+  },
+  {
+    "offset": 17238376,
+    "encoding": "ascii",
+    "text": "dispatchEvent"
+  },
+  {
+    "offset": 17238864,
+    "encoding": "ascii",
+    "text": "preventDefault"
+  },
+  {
+    "offset": 17238880,
+    "encoding": "ascii",
+    "text": "isDefaultPrevented"
+  },
+  {
+    "offset": 17238916,
+    "encoding": "ascii",
+    "text": "eventPhase"
+  },
+  {
+    "offset": 17238972,
+    "encoding": "ascii",
+    "text": "DataEvent"
+  },
+  {
+    "offset": 17239016,
+    "encoding": "ascii",
+    "text": "ContextMenuEvent"
+  },
+  {
+    "offset": 17239100,
+    "encoding": "ascii",
+    "text": "TextEvent"
+  },
+  {
+    "offset": 17239112,
+    "encoding": "ascii",
+    "text": "ErrorEvent"
+  },
+  {
+    "offset": 17239124,
+    "encoding": "ascii",
+    "text": "AsyncErrorEvent"
+  },
+  {
+    "offset": 17239152,
+    "encoding": "ascii",
+    "text": "ActivityEvent"
+  },
+  {
+    "offset": 17239192,
+    "encoding": "ascii",
+    "text": "AccelerometerEvent"
+  },
+  {
+    "offset": 17239280,
+    "encoding": "ascii",
+    "text": "flash.events"
+  },
+  {
+    "offset": 17239296,
+    "encoding": "ascii",
+    "text": "Event"
+  },
+  {
+    "offset": 17240592,
+    "encoding": "ascii",
+    "text": "The method FocusEvent::directionGet() is not implemented"
+  },
+  {
+    "offset": 17240652,
+    "encoding": "ascii",
+    "text": "The method FocusEvent::directionSet() is not implemented"
+  },
+  {
+    "offset": 17240772,
+    "encoding": "ascii",
+    "text": "flash.events.IOErrorEvent"
+  },
+  {
+    "offset": 17240800,
+    "encoding": "ascii",
+    "text": "The method KeyboardEvent::updateAfterEvent() is not implemented"
+  },
+  {
+    "offset": 17240928,
+    "encoding": "ascii",
+    "text": "The method MouseEvent::clickCountGet() is not implemented"
+  },
+  {
+    "offset": 17240988,
+    "encoding": "ascii",
+    "text": "The method MouseEvent::updateAfterEvent() is not implemented"
+  },
+  {
+    "offset": 17241112,
+    "encoding": "ascii",
+    "text": "flash.events.NetStatusEvent"
+  },
+  {
+    "offset": 17241380,
+    "encoding": "ascii",
+    "text": "The method TimerEvent::updateAfterEvent() is not implemented"
+  },
+  {
+    "offset": 17241504,
+    "encoding": "ascii",
+    "text": "The method instance::GestureEvent::updateAfterEvent() is not implemented"
+  },
+  {
+    "offset": 17241760,
+    "encoding": "ascii",
+    "text": "The method instance::TouchEvent::updateAfterEvent() is not implemented"
+  },
+  {
+    "offset": 17242440,
+    "encoding": "ascii",
+    "text": "Property %s not found on flash.events.Event and there is no default value."
+  },
+  {
+    "offset": 17242628,
+    "encoding": "ascii",
+    "text": "scaleform.gfx.MouseCursorEvent"
+  },
+  {
+    "offset": 17260352,
+    "encoding": "ascii",
+    "text": "search"
+  },
+  {
+    "offset": 17265912,
+    "encoding": "ascii",
+    "text": "IMEEventEx"
+  },
+  {
+    "offset": 17266108,
+    "encoding": "ascii",
+    "text": "TextEventEx"
+  },
+  {
+    "offset": 17266152,
+    "encoding": "ascii",
+    "text": "FocusEventEx"
+  },
+  {
+    "offset": 17266168,
+    "encoding": "ascii",
+    "text": "GamePadAnalogEvent"
+  },
+  {
+    "offset": 17266212,
+    "encoding": "ascii",
+    "text": "supportsAnalogEvents"
+  },
+  {
+    "offset": 17266508,
+    "encoding": "ascii",
+    "text": "KeyboardEventEx"
+  },
+  {
+    "offset": 17266540,
+    "encoding": "ascii",
+    "text": "MouseEventEx"
+  },
+  {
+    "offset": 17267540,
+    "encoding": "ascii",
+    "text": "MouseCursorEvent"
+  },
+  {
+    "offset": 17267588,
+    "encoding": "ascii",
+    "text": "Extensions"
+  },
+  {
+    "offset": 17285316,
+    "encoding": "ascii",
+    "text": "topExtension"
+  },
+  {
+    "offset": 17285332,
+    "encoding": "ascii",
+    "text": "rightExtension"
+  },
+  {
+    "offset": 17285348,
+    "encoding": "ascii",
+    "text": "leftExtension"
+  },
+  {
+    "offset": 17285364,
+    "encoding": "ascii",
+    "text": "bottomExtension"
+  },
+  {
+    "offset": 17292068,
+    "encoding": "ascii",
+    "text": "getExtensionDirectory"
+  },
+  {
+    "offset": 17292092,
+    "encoding": "ascii",
+    "text": "createExtensionContext"
+  },
+  {
+    "offset": 17292520,
+    "encoding": "ascii",
+    "text": "ExtensionContext"
+  },
+  {
+    "offset": 17305268,
+    "encoding": "ascii",
+    "text": "sharedEvents"
+  },
+  {
+    "offset": 17309536,
+    "encoding": "ascii",
+    "text": "The method LoaderInfo::sharedEventsGet() is not implemented"
+  },
+  {
+    "offset": 17314012,
+    "encoding": "ascii",
+    "text": "ISearchableText"
+  },
+  {
+    "offset": 17314028,
+    "encoding": "ascii",
+    "text": "flash.accessibility:ISearchableText"
+  },
+  {
+    "offset": 17314064,
+    "encoding": "ascii",
+    "text": "searchText"
+  },
+  {
+    "offset": 17323408,
+    "encoding": "ascii",
+    "text": "event:"
+  },
+  {
+    "offset": 17325276,
+    "encoding": "ascii",
+    "text": "flash.events.EventDispatcher"
+  },
+  {
+    "offset": 17325308,
+    "encoding": "ascii",
+    "text": "flash.events.GeolocationEvent"
+  },
+  {
+    "offset": 17325340,
+    "encoding": "ascii",
+    "text": "flash.events.AccelerometerEvent"
+  },
+  {
+    "offset": 17325372,
+    "encoding": "ascii",
+    "text": "flash.events.StatusEvent"
+  },
+  {
+    "offset": 17325400,
+    "encoding": "ascii",
+    "text": "flash.events.ProgressEvent"
+  },
+  {
+    "offset": 17325428,
+    "encoding": "ascii",
+    "text": "flash.events.TimerEvent"
+  },
+  {
+    "offset": 17325452,
+    "encoding": "ascii",
+    "text": "scaleform.gfx.TextEventEx"
+  },
+  {
+    "offset": 17325480,
+    "encoding": "ascii",
+    "text": "scaleform.gfx.FocusEventEx"
+  },
+  {
+    "offset": 17325508,
+    "encoding": "ascii",
+    "text": "scaleform.gfx.KeyboardEventEx"
+  },
+  {
+    "offset": 17325540,
+    "encoding": "ascii",
+    "text": "scaleform.gfx.MouseEventEx"
+  },
+  {
+    "offset": 17325568,
+    "encoding": "ascii",
+    "text": "scaleform.gfx.GamePadAnalogEvent"
+  },
+  {
+    "offset": 17325604,
+    "encoding": "ascii",
+    "text": "flash.events.TextEvent"
+  },
+  {
+    "offset": 17325628,
+    "encoding": "ascii",
+    "text": "flash.events.FocusEvent"
+  },
+  {
+    "offset": 17325652,
+    "encoding": "ascii",
+    "text": "flash.events.KeyboardEvent"
+  },
+  {
+    "offset": 17325680,
+    "encoding": "ascii",
+    "text": "flash.events.MouseEvent"
+  },
+  {
+    "offset": 17325704,
+    "encoding": "ascii",
+    "text": "flash.events.Event"
+  },
+  {
+    "offset": 17329492,
+    "encoding": "ascii",
+    "text": "scaleform.gfx.IMEEventEx"
+  },
+  {
+    "offset": 17335624,
+    "encoding": "ascii",
+    "text": "getRootDirectories"
+  },
+  {
+    "offset": 17335660,
+    "encoding": "ascii",
+    "text": "createTempDirectory"
+  },
+  {
+    "offset": 17335680,
+    "encoding": "ascii",
+    "text": "documentsDirectory"
+  },
+  {
+    "offset": 17335700,
+    "encoding": "ascii",
+    "text": "desktopDirectory"
+  },
+  {
+    "offset": 17335720,
+    "encoding": "ascii",
+    "text": "applicationStorageDirectory"
+  },
+  {
+    "offset": 17335748,
+    "encoding": "ascii",
+    "text": "applicationDirectory"
+  },
+  {
+    "offset": 17335844,
+    "encoding": "ascii",
+    "text": "getDirectoryListingAsync"
+  },
+  {
+    "offset": 17335872,
+    "encoding": "ascii",
+    "text": "getDirectoryListing"
+  },
+  {
+    "offset": 17335920,
+    "encoding": "ascii",
+    "text": "deleteDirectoryAsync"
+  },
+  {
+    "offset": 17335944,
+    "encoding": "ascii",
+    "text": "deleteDirectory"
+  },
+  {
+    "offset": 17335960,
+    "encoding": "ascii",
+    "text": "createDirectory"
+  },
+  {
+    "offset": 17336068,
+    "encoding": "ascii",
+    "text": "browseForDirectory"
+  },
+  {
+    "offset": 17336140,
+    "encoding": "ascii",
+    "text": "isDirectory"
+  },
+  {
+    "offset": 17338308,
+    "encoding": "ascii",
+    "text": "ScreenMouseEvent"
+  },
+  {
+    "offset": 17338344,
+    "encoding": "ascii",
+    "text": "OutputProgressEvent"
+  },
+  {
+    "offset": 17338380,
+    "encoding": "ascii",
+    "text": "NativeWindowDisplayStateEvent"
+  },
+  {
+    "offset": 17338500,
+    "encoding": "ascii",
+    "text": "NativeWindowBoundsEvent"
+  },
+  {
+    "offset": 17338572,
+    "encoding": "ascii",
+    "text": "NativeDragEvent"
+  },
+  {
+    "offset": 17338772,
+    "encoding": "ascii",
+    "text": "InvokeEvent"
+  },
+  {
+    "offset": 17338792,
+    "encoding": "ascii",
+    "text": "currentDirectory"
+  },
+  {
+    "offset": 17338812,
+    "encoding": "ascii",
+    "text": "HTMLUncaughtScriptExceptionEvent"
+  },
+  {
+    "offset": 17338904,
+    "encoding": "ascii",
+    "text": "FileListEvent"
+  },
+  {
+    "offset": 17338936,
+    "encoding": "ascii",
+    "text": "DIRECTORY_LISTING"
+  },
+  {
+    "offset": 17338956,
+    "encoding": "ascii",
+    "text": "DRMStatusEvent"
+  },
+  {
+    "offset": 17339072,
+    "encoding": "ascii",
+    "text": "DRMErrorEvent"
+  },
+  {
+    "offset": 17339112,
+    "encoding": "ascii",
+    "text": "DRMAuthenticateEvent"
+  },
+  {
+    "offset": 17339280,
+    "encoding": "ascii",
+    "text": "BrowserInvokeEvent"
+  },
+  {
+    "offset": 17339328,
+    "encoding": "ascii",
+    "text": "isUserEvent"
+  },
+  {
+    "offset": 17341620,
+    "encoding": "ascii",
+    "text": "directoryListing"
+  },
+  {
+    "offset": 18550328,
+    "encoding": "ascii",
+    "text": "E2004112601 : Can not create wait event."
+  },
+  {
+    "offset": 18609456,
+    "encoding": "ascii",
+    "text": "Event allocation failed"
+  },
+  {
+    "offset": 18610345,
+    "encoding": "ascii",
+    "text": "ReadThread: Event %u allocation failed"
+  },
+  {
+    "offset": 18641516,
+    "encoding": "ascii",
+    "text": "hkbEventDrivenModifier"
+  },
+  {
+    "offset": 18642112,
+    "encoding": "ascii",
+    "text": "ungroundedEvent"
+  },
+  {
+    "offset": 18643036,
+    "encoding": "ascii",
+    "text": "closeToTargetEvent"
+  },
+  {
+    "offset": 18643816,
+    "encoding": "ascii",
+    "text": "eventToSend"
+  },
+  {
+    "offset": 18643844,
+    "encoding": "ascii",
+    "text": "eventHasBeenSent"
+  },
+  {
+    "offset": 18644428,
+    "encoding": "ascii",
+    "text": "alarmEvent"
+  },
+  {
+    "offset": 18644684,
+    "encoding": "ascii",
+    "text": "assignmentEventIndex"
+  },
+  {
+    "offset": 18644768,
+    "encoding": "ascii",
+    "text": "eventToSendToTarget"
+  },
+  {
+    "offset": 18644816,
+    "encoding": "ascii",
+    "text": "deactivateEventId"
+  },
+  {
+    "offset": 18644852,
+    "encoding": "ascii",
+    "text": "closeToTargetEventHasBeenSent"
+  },
+  {
+    "offset": 18644948,
+    "encoding": "ascii",
+    "text": "activateEventId"
+  },
+  {
+    "offset": 18645124,
+    "encoding": "ascii",
+    "text": "startPlayingEventId"
+  },
+  {
+    "offset": 18646580,
+    "encoding": "ascii",
+    "text": "eventToSendWhenTargetReached"
+  },
+  {
+    "offset": 18647184,
+    "encoding": "ascii",
+    "text": "rangeIndexForEventToSendNextUpdate"
+  },
+  {
+    "offset": 18647792,
+    "encoding": "ascii",
+    "text": "hkbSenseHandleModifierRange"
+  },
+  {
+    "offset": 18648904,
+    "encoding": "ascii",
+    "text": "catchFallDoneEvent"
+  },
+  {
+    "offset": 18649492,
+    "encoding": "ascii",
+    "text": "keepFirstSensedHandle"
+  },
+  {
+    "offset": 18649544,
+    "encoding": "ascii",
+    "text": "hkbSenseHandleModifier"
+  },
+  {
+    "offset": 18651292,
+    "encoding": "ascii",
+    "text": "tensionLength"
+  },
+  {
+    "offset": 18657908,
+    "encoding": "ascii",
+    "text": "exitNotifyEvent"
+  },
+  {
+    "offset": 18658068,
+    "encoding": "ascii",
+    "text": "hkbEventInfo"
+  },
+  {
+    "offset": 18658120,
+    "encoding": "ascii",
+    "text": "transitionToNextLowerStateEventId"
+  },
+  {
+    "offset": 18658288,
+    "encoding": "ascii",
+    "text": "transitionToNextHigherStateEventId"
+  },
+  {
+    "offset": 18658468,
+    "encoding": "ascii",
+    "text": "enterNotifyEvent"
+  },
+  {
+    "offset": 18658600,
+    "encoding": "ascii",
+    "text": "enterEventId"
+  },
+  {
+    "offset": 18658616,
+    "encoding": "ascii",
+    "text": "eventMode"
+  },
+  {
+    "offset": 18658748,
+    "encoding": "ascii",
+    "text": "eventIdMap"
+  },
+  {
+    "offset": 18659096,
+    "encoding": "ascii",
+    "text": "returnToPreviousStateEventId"
+  },
+  {
+    "offset": 18659208,
+    "encoding": "ascii",
+    "text": "eventNames"
+  },
+  {
+    "offset": 18659296,
+    "encoding": "ascii",
+    "text": "hkbEventProperty"
+  },
+  {
+    "offset": 18659812,
+    "encoding": "ascii",
+    "text": "eventId"
+  },
+  {
+    "offset": 18660060,
+    "encoding": "ascii",
+    "text": "hkbEvent"
+  },
+  {
+    "offset": 18660144,
+    "encoding": "ascii",
+    "text": "exitEventId"
+  },
+  {
+    "offset": 18660460,
+    "encoding": "ascii",
+    "text": "hkbEventPayload"
+  },
+  {
+    "offset": 18660548,
+    "encoding": "ascii",
+    "text": "eventInfos"
+  },
+  {
+    "offset": 18660656,
+    "encoding": "ascii",
+    "text": "eventToSendWhenStateOrTransitionChanges"
+  },
+  {
+    "offset": 18660724,
+    "encoding": "ascii",
+    "text": "randomTransitionEventId"
+  },
+  {
+    "offset": 18688060,
+    "encoding": "ascii",
+    "text": "JFIF extension marker: RGB thumbnail image, length %u"
+  },
+  {
+    "offset": 18688116,
+    "encoding": "ascii",
+    "text": "JFIF extension marker: palette thumbnail image, length %u"
+  },
+  {
+    "offset": 18688176,
+    "encoding": "ascii",
+    "text": "JFIF extension marker: JPEG-compressed thumbnail image, length %u"
+  },
+  {
+    "offset": 18688852,
+    "encoding": "ascii",
+    "text": "JFIF extension marker: type 0x%02x, length %u"
+  },
+  {
+    "offset": 18701076,
+    "encoding": "ascii",
+    "text": "LDAP: search failed"
+  },
+  {
+    "offset": 18707180,
+    "encoding": "ascii",
+    "text": "tftp_tx: internal error, event: %i"
+  },
+  {
+    "offset": 18710028,
+    "encoding": "ascii",
+    "text": "WSACloseEvent failed (%d)"
+  },
+  {
+    "offset": 18710068,
+    "encoding": "ascii",
+    "text": "WSAEnumNetworkEvents failed (%d)"
+  },
+  {
+    "offset": 18710104,
+    "encoding": "ascii",
+    "text": "WSACreateEvent failed (%d)"
+  },
+  {
+    "offset": 18710132,
+    "encoding": "ascii",
+    "text": "failed to find WSAEnumNetworkEvents function (%d)"
+  },
+  {
+    "offset": 18710184,
+    "encoding": "ascii",
+    "text": "WSAEnumNetworkEvents"
+  },
+  {
+    "offset": 18710208,
+    "encoding": "ascii",
+    "text": "failed to find WSAEventSelect function (%d)"
+  },
+  {
+    "offset": 18710252,
+    "encoding": "ascii",
+    "text": "WSAEventSelect"
+  },
+  {
+    "offset": 18710268,
+    "encoding": "ascii",
+    "text": "failed to find WSACloseEvent function (%d)"
+  },
+  {
+    "offset": 18710312,
+    "encoding": "ascii",
+    "text": "WSACloseEvent"
+  },
+  {
+    "offset": 18710328,
+    "encoding": "ascii",
+    "text": "failed to find WSACreateEvent function (%d)"
+  },
+  {
+    "offset": 18710372,
+    "encoding": "ascii",
+    "text": "WSACreateEvent"
+  },
+  {
+    "offset": 18713648,
+    "encoding": "ascii",
+    "text": "Server denied you to change to the given directory"
+  },
+  {
+    "offset": 19080170,
+    "encoding": "ascii",
+    "text": "GetCurrentDirectoryA"
+  },
+  {
+    "offset": 19080194,
+    "encoding": "ascii",
+    "text": "SetCurrentDirectoryA"
+  },
+  {
+    "offset": 19080218,
+    "encoding": "ascii",
+    "text": "GetCurrentDirectoryW"
+  },
+  {
+    "offset": 19080242,
+    "encoding": "ascii",
+    "text": "SetCurrentDirectoryW"
+  },
+  {
+    "offset": 19080414,
+    "encoding": "ascii",
+    "text": "CreateDirectoryA"
+  },
+  {
+    "offset": 19080434,
+    "encoding": "ascii",
+    "text": "RemoveDirectoryA"
+  },
+  {
+    "offset": 19081324,
+    "encoding": "ascii",
+    "text": "CreateDirectoryW"
+  },
+  {
+    "offset": 19081396,
+    "encoding": "ascii",
+    "text": "CreateEventW"
+  },
+  {
+    "offset": 19081412,
+    "encoding": "ascii",
+    "text": "SetEvent"
+  },
+  {
+    "offset": 19081424,
+    "encoding": "ascii",
+    "text": "ResetEvent"
+  },
+  {
+    "offset": 19081512,
+    "encoding": "ascii",
+    "text": "CreateEventA"
+  },
+  {
+    "offset": 19137236,
+    "encoding": "ascii",
+    "text": ".?AVSOUND_EVENT_PREPARER_MANAGER@@"
+  },
+  {
+    "offset": 19142336,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@VEntityCacheEntry@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19142408,
+    "encoding": "ascii",
+    "text": ".?AVEntityVariableInterface@CATHODE@@"
+  },
+  {
+    "offset": 19142456,
+    "encoding": "ascii",
+    "text": ".?AVEntityResourceInterface@CATHODE@@"
+  },
+  {
+    "offset": 19142504,
+    "encoding": "ascii",
+    "text": ".?AVEntityInterface@CATHODE@@"
+  },
+  {
+    "offset": 19142544,
+    "encoding": "ascii",
+    "text": ".?AVEntityMethodInterface@CATHODE@@"
+  },
+  {
+    "offset": 19142588,
+    "encoding": "ascii",
+    "text": ".?AVEntity@CATHODE@@"
+  },
+  {
+    "offset": 19142620,
+    "encoding": "ascii",
+    "text": ".?AVEntityState@CATHODE@@"
+  },
+  {
+    "offset": 19145028,
+    "encoding": "ascii",
+    "text": ".?AVLogic_Vent_Entrance@CATHODE@@"
+  },
+  {
+    "offset": 19145072,
+    "encoding": "ascii",
+    "text": ".?AVLogic_Vent_System@CATHODE@@"
+  },
+  {
+    "offset": 19147312,
+    "encoding": "ascii",
+    "text": ".?AVCHR_VentMonitor@CATHODE@@"
+  },
+  {
+    "offset": 19147424,
+    "encoding": "ascii",
+    "text": ".?AVNPC_NotifyDynamicDialogueEvent@CATHODE@@"
+  },
+  {
+    "offset": 19147624,
+    "encoding": "ascii",
+    "text": ".?AVNPC_AllSensesLimiter@CATHODE@@"
+  },
+  {
+    "offset": 19147668,
+    "encoding": "ascii",
+    "text": ".?AVNPC_SenseLimiter@CATHODE@@"
+  },
+  {
+    "offset": 19147708,
+    "encoding": "ascii",
+    "text": ".?AVNPC_ResetSensesAndMemory@CATHODE@@"
+  },
+  {
+    "offset": 19147756,
+    "encoding": "ascii",
+    "text": ".?AVNPC_SetupMenaceManager@CATHODE@@"
+  },
+  {
+    "offset": 19147804,
+    "encoding": "ascii",
+    "text": ".?AVNPC_AlienConfig@CATHODE@@"
+  },
+  {
+    "offset": 19147844,
+    "encoding": "ascii",
+    "text": ".?AVNPC_SetSenseSet@CATHODE@@"
+  },
+  {
+    "offset": 19147884,
+    "encoding": "ascii",
+    "text": ".?AVNPC_GetLastSensedPositionOfTarget@CATHODE@@"
+  },
+  {
+    "offset": 19148424,
+    "encoding": "ascii",
+    "text": ".?AVScreenEffectEventMonitor@CATHODE@@"
+  },
+  {
+    "offset": 19148472,
+    "encoding": "ascii",
+    "text": ".?AVDEBUG_SenseLevels@CATHODE@@"
+  },
+  {
+    "offset": 19148512,
+    "encoding": "ascii",
+    "text": ".?AVNPC_FakeSense@CATHODE@@"
+  },
+  {
+    "offset": 19148592,
+    "encoding": "ascii",
+    "text": ".?AVNPC_SetAlienDevelopmentStage@CATHODE@@"
+  },
+  {
+    "offset": 19149392,
+    "encoding": "ascii",
+    "text": ".?AVNPC_DefineBackstageAvoidanceArea@CATHODE@@"
+  },
+  {
+    "offset": 19149816,
+    "encoding": "ascii",
+    "text": ".?AVNPC_SetHidingSearchRadius@CATHODE@@"
+  },
+  {
+    "offset": 19149916,
+    "encoding": "ascii",
+    "text": ".?AVNPC_WithdrawAlien@CATHODE@@"
+  },
+  {
+    "offset": 19162644,
+    "encoding": "ascii",
+    "text": ".?AVFilterIsWithdrawnAlien@CATHODE@@"
+  },
+  {
+    "offset": 19162912,
+    "encoding": "ascii",
+    "text": ".?AVFilterIsinInventory@CATHODE@@"
+  },
+  {
+    "offset": 19163316,
+    "encoding": "ascii",
+    "text": ".?AVFilterIsValidInventoryItem@CATHODE@@"
+  },
+  {
+    "offset": 19163876,
+    "encoding": "ascii",
+    "text": ".?AVJOB_SystematicSearch@CATHODE@@"
+  },
+  {
+    "offset": 19163920,
+    "encoding": "ascii",
+    "text": ".?AVJOB_SystematicSearchFlare@CATHODE@@"
+  },
+  {
+    "offset": 19164088,
+    "encoding": "ascii",
+    "text": ".?AVInternal_JOB_SearchTarget@CATHODE@@"
+  },
+  {
+    "offset": 19165544,
+    "encoding": "ascii",
+    "text": ".?AVAddToInventory@CATHODE@@"
+  },
+  {
+    "offset": 19165584,
+    "encoding": "ascii",
+    "text": ".?AVRemoveFromInventory@CATHODE@@"
+  },
+  {
+    "offset": 19165876,
+    "encoding": "ascii",
+    "text": ".?AVInventoryItem@CATHODE@@"
+  },
+  {
+    "offset": 19165912,
+    "encoding": "ascii",
+    "text": ".?AVGetInventoryItemName@CATHODE@@"
+  },
+  {
+    "offset": 19169308,
+    "encoding": "ascii",
+    "text": ".?AVTRAV_1ShotVentEntrance@CATHODE@@"
+  },
+  {
+    "offset": 19169356,
+    "encoding": "ascii",
+    "text": ".?AVTRAV_1ShotVentExit@CATHODE@@"
+  },
+  {
+    "offset": 19169400,
+    "encoding": "ascii",
+    "text": ".?AVTRAV_1ShotFloorVentEntrance@CATHODE@@"
+  },
+  {
+    "offset": 19169452,
+    "encoding": "ascii",
+    "text": ".?AVTRAV_1ShotFloorVentExit@CATHODE@@"
+  },
+  {
+    "offset": 19172064,
+    "encoding": "ascii",
+    "text": ".?AVENT_Debug_Exit_Game@CATHODE@@"
+  },
+  {
+    "offset": 19173532,
+    "encoding": "ascii",
+    "text": ".?AVGlobalEvent@CATHODE@@"
+  },
+  {
+    "offset": 19173568,
+    "encoding": "ascii",
+    "text": ".?AVGlobalEventMonitor@CATHODE@@"
+  },
+  {
+    "offset": 19176456,
+    "encoding": "ascii",
+    "text": ".?AVPathfindingAlienBackstageNode@CATHODE@@"
+  },
+  {
+    "offset": 19177360,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@VEntityMessage@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19177432,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@VEntityListener@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19177504,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@V?$MemoryPtr@VEntityMessage@CATHODE@@@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19177600,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@V?$MemoryPtr@VEntityListener@CATHODE@@@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19177696,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@VEntityBreakpoint@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19177768,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@VEntityCallbackForwarding@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19177848,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@VEntityProxyForwarding@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19178224,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@V?$MemoryPtr@VEntity@CATHODE@@@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19180100,
+    "encoding": "ascii",
+    "text": ".?AVEntityContainer@CATHODE@@"
+  },
+  {
+    "offset": 19182696,
+    "encoding": "ascii",
+    "text": ".?AV?$MemoryAllocation@VSYSTEMATIC_SEARCH_SPOTTING_JOB_ENTITY@CATHODE@@@CATHODE@@"
+  },
+  {
+    "offset": 19185208,
+    "encoding": "ascii",
+    "text": ".?AVSYSTEMATIC_SEARCH_SPOTTING_JOB_ENTITY@CATHODE@@"
+  },
+  {
+    "offset": 19201928,
+    "encoding": "ascii",
+    "text": "ALIEN"
+  },
+  {
+    "offset": 19202720,
+    "encoding": "ascii",
+    "text": "AT_ALIEN"
+  },
+  {
+    "offset": 19202896,
+    "encoding": "ascii",
+    "text": "TM_ALIEN"
+  },
+  {
+    "offset": 19206328,
+    "encoding": "ascii",
+    "text": "max_range_to_search_for_IDLE_job"
+  },
+  {
+    "offset": 19206416,
+    "encoding": "ascii",
+    "text": "max_range_to_search_for_ESCALATION_jobs"
+  },
+  {
+    "offset": 19206944,
+    "encoding": "ascii",
+    "text": "assault_distance_gauge_moving_towards_alien_decay_per_sec"
+  },
+  {
+    "offset": 19207032,
+    "encoding": "ascii",
+    "text": "assault_distance_gauge_moving_away_alien_increment_per_sec"
+  },
+  {
+    "offset": 19207120,
+    "encoding": "ascii",
+    "text": "assault_distance_gauge_sensed_enemy_decay_per_sec"
+  },
+  {
+    "offset": 19208264,
+    "encoding": "ascii",
+    "text": "squad_sense_activation_delay"
+  },
+  {
+    "offset": 19208616,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_min_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19208704,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_max_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19208792,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_activation_scalar_set_1_normal"
+  },
+  {
+    "offset": 19209408,
+    "encoding": "ascii",
+    "text": "visual_last_sensed_expire_time_set_1_normal"
+  },
+  {
+    "offset": 19209760,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_min_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19209848,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_max_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19209936,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_activation_scalar_set_1_normal"
+  },
+  {
+    "offset": 19210552,
+    "encoding": "ascii",
+    "text": "weapon_sound_last_sensed_expire_time_set_1_normal"
+  },
+  {
+    "offset": 19210992,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_min_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19211080,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_max_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19211168,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_activation_scalar_set_1_normal"
+  },
+  {
+    "offset": 19211784,
+    "encoding": "ascii",
+    "text": "see_flash_light_last_sensed_expire_time_set_1_normal"
+  },
+  {
+    "offset": 19212224,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_min_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19212312,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_max_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19212400,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_activation_scalar_set_1_normal"
+  },
+  {
+    "offset": 19213016,
+    "encoding": "ascii",
+    "text": "movement_sound_last_sensed_expire_time_set_1_normal"
+  },
+  {
+    "offset": 19213456,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_min_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19213544,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_max_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19213632,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_activation_scalar_set_1_normal"
+  },
+  {
+    "offset": 19214248,
+    "encoding": "ascii",
+    "text": "damage_caused_last_sensed_expire_time_set_1_normal"
+  },
+  {
+    "offset": 19214688,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_min_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19214776,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_max_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19214864,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_activation_scalar_set_1_normal"
+  },
+  {
+    "offset": 19215480,
+    "encoding": "ascii",
+    "text": "touched_last_sensed_expire_time_set_1_normal"
+  },
+  {
+    "offset": 19215832,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_min_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19215920,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_max_raw_activation_set_1_normal"
+  },
+  {
+    "offset": 19216008,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_activation_scalar_set_1_normal"
+  },
+  {
+    "offset": 19216624,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_last_sensed_expire_time_set_1_normal"
+  },
+  {
+    "offset": 19216800,
+    "encoding": "ascii",
+    "text": "combined_sense_trace_threshold_set_1_normal"
+  },
+  {
+    "offset": 19216888,
+    "encoding": "ascii",
+    "text": "combined_sense_lower_threshold_set_1_normal"
+  },
+  {
+    "offset": 19216976,
+    "encoding": "ascii",
+    "text": "combined_sense_activation_threshold_set_1_normal"
+  },
+  {
+    "offset": 19217064,
+    "encoding": "ascii",
+    "text": "combined_sense_upper_threshold_set_1_normal"
+  },
+  {
+    "offset": 19217152,
+    "encoding": "ascii",
+    "text": "combined_sense_decay_per_second_set_1_normal"
+  },
+  {
+    "offset": 19217240,
+    "encoding": "ascii",
+    "text": "combined_sense_min_activated_time_set_1_normal"
+  },
+  {
+    "offset": 19217328,
+    "encoding": "ascii",
+    "text": "combined_sense_last_sensed_expire_time_set_1_normal"
+  },
+  {
+    "offset": 19217944,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_min_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19218032,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_max_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19218120,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_activation_scalar_set_1_heightened"
+  },
+  {
+    "offset": 19218736,
+    "encoding": "ascii",
+    "text": "visual_last_sensed_expire_time_set_1_heightened"
+  },
+  {
+    "offset": 19219088,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_min_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19219176,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_max_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19219264,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_activation_scalar_set_1_heightened"
+  },
+  {
+    "offset": 19219880,
+    "encoding": "ascii",
+    "text": "weapon_sound_last_sensed_expire_time_set_1_heightened"
+  },
+  {
+    "offset": 19220320,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_min_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19220408,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_max_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19220496,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_activation_scalar_set_1_heightened"
+  },
+  {
+    "offset": 19221112,
+    "encoding": "ascii",
+    "text": "see_flash_light_last_sensed_expire_time_set_1_heightened"
+  },
+  {
+    "offset": 19221552,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_min_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19221640,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_max_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19221728,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_activation_scalar_set_1_heightened"
+  },
+  {
+    "offset": 19222344,
+    "encoding": "ascii",
+    "text": "movement_sound_last_sensed_expire_time_set_1_heightened"
+  },
+  {
+    "offset": 19222784,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_min_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19222872,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_max_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19222960,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_activation_scalar_set_1_heightened"
+  },
+  {
+    "offset": 19223576,
+    "encoding": "ascii",
+    "text": "damage_caused_last_sensed_expire_time_set_1_heightened"
+  },
+  {
+    "offset": 19224016,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_min_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19224104,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_max_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19224192,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_activation_scalar_set_1_heightened"
+  },
+  {
+    "offset": 19224808,
+    "encoding": "ascii",
+    "text": "touched_last_sensed_expire_time_set_1_heightened"
+  },
+  {
+    "offset": 19225160,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_min_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19225248,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_max_raw_activation_set_1_heightened"
+  },
+  {
+    "offset": 19225336,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_activation_scalar_set_1_heightened"
+  },
+  {
+    "offset": 19225952,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_last_sensed_expire_time_set_1_heightened"
+  },
+  {
+    "offset": 19226128,
+    "encoding": "ascii",
+    "text": "combined_sense_trace_threshold_set_1_heightened"
+  },
+  {
+    "offset": 19226216,
+    "encoding": "ascii",
+    "text": "combined_sense_lower_threshold_set_1_heightened"
+  },
+  {
+    "offset": 19226304,
+    "encoding": "ascii",
+    "text": "combined_sense_activation_threshold_set_1_heightened"
+  },
+  {
+    "offset": 19226392,
+    "encoding": "ascii",
+    "text": "combined_sense_upper_threshold_set_1_heightened"
+  },
+  {
+    "offset": 19226480,
+    "encoding": "ascii",
+    "text": "combined_sense_decay_per_second_set_1_heightened"
+  },
+  {
+    "offset": 19226568,
+    "encoding": "ascii",
+    "text": "combined_sense_min_activated_time_set_1_heightened"
+  },
+  {
+    "offset": 19226656,
+    "encoding": "ascii",
+    "text": "combined_sense_last_sensed_expire_time_set_1_heightened"
+  },
+  {
+    "offset": 19227272,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_min_raw_activation_set_2"
+  },
+  {
+    "offset": 19227360,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_max_raw_activation_set_2"
+  },
+  {
+    "offset": 19227448,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_activation_scalar_set_2"
+  },
+  {
+    "offset": 19228064,
+    "encoding": "ascii",
+    "text": "visual_last_sensed_expire_time_set_2"
+  },
+  {
+    "offset": 19228416,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_min_raw_activation_set_2"
+  },
+  {
+    "offset": 19228504,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_max_raw_activation_set_2"
+  },
+  {
+    "offset": 19228592,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_activation_scalar_set_2"
+  },
+  {
+    "offset": 19229208,
+    "encoding": "ascii",
+    "text": "weapon_sound_last_sensed_expire_time_set_2"
+  },
+  {
+    "offset": 19229648,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_min_raw_activation_set_2"
+  },
+  {
+    "offset": 19229736,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_max_raw_activation_set_2"
+  },
+  {
+    "offset": 19229824,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_activation_scalar_set_2"
+  },
+  {
+    "offset": 19230440,
+    "encoding": "ascii",
+    "text": "see_flash_light_last_sensed_expire_time_set_2"
+  },
+  {
+    "offset": 19230880,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_min_raw_activation_set_2"
+  },
+  {
+    "offset": 19230968,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_max_raw_activation_set_2"
+  },
+  {
+    "offset": 19231056,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_activation_scalar_set_2"
+  },
+  {
+    "offset": 19231672,
+    "encoding": "ascii",
+    "text": "movement_sound_last_sensed_expire_time_set_2"
+  },
+  {
+    "offset": 19232112,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_min_raw_activation_set_2"
+  },
+  {
+    "offset": 19232200,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_max_raw_activation_set_2"
+  },
+  {
+    "offset": 19232288,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_activation_scalar_set_2"
+  },
+  {
+    "offset": 19232904,
+    "encoding": "ascii",
+    "text": "damage_caused_last_sensed_expire_time_set_2"
+  },
+  {
+    "offset": 19233344,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_min_raw_activation_set_2"
+  },
+  {
+    "offset": 19233432,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_max_raw_activation_set_2"
+  },
+  {
+    "offset": 19233520,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_activation_scalar_set_2"
+  },
+  {
+    "offset": 19234136,
+    "encoding": "ascii",
+    "text": "touched_last_sensed_expire_time_set_2"
+  },
+  {
+    "offset": 19234488,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_min_raw_activation_set_2"
+  },
+  {
+    "offset": 19234576,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_max_raw_activation_set_2"
+  },
+  {
+    "offset": 19234664,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_activation_scalar_set_2"
+  },
+  {
+    "offset": 19235280,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_last_sensed_expire_time_set_2"
+  },
+  {
+    "offset": 19235456,
+    "encoding": "ascii",
+    "text": "combined_sense_trace_threshold_set_2"
+  },
+  {
+    "offset": 19235544,
+    "encoding": "ascii",
+    "text": "combined_sense_lower_threshold_set_2"
+  },
+  {
+    "offset": 19235632,
+    "encoding": "ascii",
+    "text": "combined_sense_activation_threshold_set_2"
+  },
+  {
+    "offset": 19235720,
+    "encoding": "ascii",
+    "text": "combined_sense_upper_threshold_set_2"
+  },
+  {
+    "offset": 19235808,
+    "encoding": "ascii",
+    "text": "combined_sense_decay_per_second_set_2"
+  },
+  {
+    "offset": 19235896,
+    "encoding": "ascii",
+    "text": "combined_sense_min_activated_time_set_2"
+  },
+  {
+    "offset": 19235984,
+    "encoding": "ascii",
+    "text": "combined_sense_last_sensed_expire_time_set_2"
+  },
+  {
+    "offset": 19236600,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_min_raw_activation_set_3"
+  },
+  {
+    "offset": 19236688,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_max_raw_activation_set_3"
+  },
+  {
+    "offset": 19236776,
+    "encoding": "ascii",
+    "text": "visual_combined_sense_activation_scalar_set_3"
+  },
+  {
+    "offset": 19237392,
+    "encoding": "ascii",
+    "text": "visual_last_sensed_expire_time_set_3"
+  },
+  {
+    "offset": 19237744,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_min_raw_activation_set_3"
+  },
+  {
+    "offset": 19237832,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_max_raw_activation_set_3"
+  },
+  {
+    "offset": 19237920,
+    "encoding": "ascii",
+    "text": "weapon_sound_combined_sense_activation_scalar_set_3"
+  },
+  {
+    "offset": 19238536,
+    "encoding": "ascii",
+    "text": "weapon_sound_last_sensed_expire_time_set_3"
+  },
+  {
+    "offset": 19238976,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_min_raw_activation_set_3"
+  },
+  {
+    "offset": 19239064,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_max_raw_activation_set_3"
+  },
+  {
+    "offset": 19239152,
+    "encoding": "ascii",
+    "text": "see_flash_light_combined_sense_activation_scalar_set_3"
+  },
+  {
+    "offset": 19239768,
+    "encoding": "ascii",
+    "text": "see_flash_light_last_sensed_expire_time_set_3"
+  },
+  {
+    "offset": 19240208,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_min_raw_activation_set_3"
+  },
+  {
+    "offset": 19240296,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_max_raw_activation_set_3"
+  },
+  {
+    "offset": 19240384,
+    "encoding": "ascii",
+    "text": "movement_sound_combined_sense_activation_scalar_set_3"
+  },
+  {
+    "offset": 19241000,
+    "encoding": "ascii",
+    "text": "movement_sound_last_sensed_expire_time_set_3"
+  },
+  {
+    "offset": 19241440,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_min_raw_activation_set_3"
+  },
+  {
+    "offset": 19241528,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_max_raw_activation_set_3"
+  },
+  {
+    "offset": 19241616,
+    "encoding": "ascii",
+    "text": "damage_caused_combined_sense_activation_scalar_set_3"
+  },
+  {
+    "offset": 19242232,
+    "encoding": "ascii",
+    "text": "damage_caused_last_sensed_expire_time_set_3"
+  },
+  {
+    "offset": 19242672,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_min_raw_activation_set_3"
+  },
+  {
+    "offset": 19242760,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_max_raw_activation_set_3"
+  },
+  {
+    "offset": 19242848,
+    "encoding": "ascii",
+    "text": "touched_combined_sense_activation_scalar_set_3"
+  },
+  {
+    "offset": 19243464,
+    "encoding": "ascii",
+    "text": "touched_last_sensed_expire_time_set_3"
+  },
+  {
+    "offset": 19243816,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_min_raw_activation_set_3"
+  },
+  {
+    "offset": 19243904,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_max_raw_activation_set_3"
+  },
+  {
+    "offset": 19243992,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_combined_sense_activation_scalar_set_3"
+  },
+  {
+    "offset": 19244608,
+    "encoding": "ascii",
+    "text": "affected_by_flame_thrower_last_sensed_expire_time_set_3"
+  },
+  {
+    "offset": 19244784,
+    "encoding": "ascii",
+    "text": "combined_sense_trace_threshold_set_3"
+  },
+  {
+    "offset": 19244872,
+    "encoding": "ascii",
+    "text": "combined_sense_lower_threshold_set_3"
+  },
+  {
+    "offset": 19244960,
+    "encoding": "ascii",
+    "text": "combined_sense_activation_threshold_set_3"
+  },
+  {
+    "offset": 19245048,
+    "encoding": "ascii",
+    "text": "combined_sense_upper_threshold_set_3"
+  },
+  {
+    "offset": 19245136,
+    "encoding": "ascii",
+    "text": "combined_sense_decay_per_second_set_3"
+  },
+  {
+    "offset": 19245224,
+    "encoding": "ascii",
+    "text": "combined_sense_min_activated_time_set_3"
+  },
+  {
+    "offset": 19245312,
+    "encoding": "ascii",
+    "text": "combined_sense_last_sensed_expire_time_set_3"
+  },
+  {
+    "offset": 19245400,
+    "encoding": "ascii",
+    "text": "alien_player_slow"
+  },
+  {
+    "offset": 19245488,
+    "encoding": "ascii",
+    "text": "alien_player_medium"
+  },
+  {
+    "offset": 19245576,
+    "encoding": "ascii",
+    "text": "alien_player_fast"
+  },
+  {
+    "offset": 19249008,
+    "encoding": "ascii",
+    "text": "min_time_between_idles_for_stalk"
+  },
+  {
+    "offset": 19249184,
+    "encoding": "ascii",
+    "text": "hiding_max_search_time"
+  },
+  {
+    "offset": 19249272,
+    "encoding": "ascii",
+    "text": "hiding_search_radius"
+  },
+  {
+    "offset": 19249360,
+    "encoding": "ascii",
+    "text": "hiding_post_search_exclusion_radius"
+  },
+  {
+    "offset": 19249712,
+    "encoding": "ascii",
+    "text": "alien_stun_damage_guage_decrease_per_sec"
+  },
+  {
+    "offset": 19251648,
+    "encoding": "ascii",
+    "text": "player_search_distance_from_trace_end"
+  },
+  {
+    "offset": 19251736,
+    "encoding": "ascii",
+    "text": "player_search_max_nav_mesh_trace_distance"
+  },
+  {
+    "offset": 19251824,
+    "encoding": "ascii",
+    "text": "player_search_angle_from_trace_dir"
+  },
+  {
+    "offset": 19279508,
+    "encoding": "ascii",
+    "text": ".?AVhkpWorldExtension@@"
+  },
+  {
+    "offset": 19289740,
+    "encoding": "ascii",
+    "text": ".?AVEntitySelector@hkpSaveContactPointsUtil@@"
+  },
+  {
+    "offset": 19304308,
+    "encoding": "ascii",
+    "text": ".?AVCAkDialogueEvent@@"
+  },
+  {
+    "offset": 19304704,
+    "encoding": "ascii",
+    "text": ".?AVCAkEvent@@"
+  },
+  {
+    "offset": 19496260,
+    "encoding": "ascii",
+    "text": "CriMvPly: EventTable"
+  },
+  {
+    "offset": 19496356,
+    "encoding": "ascii",
+    "text": "E09011601M:Can't allocate EventTable Memory."
+  },
+  {
+    "offset": 19500516,
+    "encoding": "ascii",
+    "text": "E06100901M : Failed MPV_SearchDelim()."
+  }
+]

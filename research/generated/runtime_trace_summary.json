@@ -1,0 +1,55 @@
+{
+  "trace": "research\\runtime\\MENACE_TRACE.jsonl",
+  "sha256": "ff8204a76fece516b41d5a5d1007fdaf34dff0a23635d579da45376455788c4f",
+  "record_count": 9,
+  "event_counts": {
+    "ADVANCE_TRANSITION": 2,
+    "SESSION_DETACHED": 2,
+    "SESSION_START": 2,
+    "SET_AGGRESSIVE": 1,
+    "TRACE_READY": 2
+  },
+  "first_utc": "2026-07-31T22:07:54.059550+00:00",
+  "last_utc": "2026-07-31T22:15:00.864981+00:00",
+  "observations": {
+    "aggressive_progressions": [
+      0.40899381041526794
+    ],
+    "completion_increments": [
+      0.00022259168326854706,
+      0.00048787088599056005
+    ],
+    "menace_counts_after_completion": [
+      1,
+      2
+    ]
+  },
+  "checks": [
+    {
+      "name": "known_executable",
+      "passed": true,
+      "detail": "2 session header(s), expected dde66521798aae8c39ed4e7a3400f561fcecfff83619d1426b9e0cedf5819a90"
+    },
+    {
+      "name": "trace_ready",
+      "passed": true,
+      "detail": "ready=2 starts=2"
+    },
+    {
+      "name": "normal_to_aggressive",
+      "passed": true,
+      "detail": "observed 1 aggressive setter call(s)"
+    },
+    {
+      "name": "aggressive_completion",
+      "passed": true,
+      "detail": "2/2 transitions satisfy mode/count/accumulator invariants"
+    },
+    {
+      "name": "clean_detach",
+      "passed": true,
+      "detail": "detached=2 starts=2"
+    }
+  ],
+  "passed": true
+}

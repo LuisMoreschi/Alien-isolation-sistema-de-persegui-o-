@@ -1,0 +1,72 @@
+{
+  "SET_MENACE_ACTION_EXECUTE": {
+    "start": "0x4103a0",
+    "end": "0x4103e6",
+    "sha256": "2411c2382ca1574f481bdbb6e1f4f01b363b9b240b732072f714af4d8dfd9916"
+  },
+  "SET_MENACE_ACTION_LOAD": {
+    "start": "0x4103f0",
+    "end": "0x41046c",
+    "sha256": "3e3756bd2e616b8263bea13ac347151b1e012a221bbddc8b3a766cbe19948880"
+  },
+  "MENACE_SET_AGGRESSIVE": {
+    "start": "0x6f42d0",
+    "end": "0x6f4511",
+    "sha256": "e4cf3dcc3b20cb8bca25ad76940099fe1473f96acba7be015df4a5c123624abc"
+  },
+  "MENACE_SET_NORMAL": {
+    "start": "0x6f4520",
+    "end": "0x6f4712",
+    "sha256": "f340cade89a0f05d7c2a75fe056facdfd47efab30a7b8c1b43723737f9e5b840"
+  },
+  "MENACE_ADVANCE_AND_COMPLETE": {
+    "start": "0x6f4720",
+    "end": "0x6f485b",
+    "sha256": "64fe94d37e533e3a6c8161bbd7bdecba8f8c5c47aa919c734795806c31e3b443"
+  },
+  "MENACE_FIXED_UPDATE": {
+    "start": "0x6fbeb0",
+    "end": "0x6fc3f0",
+    "sha256": "f0a84c232c3983bbd108838fc07414dc2f71b1fdd3fb05f6ea211e2dee862d14"
+  },
+  "MENACE_RESET_OR_START": {
+    "start": "0x6fc3f0",
+    "end": "0x6fc450",
+    "sha256": "a9a48b4e046298837ca693336096228f40cf51b81e64dc4b2146f853acf82c96"
+  },
+  "CONFIG_GET_MIN_DISTANCE": {
+    "start": "0x6e2c60",
+    "end": "0x6e2ca6",
+    "sha256": "64ebff04deae0c06958551da8bb4881f9dbe8b2118206ff0f0c89366557d8388"
+  },
+  "CONFIG_GET_MAX_DISTANCE": {
+    "start": "0x6e2cb0",
+    "end": "0x6e2cf8",
+    "sha256": "2a53cf0bfe49f75a9b54cfe67e5dba09955bf79bd4f3fca787f4b3f2c277b1a0"
+  },
+  "CONFIG_GET_SWEEP_HALF_WIDTH": {
+    "start": "0x6e2d00",
+    "end": "0x6e2d48",
+    "sha256": "6f430dbee6d8ded6ce2dff8d0b8c4f84dfbb2e6c5682134ca9ee029e89a86746"
+  },
+  "CONFIG_GET_MAX_MENACES": {
+    "start": "0x6e2d50",
+    "end": "0x6e2dbc",
+    "sha256": "0d9fb8fe1c3a46a5791ff55e59ff10fae921fb9b4c818d448a33e1a3e82e809f"
+  },
+  "CONFIG_GET_GAUGE_FILL_SECONDS": {
+    "start": "0x6e2dc0",
+    "end": "0x6e2e08",
+    "sha256": "706ac8b44c9d6dab6480af8e8f4ae4a07ce3993a4c251f37589975676db28d43"
+  },
+  "MICRO_SENSE_CONDITION_EVALUATE": {
+    "start": "0x6d2d10",
+    "end": "0x6d2d4f",
+    "sha256": "284960ca81c3ec01f4a0fb0475c04e1d392c6e91796d0fd3be37ff7c8420c0d7"
+  },
+  "MICRO_MOTIVATION_CONDITION_EVALUATE": {
+    "start": "0x6d3630",
+    "end": "0x6d3820",
+    "sha256": "9fd380219fce3fa4b3e6c1c224b89ae1bc632d5675c00ed8a2abbc5439d886a7"
+  }
+}

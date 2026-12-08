@@ -1,0 +1,45 @@
+{
+  "machine": "0x14c",
+  "sections": 5,
+  "timestamp": 1424169373,
+  "optional_header_magic": "0x10b",
+  "image_base": "0x400000",
+  "characteristics": "0x122",
+  "section_table": [
+    {
+      "name": ".text",
+      "virtual_address": 4096,
+      "virtual_size": 14274875,
+      "raw_offset": 1024,
+      "raw_size": 14275072
+    },
+    {
+      "name": ".rdata",
+      "virtual_address": 14282752,
+      "virtual_size": 4810188,
+      "raw_offset": 14276096,
+      "raw_size": 4810240
+    },
+    {
+      "name": ".data",
+      "virtual_address": 19095552,
+      "virtual_size": 11656488,
+      "raw_offset": 19086336,
+      "raw_size": 460288
+    },
+    {
+      "name": ".rsrc",
+      "virtual_address": 30752768,
+      "virtual_size": 71452,
+      "raw_offset": 19546624,
+      "raw_size": 71680
+    },
+    {
+      "name": ".reloc",
+      "virtual_address": 30826496,
+      "virtual_size": 2203850,
+      "raw_offset": 19618304,
+      "raw_size": 2204160
+    }
+  ]
+}

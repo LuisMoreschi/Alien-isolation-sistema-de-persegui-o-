@@ -1,0 +1,80 @@
+////	<- must begin with this
+
+VALIDATION
+
+
+"long_front",		0.3, 2.5,		stand,			"long_front_b",
+"long_front_b",		0.6, 5,			any,			"long_front_c",
+"long_front_c",		-0.7, 9,		any,			"long_front_d",
+"long_front_d",		0.3, 2.5,			any,		"",
+
+
+
+"fall_back_2m_right",	0, 1.0,			stand,			"fall_back_2m_r_B",
+"fall_back_2m_r_B",		0, 2.5,			any,			"fall_back_2m_r_C",
+"fall_back_2m_r_C",		-1, 0,			any,			"fall_back_2m_r_D",
+"fall_back_2m_r_D",		0,0,			any,			"",
+
+
+"fall_back_2m_centre",	0, 1.5,			stand,			"fall_back_2m_c_B",
+"fall_back_2m_c_B",		0.5, 2.5,		any,			"fall_back_2m_c_C",
+"fall_back_2m_c_C",		-1, 2.5,		any,			"fall_back_2m_c_D",
+"fall_back_2m_c_D",		0, 	0,			any,			"",
+
+"NPC_long_front",		-0.5, 5.0,		stand,			"NPC_long_frontB",
+"NPC_long_frontB",		0.0, 5.0,		stand,			"",
+
+
+"long_back1",		0, -1,			stand,			"long_back1_a",
+"long_back1_a",		0, 2,			stand,			"long_back1_b",
+"long_back1_b",		0, 5,			any,			"",
+
+"short_pull",		0, 0.5,			stand,			"short_pull_a",
+"short_pull_a",		0, -3.5,		stand,			"",
+
+"short_back_low",		0, 1,			any,			"",
+
+ATTACKS
+
+grapple,		player,			0,			0,			FLR,		0,		2.5,		stand,			attacker,		0,0,			0,0,			"none",		"",							
+grapple,		player,			1,			0,			FLR,		25,		2.5,		stand,			none,		0.11,0.35,		0.11,-0.35,		"none",		"fall_back_2m_centre",		
+grapple,		player,			2,			0,			FLR,		25,		2.5,		stand,			none,		0.1,1.45,		0.1,0.45,		"none",		"fall_back_2m_right",		
+
+
+hit,			player,			4,			0,			FLR,		0,		2.5,		stand,			attacker,	0.7,0.3,		0.1,1.8,		"none",		"",							
+
+
+
+
+grapple,		player,			1,			0,			BACK,		25,		2.5,		stand,			attacker,	0,0,			0,0,			"none",		"",						
+grapple,		player,			0,			0,			BACK,		50,		2.5,		stand,			none, 		0.2,0.2,		0.2,-0.2,		"none",		"long_back1",			
+grapple,		player,			2,			0,			BACK,		25,		2.5,		stand,			attacker,	0.12,4.2,		0.12,3.5,		"none",		"short_pull",
+
+
+
+
+
+grapple,		player,			3,			1,			FLR,		0,		3.5,		some_crouch,	none,		0,0,			0,0,			"none",		"",				
+grapple,		player,			2,			0,			BACK,		25,		3.5,		some_crouch,	victim,		0,0,			0,0,			"none",		"short_pull",				
+grapple,		player,			3,			1,			BACK,		0,		2.5,		some_crouch,	victim,		0,0,			0,0,			"none",		"",	
+
+
+
+
+grapple,		npc_humanoid,	0,			4,			ALL,		0,		2.5,		stand,			victim,		0,0,			0,0,			"none",		"",						
+grapple,		npc_humanoid,	1,			2,			FLR,		25,		5.0,		stand,			victim,		0.5,3.0,		0.2,5.0,		"none",		"NPC_long_front",			
+
+                                                                                                                                
+
+vent,			player, 		0,			0,			FLR,		25,		1.8,		any,			none,		0,0,			0,0,			"none",		"",			
+vent,			player, 		0,			0,			BACK,		25,		1.8,		any,			none,		0,0,			0,0,			"none",		"",			
+
+
+grapple,		player,			1,			0,			BACK,		25,		2.5,		ladder,			victim,		0,0,			0,0,			"none",		"",						
+grapple,		player,			0,			0,			FLR,		0,		2.5,		ladder,			victim,		0,0,			0,0,			"none",		"",							
+
+
+vent,			player, 		0,			0,			FLR,		25,		1.8,		ladder,			victim,		0,0,			0,0,			"none",		"",			
+vent,			player, 		0,			0,			BACK,		25,		1.8,		ladder,			victim,		0,0,			0,0,			"none",		"",			
+
+end,

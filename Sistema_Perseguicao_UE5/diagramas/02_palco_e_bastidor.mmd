@@ -1,0 +1,7 @@
+flowchart LR
+    B[Bastidor: rede de dutos] -->|sai por um duto| F[Palco]
+    F --> S[Busca local pelos sentidos]
+    S --> A[Perseguição / ataque]
+    A --> R[Recuo]
+    R -->|entra no duto mais próximo| B
+    B -->|varredura perto da dica do diretor| B

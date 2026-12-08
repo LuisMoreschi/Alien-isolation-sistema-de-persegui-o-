@@ -1,0 +1,7 @@
+flowchart LR
+    E[Estímulo] --> R1[Reação: vira para o som, 1 a 2 s]
+    R1 --> A1[Aproxima: rápido se confiança alta, lento se baixa]
+    A1 --> C1[Perto do ponto: para e escuta]
+    C1 --> B1[Busca local: EQS de esconderijos ao redor]
+    B1 -->|nada encontrado| F[Marca área como já buscada]
+    B1 -->|viu o jogador| P[Perseguir]

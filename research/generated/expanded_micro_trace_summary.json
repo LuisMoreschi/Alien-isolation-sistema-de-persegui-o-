@@ -1,0 +1,109 @@
+{
+  "trace": "EXPANDED_MICRO_TRACE.jsonl",
+  "sha256": "b0a6bcd8b99297d74685429df5d6411ef3f2827d9d958bbaf6e743a830b25442",
+  "record_count": 98,
+  "event_counts": {
+    "MOTIVATION_CONDITION": 34,
+    "SENSE_CONDITION": 59,
+    "SESSION_DETACHED": 1,
+    "SESSION_START": 1,
+    "SET_AGGRESSIVE": 2,
+    "TRACE_READY": 1
+  },
+  "scenario": "Survivor Mode micro-brain and menace cycle",
+  "first_utc": "2026-07-31T22:28:01.520399+00:00",
+  "last_utc": "2026-07-31T22:35:51.771563+00:00",
+  "behavior_contexts": [
+    "0x2bcaa5f0",
+    "0x2bcb2b90"
+  ],
+  "true_sense_channels": [
+    "AFFECTED_BY_FLAME_THROWER",
+    "HEARD_COMBAT",
+    "HEARD_MOVEMENT",
+    "SEE_FLASH_LIGHT",
+    "VISUAL"
+  ],
+  "motivation_counts": {
+    "ATTACK_MOTIVATION:false": 4,
+    "ATTACK_MOTIVATION:true": 2,
+    "BACKSTAGE_STALK_MOTIVATION:true": 2,
+    "DESPAWN_MOTIVATION:true": 6,
+    "PLAYER_HIDE_MOTIVATION:true": 2,
+    "SHOT_MOTIVATION:true": 2,
+    "STUN_DAMAGE_MOTIVATION:true": 6,
+    "SUSPECT_TARGET_RESPONSE_MOTIVATION:true": 8,
+    "THREAT_AWARE_MOTIVATION:false": 2
+  },
+  "sense_counts": {
+    "AFFECTED_BY_FLAME_THROWER:false": 3,
+    "AFFECTED_BY_FLAME_THROWER:true": 1,
+    "DAMAGED:false": 4,
+    "HEARD_COMBAT:false": 5,
+    "HEARD_COMBAT:true": 3,
+    "HEARD_MOVEMENT:false": 5,
+    "HEARD_MOVEMENT:true": 3,
+    "SEE_FLASH_LIGHT:false": 4,
+    "SEE_FLASH_LIGHT:true": 2,
+    "TOUCHED:false": 2,
+    "VISUAL:false": 13,
+    "VISUAL:true": 14
+  },
+  "aggressive_progressions": [
+    0.5139820575714111,
+    0.7404294013977051
+  ],
+  "checks": [
+    {
+      "name": "known_executable",
+      "passed": true,
+      "detail": "sessions=1"
+    },
+    {
+      "name": "labeled_scenario",
+      "passed": true,
+      "detail": "Survivor Mode micro-brain and menace cycle"
+    },
+    {
+      "name": "ready_and_clean_detach",
+      "passed": true,
+      "detail": "ready=1 detached=1"
+    },
+    {
+      "name": "multiple_behavior_contexts",
+      "passed": true,
+      "detail": "contexts=2"
+    },
+    {
+      "name": "attack_motivation_transition",
+      "passed": true,
+      "detail": "events=6"
+    },
+    {
+      "name": "local_sense_channels",
+      "passed": true,
+      "detail": "true=['AFFECTED_BY_FLAME_THROWER', 'HEARD_COMBAT', 'HEARD_MOVEMENT', 'SEE_FLASH_LIGHT', 'VISUAL']"
+    },
+    {
+      "name": "visual_thresholds",
+      "passed": true,
+      "detail": "thresholds 1 and 2"
+    },
+    {
+      "name": "visual_gain_and_loss",
+      "passed": true,
+      "detail": "observed true/false transitions"
+    },
+    {
+      "name": "sense_value_invariants",
+      "passed": true,
+      "detail": "checked=23"
+    },
+    {
+      "name": "aggressive_setters",
+      "passed": true,
+      "detail": "progressions=[0.5139820575714111, 0.7404294013977051]"
+    }
+  ],
+  "passed": true
+}

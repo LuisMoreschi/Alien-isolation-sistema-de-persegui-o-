@@ -1,0 +1,434 @@
+{
+  "BSP_LV426_PT01/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "BSP_LV426_PT02/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "BSP_TORRENS/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/BSPNOSTROMO_RIPLEY/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/BSPNOSTROMO_RIPLEY_PATCH/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/BSPNOSTROMO_TWOTEAMS/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/BSPNOSTROMO_TWOTEAMS_PATCH/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP1/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP11/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP12/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP14/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP16/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP3/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP4/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP5/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP7/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/CHALLENGEMAP9/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/SALVAGEMODE1/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "DLC/SALVAGEMODE2/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "ENG_ALIEN_NEST/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "ENG_REACTORCORE/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "ENG_TOWPLATFORM/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "FRONTEND/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "HAB_AIRPORT/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "HAB_CORPORATEPENT/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "HAB_SHOPPINGCENTRE/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "SCI_ANDROIDLAB/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "SCI_HOSPITALLOWER/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "SCI_HOSPITALUPPER/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "SCI_HUB/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "SOLACE/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "TECH_COMMS/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "TECH_HUB/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "TECH_MUTHRCORE/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "TECH_RND/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  },
+  "TECH_RND_HZDLAB/WORLD/BEHAVIOR_TREE.DB": {
+    "count": 7,
+    "entries": [
+      "alien_behave",
+      "android_behave",
+      "NoBehaviour",
+      "NPC_Human_behave",
+      "PlayerBehaviour",
+      "facehugger_behave",
+      "NPC_innocent_behave"
+    ]
+  }
+}

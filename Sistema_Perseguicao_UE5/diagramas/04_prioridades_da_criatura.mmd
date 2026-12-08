@@ -1,0 +1,10 @@
+flowchart LR
+    R["<b>Raiz: Selector</b><br/>de cima para baixo,<br/>a primeira válida vence"]
+    R --> P0{"1. Script / cutscene?"} --> A0[Executa ação de script]
+    R --> P1{"2. Atordoada por dano?"} --> A1[Recua alguns metros e pausa]
+    R --> P2{"3. Diretor mandou recuar?"} --> A2[Vai ao duto mais próximo → bastidor]
+    R --> P3{"4. Vê o jogador agora?"} --> A3[Perseguir → atacar se estiver ao alcance]
+    R --> P4{"5. Viu há pouco /<br/>ouviu combate?"} --> A4[Vai à última posição vista → busca local]
+    R --> P5{"6. Ouviu ruído /<br/>item suspeito?"} --> A5[Reagir → aproximar → inspecionar → buscar]
+    R --> P6{"7. Tem dica do diretor?"} --> A6[Sai pelo duto perto da dica → busca sistemática]
+    R --> P7["8. Fallback"] --> A7[Patrulha / varredura do bastidor]
